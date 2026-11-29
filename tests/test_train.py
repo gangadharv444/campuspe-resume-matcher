@@ -2,8 +2,11 @@ import json
 
 import numpy as np
 import pandas as pd
+from sklearn.base import clone
+from sklearn.ensemble import RandomForestClassifier
 
 from src.train import (
+    AugmentingPipeline,
     FEATURE_GROUPS,
     LABELS,
     MulticlassPlattCalibrator,
@@ -11,6 +14,8 @@ from src.train import (
     SavedMatcher,
     _prepare_artifact_classes,
     _make_outer_splits,
+    _pipeline,
+    augment_training_rows,
 )
 
 
@@ -88,6 +93,54 @@ def test_outer_group_folds_never_split_a_job_description():
     assert len(folds) == 5
     for training, validation in folds:
         assert set(frame.iloc[training]["jd_id"]).isdisjoint(frame.iloc[validation]["jd_id"])
+
+
+def test_fit_augmentation_is_deterministic_grouped_and_cache_safe():
+    frame = pd.DataFrame(
+        [
+            {
+                "pair_id": f"pair_{index:03d}",
+                "jd_id": f"jd_{index // 2:03d}",
+                "split": "train",
+                "label": LABELS[index % len(LABELS)],
+                "score": 40 + index,
+                "resume_text": "Data analyst\nSKILLS\nPython; JavaScript",
+                "jd_text": "Requirements:\n- Python\n- JavaScript",
+            }
+            for index in range(20)
+        ]
+    )
+    untouched = frame.copy(deep=True)
+    labels = frame["label"].to_numpy()
+
+    augmented, augmented_labels = augment_training_rows(frame, labels, seed=13)
+    repeated, repeated_labels = augment_training_rows(frame, labels, seed=13)
+
+    pd.testing.assert_frame_equal(augmented, repeated)
+    assert np.array_equal(augmented_labels, repeated_labels)
+    assert len(augmented) == 27
+    assert augmented["is_augmented"].sum() == 7
+    assert not augmented["pair_id"].duplicated().any()
+    copied = augmented.loc[augmented["is_augmented"]]
+    original_by_id = frame.set_index("pair_id")
+    for row in copied.itertuples(index=False):
+        source_id = row.pair_id.removesuffix("_aug")
+        source = original_by_id.loc[source_id]
+        assert row.jd_id == source["jd_id"]
+        assert row.label == source["label"]
+        assert row.split == "train"
+    pd.testing.assert_frame_equal(frame, untouched)
+    assert "is_augmented" not in frame.columns
+
+
+def test_augmenting_pipeline_is_cloneable_and_keeps_model_parameters():
+    pipeline = _pipeline(RandomForestClassifier(n_estimators=1), scale=False)
+
+    copied = clone(pipeline)
+
+    assert isinstance(copied, AugmentingPipeline)
+    assert copied.augmentation_fraction == 0.35
+    assert "classifier__n_estimators" in copied.get_params()
 
 
 def test_platt_calibration_returns_normalized_class_probabilities():

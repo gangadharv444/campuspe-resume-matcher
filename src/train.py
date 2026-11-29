@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import argparse
+import hashlib
 import json
 import logging
 import sys
@@ -29,6 +30,7 @@ from sklearn.pipeline import Pipeline
 from sklearn.preprocessing import StandardScaler
 
 from src.features import PairFeatureBuilder, load_pair_texts
+from src.perturbations import TRAINING_PERTURBATIONS, perturb_record
 
 
 LOGGER = logging.getLogger(__name__)
@@ -43,6 +45,7 @@ SEED = 42
 OUTER_FOLDS = 5
 INNER_FOLDS = 3
 SEARCH_ITERATIONS = 2
+TRAINING_AUGMENTATION_FRACTION = 0.35
 UNCERTAIN_THRESHOLD = 0.55
 _FEATURE_CACHE_LIMIT = 64
 _FEATURE_BUILDERS: dict[tuple[str, ...], PairFeatureBuilder] = {}
@@ -201,6 +204,107 @@ def _cache_put(cache: dict[Any, Any], key: Any, value: Any) -> None:
         cache.pop(next(iter(cache)))
 
 
+def augment_training_rows(
+    frame: pd.DataFrame,
+    labels: Sequence[str],
+    *,
+    fraction: float = TRAINING_AUGMENTATION_FRACTION,
+    seed: int = SEED,
+) -> tuple[pd.DataFrame, np.ndarray]:
+    """Create reproducible copies for fit rows without mutating clean evaluation data."""
+    if not 0 <= fraction <= 1:
+        raise ValueError("Augmentation fraction must be between zero and one.")
+    if len(frame) != len(labels):
+        raise ValueError("Training rows and labels must have equal lengths.")
+    if "pair_id" not in frame.columns:
+        raise ValueError("Augmentation requires stable pair_id values.")
+    pair_ids = frame["pair_id"].astype(str).tolist()
+    if len(pair_ids) != len(set(pair_ids)):
+        raise ValueError("Augmentation requires unique clean pair_id values.")
+    clean = frame.copy().reset_index(drop=True)
+    clean["is_augmented"] = False
+    target_values = np.asarray(labels)
+    if frame.empty or fraction == 0:
+        return clean, target_values.copy()
+
+    copy_count = max(1, int(round(len(frame) * fraction)))
+    ranked_indices = sorted(
+        range(len(pair_ids)),
+        key=lambda index: hashlib.sha256(
+            f"{seed}:{pair_ids[index]}".encode("utf-8")
+        ).digest(),
+    )
+    selected_indices = ranked_indices[:copy_count]
+    original_ids = set(pair_ids)
+    augmented_rows = []
+    for index in selected_indices:
+        pair_id = pair_ids[index]
+        augmented_id = f"{pair_id}_aug"
+        if augmented_id in original_ids:
+            raise ValueError(f"Augmented pair_id would collide with clean row: {augmented_id}")
+        record = clean.iloc[index].to_dict()
+        augmented = perturb_record(
+            record,
+            seed=int.from_bytes(
+                hashlib.sha256(f"{seed}:{pair_id}:text".encode("utf-8")).digest()[:8],
+                "big",
+            ),
+            operations=TRAINING_PERTURBATIONS,
+        )
+        augmented["pair_id"] = augmented_id
+        augmented["label"] = target_values[index]
+        augmented["is_augmented"] = True
+        augmented_rows.append(augmented)
+
+    augmented_frame = pd.concat(
+        [clean, pd.DataFrame.from_records(augmented_rows)],
+        ignore_index=True,
+    )
+    augmented_labels = np.concatenate(
+        [target_values, target_values[selected_indices]],
+    )
+    if augmented_frame["pair_id"].duplicated().any():
+        raise ValueError("Augmentation created duplicate pair_id values.")
+    return augmented_frame, augmented_labels
+
+
+class AugmentingPipeline(Pipeline):
+    """Augment only the rows passed to a model's fit call."""
+
+    def __init__(
+        self,
+        steps: Sequence[tuple[str, Any]],
+        *,
+        transform_input: Sequence[str] | None = None,
+        memory: Any = None,
+        verbose: bool = False,
+        augmentation_fraction: float = TRAINING_AUGMENTATION_FRACTION,
+        augmentation_seed: int = SEED,
+    ) -> None:
+        self.augmentation_fraction = augmentation_fraction
+        self.augmentation_seed = augmentation_seed
+        super().__init__(
+            steps,
+            transform_input=transform_input,
+            memory=memory,
+            verbose=verbose,
+        )
+
+    def fit(self, X: pd.DataFrame, y: object = None, **params: Any) -> AugmentingPipeline:
+        """Augment only the current fit partition, leaving calibration and validation clean."""
+        fit_rows = X
+        fit_labels = y
+        if y is not None and self.augmentation_fraction:
+            fit_rows, fit_labels = augment_training_rows(
+                X,
+                y,
+                fraction=self.augmentation_fraction,
+                seed=self.augmentation_seed,
+            )
+        super().fit(fit_rows, fit_labels, **params)
+        return self
+
+
 class MulticlassPlattCalibrator:
     """Calibrate each class against a held-out, job-grouped calibration subset."""
 
@@ -345,9 +449,9 @@ def _pipeline(
     *,
     scale: bool,
     drop_groups: tuple[str, ...] = (),
-) -> Pipeline:
+) -> AugmentingPipeline:
     """Put fold-fitted features, imputation, scaling, and classification together."""
-    return Pipeline(
+    return AugmentingPipeline(
         steps=[
             ("features", PairFeatureTransformer(drop_groups=drop_groups)),
             ("imputer", SimpleImputer(strategy="median", add_indicator=True)),
@@ -660,6 +764,8 @@ def _evaluate_model_fold(
     params = {
         **search.best_params_,
         "inner_cv_macro_f1": float(search.best_score_),
+        "augmentation_fraction": TRAINING_AUGMENTATION_FRACTION,
+        "augmentation_operations": TRAINING_PERTURBATIONS,
     }
     return (
         search,
@@ -680,7 +786,12 @@ def _prepare_artifact_classes() -> None:
     """Make command-line-defined classes reloadable from the importable package."""
     if __name__ == "__main__":
         sys.modules["src.train"] = sys.modules[__name__]
-    for model_class in (PairFeatureTransformer, MulticlassPlattCalibrator, SavedMatcher):
+    for model_class in (
+        PairFeatureTransformer,
+        AugmentingPipeline,
+        MulticlassPlattCalibrator,
+        SavedMatcher,
+    ):
         model_class.__module__ = "src.train"
 
 
@@ -722,6 +833,8 @@ def _write_comparison(
         "- The calibration subset is a separate 20% group split of each outer training fold. "
         "One-vs-rest Platt scaling is fitted there; the uncertain flag is set when maximum "
         f"calibrated probability is below {UNCERTAIN_THRESHOLD:.2f}.",
+        f"- Each model fit augments a deterministic {TRAINING_AUGMENTATION_FRACTION:.0%} of its "
+        "fit rows only; calibration, validation, and hold-out rows remain clean.",
         "- The score regressor is not fitted separately: predicted score is the expectation of "
         "calibrated class probabilities against training-fold mean scores for each class.",
         "- The baseline uses TF-IDF cosine only. Two thresholds are selected by training-fold "
@@ -974,6 +1087,8 @@ def run_training(
             {
                 **final_search.best_params_,
                 "inner_cv_macro_f1": float(final_search.best_score_),
+                "augmentation_fraction": TRAINING_AUGMENTATION_FRACTION,
+                "augmentation_operations": TRAINING_PERTURBATIONS,
             },
         )
         train_probabilities = calibrator.predict_proba(_aligned_probabilities(estimator, train))
