@@ -21,7 +21,7 @@ from src.preprocess import (
     parse_job_description,
     split_resume_sections,
 )
-from src.train import LABELS, PROJECT_ROOT, SavedMatcher
+from src.train import LABELS, PROJECT_ROOT, SavedMatcher, _clip_score
 
 
 LOGGER = logging.getLogger(__name__)
@@ -504,7 +504,8 @@ def _predict(resume: object, job_description: object) -> dict[str, Any]:
     class_index = int(np.argmax(probabilities))
     suitability = LABELS[class_index]
     confidence = float(probabilities[class_index])
-    score = int(np.clip(np.rint(np.dot(probabilities, matcher.class_score_means)), 0, 100))
+    raw_score = float(np.dot(probabilities, matcher.class_score_means))
+    score = _clip_score(raw_score, suitability)
 
     classifier = matcher.estimator.named_steps["classifier"]
     try:
@@ -568,6 +569,7 @@ def _predict(resume: object, job_description: object) -> dict[str, Any]:
 
     return {
         "score": score,
+        "raw_score": raw_score,
         "suitability": suitability,
         "confidence": confidence,
         "matched_skills": matched,
@@ -588,6 +590,7 @@ def _failed_prediction(error: Exception) -> dict[str, Any]:
     detail = f"{type(error).__name__}: {error}"
     return {
         "score": 50,
+        "raw_score": 50.0,
         "suitability": "Partially Suitable",
         "confidence": 0.0,
         "matched_skills": [],

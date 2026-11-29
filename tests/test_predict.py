@@ -35,6 +35,14 @@ class PredictionTests(unittest.TestCase):
         self.assertIn(result["suitability"], {"Suitable", "Partially Suitable", "Unsuitable"})
         self.assertGreaterEqual(result["score"], 0)
         self.assertLessEqual(result["score"], 100)
+        self.assertIn("raw_score", result)
+        score_band = {
+            "Unsuitable": (0, 44),
+            "Partially Suitable": (45, 69),
+            "Suitable": (70, 100),
+        }[result["suitability"]]
+        self.assertGreaterEqual(result["score"], score_band[0])
+        self.assertLessEqual(result["score"], score_band[1])
         self.assertIn("Python", result["matched_skills"])
         self.assertEqual(result["missing_mandatory_skills"], [])
         self.assertEqual(result["experience_assessment"]["status"], "meets")

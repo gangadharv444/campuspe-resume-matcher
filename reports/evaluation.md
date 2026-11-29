@@ -4,53 +4,63 @@ Selected model: **Random Forest**. The report evaluates the regular held-out tes
 
 ## Held-out evaluation metrics
 
+Raw scores are the unclipped calibrated-probability expectation. Displayed scores are rounded to integers and clipped to the predicted class band (0–44, 45–69, or 70–100).
+
 ### Test
 
-- Macro-F1: **0.902**
-- Balanced accuracy: **0.904**
-- Accuracy: **0.901**
-- Score MAE: **5.37**
-- Score Spearman correlation: **0.890**
-- Multiclass ROC-AUC (OvR macro): **0.945**
+- Macro-F1: **0.879**
+- Balanced accuracy: **0.877**
+- Accuracy: **0.877**
+- Raw-score MAE before clipping: **5.79**
+- Raw-score Spearman before clipping: **0.889**
+- Displayed-score MAE after clipping: **5.76**
+- Displayed-score Spearman after clipping: **0.891**
+- Score-band disagreement before clipping: **3 / 1200 (0.3%)**
+- Score-band disagreement after clipping: **0 / 1200 (0.0%)**
+- Multiclass ROC-AUC (OvR macro): **0.941**
+- Top-label expected calibration error: **0.052**
+
+| Class              | Precision | Recall | F1    | Support |
+| ------------------ | --------- | ------ | ----- | ------- |
+| Unsuitable         | 0.952     | 0.899  | 0.925 | 328     |
+| Partially Suitable | 0.811     | 0.853  | 0.831 | 341     |
+| Suitable           | 0.880     | 0.880  | 0.880 | 291     |
+
+Confusion matrix (rows are actual; columns are predicted):
+
+| Actual             | Unsuitable | Partially Suitable | Suitable |
+| ------------------ | ---------- | ------------------ | -------- |
+| Unsuitable         | 295        | 33                 | 0        |
+| Partially Suitable | 15         | 291                | 35       |
+| Suitable           | 0          | 35                 | 256      |
+
+### Test Unseen Family
+
+- Macro-F1: **0.863**
+- Balanced accuracy: **0.859**
+- Accuracy: **0.859**
+- Raw-score MAE before clipping: **5.62**
+- Raw-score Spearman before clipping: **0.877**
+- Displayed-score MAE after clipping: **5.60**
+- Displayed-score Spearman after clipping: **0.879**
+- Score-band disagreement before clipping: **4 / 1200 (0.3%)**
+- Score-band disagreement after clipping: **0 / 1200 (0.0%)**
+- Multiclass ROC-AUC (OvR macro): **0.938**
 - Top-label expected calibration error: **0.040**
 
 | Class              | Precision | Recall | F1    | Support |
 | ------------------ | --------- | ------ | ----- | ------- |
-| Unsuitable         | 0.949     | 0.905  | 0.927 | 328     |
-| Partially Suitable | 0.873     | 0.848  | 0.860 | 341     |
-| Suitable           | 0.883     | 0.959  | 0.919 | 291     |
+| Unsuitable         | 0.947     | 0.835  | 0.888 | 407     |
+| Partially Suitable | 0.752     | 0.890  | 0.815 | 419     |
+| Suitable           | 0.922     | 0.850  | 0.885 | 374     |
 
 Confusion matrix (rows are actual; columns are predicted):
 
 | Actual             | Unsuitable | Partially Suitable | Suitable |
 | ------------------ | ---------- | ------------------ | -------- |
-| Unsuitable         | 297        | 30                 | 1        |
-| Partially Suitable | 16         | 289                | 36       |
-| Suitable           | 0          | 12                 | 279      |
-
-### Test Unseen Family
-
-- Macro-F1: **0.894**
-- Balanced accuracy: **0.895**
-- Accuracy: **0.892**
-- Score MAE: **4.99**
-- Score Spearman correlation: **0.879**
-- Multiclass ROC-AUC (OvR macro): **0.942**
-- Top-label expected calibration error: **0.037**
-
-| Class              | Precision | Recall | F1    | Support |
-| ------------------ | --------- | ------ | ----- | ------- |
-| Unsuitable         | 0.945     | 0.840  | 0.889 | 407     |
-| Partially Suitable | 0.825     | 0.878  | 0.851 | 419     |
-| Suitable           | 0.921     | 0.965  | 0.943 | 374     |
-
-Confusion matrix (rows are actual; columns are predicted):
-
-| Actual             | Unsuitable | Partially Suitable | Suitable |
-| ------------------ | ---------- | ------------------ | -------- |
-| Unsuitable         | 342        | 65                 | 0        |
-| Partially Suitable | 20         | 368                | 31       |
-| Suitable           | 0          | 13                 | 361      |
+| Unsuitable         | 340        | 67                 | 0        |
+| Partially Suitable | 19         | 373                | 27       |
+| Suitable           | 0          | 56                 | 318      |
 
 Calibration curves: [evaluation_calibration.png](figures/evaluation_calibration.png)
 
@@ -60,10 +70,10 @@ Learning-curve scores use a three-fold GroupKFold on training `jd_id` groups; th
 
 | training_rows | train_macro_f1 | train_std | validation_macro_f1 | validation_std |
 | ------------- | -------------- | --------- | ------------------- | -------------- |
-| 640.000       | 0.921          | 0.009     | 0.889               | 0.005          |
-| 1280.000      | 0.921          | 0.005     | 0.901               | 0.011          |
-| 1920.000      | 0.921          | 0.001     | 0.908               | 0.011          |
-| 2560.000      | 0.925          | 0.004     | 0.911               | 0.010          |
+| 640.000       | 0.921          | 0.009     | 0.878               | 0.012          |
+| 1280.000      | 0.915          | 0.003     | 0.889               | 0.012          |
+| 1920.000      | 0.919          | 0.002     | 0.894               | 0.009          |
+| 2560.000      | 0.922          | 0.004     | 0.897               | 0.012          |
 
 Learning curve: [evaluation_learning_curve.png](figures/evaluation_learning_curve.png)
 
@@ -86,53 +96,53 @@ Cohort macro-F1 uses all three labels, with zero for a class absent from a small
 
 | split              | job_family                | n       | macro_f1 | balanced_accuracy |
 | ------------------ | ------------------------- | ------- | -------- | ----------------- |
-| test               | DevOps and cloud          | 120.000 | 0.942    | 0.946             |
-| test               | data and machine learning | 120.000 | 0.876    | 0.876             |
-| test               | finance and accounting    | 120.000 | 0.916    | 0.922             |
+| test               | DevOps and cloud          | 120.000 | 0.899    | 0.899             |
+| test               | data and machine learning | 120.000 | 0.843    | 0.840             |
+| test               | finance and accounting    | 120.000 | 0.892    | 0.895             |
 | test               | human resources           | 120.000 | 0.910    | 0.911             |
-| test               | marketing                 | 120.000 | 0.869    | 0.870             |
-| test               | sales                     | 120.000 | 0.900    | 0.901             |
-| test               | software development      | 120.000 | 0.925    | 0.930             |
-| test               | web and frontend          | 120.000 | 0.876    | 0.876             |
-| test_unseen_family | design                    | 600.000 | 0.862    | 0.864             |
-| test_unseen_family | operations                | 600.000 | 0.926    | 0.926             |
+| test               | marketing                 | 120.000 | 0.837    | 0.834             |
+| test               | sales                     | 120.000 | 0.883    | 0.883             |
+| test               | software development      | 120.000 | 0.917    | 0.919             |
+| test               | web and frontend          | 120.000 | 0.845    | 0.842             |
+| test_unseen_family | design                    | 600.000 | 0.825    | 0.819             |
+| test_unseen_family | operations                | 600.000 | 0.900    | 0.898             |
 
 ### Seniority
 
 | split              | seniority | n       | macro_f1 | balanced_accuracy |
 | ------------------ | --------- | ------- | -------- | ----------------- |
-| test               | Entry     | 960.000 | 0.902    | 0.904             |
-| test_unseen_family | Associate | 240.000 | 0.897    | 0.898             |
-| test_unseen_family | Entry     | 240.000 | 0.890    | 0.893             |
-| test_unseen_family | Lead      | 240.000 | 0.890    | 0.888             |
-| test_unseen_family | Mid-Level | 240.000 | 0.898    | 0.900             |
-| test_unseen_family | Senior    | 240.000 | 0.897    | 0.896             |
+| test               | Entry     | 960.000 | 0.879    | 0.877             |
+| test_unseen_family | Associate | 240.000 | 0.845    | 0.841             |
+| test_unseen_family | Entry     | 240.000 | 0.878    | 0.878             |
+| test_unseen_family | Lead      | 240.000 | 0.837    | 0.832             |
+| test_unseen_family | Mid-Level | 240.000 | 0.886    | 0.885             |
+| test_unseen_family | Senior    | 240.000 | 0.865    | 0.862             |
 
 ### Resume quality
 
 | split              | resume_quality | n       | macro_f1 | balanced_accuracy |
 | ------------------ | -------------- | ------- | -------- | ----------------- |
 | test               | Clean          | 4.000   | 0.667    | 1.000             |
-| test               | Missing-info   | 217.000 | 0.842    | 0.838             |
-| test               | Noisy          | 739.000 | 0.918    | 0.919             |
+| test               | Missing-info   | 217.000 | 0.822    | 0.814             |
+| test               | Noisy          | 739.000 | 0.893    | 0.893             |
 | test_unseen_family | Clean          | 2.000   | 0.222    | 0.500             |
-| test_unseen_family | Missing-info   | 254.000 | 0.874    | 0.873             |
-| test_unseen_family | Noisy          | 944.000 | 0.900    | 0.900             |
+| test_unseen_family | Missing-info   | 254.000 | 0.850    | 0.847             |
+| test_unseen_family | Noisy          | 944.000 | 0.867    | 0.862             |
 
 ### Held-out unseen families
 
-Overall unseen-family macro-F1: **0.894** on 1200 pairs.
+Overall unseen-family macro-F1: **0.863** on 1200 pairs.
 
 | job_family | n       | macro_f1 | balanced_accuracy |
 | ---------- | ------- | -------- | ----------------- |
-| design     | 600.000 | 0.862    | 0.864             |
-| operations | 600.000 | 0.926    | 0.926             |
+| design     | 600.000 | 0.825    | 0.819             |
+| operations | 600.000 | 0.900    | 0.898             |
 
 ## 98% accuracy sanity check
 
-The selected model's measured regular-test accuracy is **0.901**; this is not a 98% claim.
-- Label shuffle: grouped validation macro-F1 **0.342 ± 0.035** after shuffling only the training labels.
-- Split leakage: random KFold macro-F1 **0.915 ± 0.009** with 100.0% of validation rows sharing a JD with training; GroupKFold macro-F1 **0.913 ± 0.020** with 0.0% JD overlap.
+The selected model's measured regular-test accuracy is **0.877**; this is not a 98% claim.
+- Label shuffle: grouped validation macro-F1 **0.350 ± 0.027** after shuffling only the training labels.
+- Split leakage: random KFold macro-F1 **0.900 ± 0.010** with 100.0% of validation rows sharing a JD with training; GroupKFold macro-F1 **0.899 ± 0.020** with 0.0% JD overlap.
 - Trivial majority-class baseline: predicts **Partially Suitable** for every test row; macro-F1 **0.175**, accuracy **0.355**.
 The synthetic test set therefore supports neither an unqualified 98% accuracy statement nor random pair-level splitting as an estimate for unseen-JD performance.
 
@@ -144,18 +154,22 @@ The synthetic test set therefore supports neither an unqualified 98% accuracy st
 - Transition destination extraction accuracy: 0.0% before → 100.0% after on 151 unique held-out transition resumes.
 - Mean contextual-skill omission ratio on 729 held-out resumes with skills and projects: 0.994 before → 0.708 after.
 
-Held-out model metrics before the fixes use the preserved pre-fix training log; after metrics use the retrained model on the same pair IDs.
-
-| Split              | Before macro-F1 | After macro-F1 | Delta macro-F1 | Before balanced accuracy | After balanced accuracy | Before score MAE | After score MAE |
-| ------------------ | --------------- | -------------- | -------------- | ------------------------ | ----------------------- | ---------------- | --------------- |
-| test               | 0.889           | 0.902          | +0.013         | 0.891                    | 0.904                   | 5.43             | 5.37            |
-| test_unseen_family | 0.879           | 0.894          | +0.016         | 0.879                    | 0.895                   | 5.07             | 4.99            |
+No baseline experiment log was supplied; rerun with `--baseline-log PATH` to add pre-fix model metrics.
 
 ## Misclassified and hard cases
 
 The following eight examples are high-confidence errors from the regular test and unseen-family splits. Root-cause categories are evidence-based triage hypotheses, not hidden generator scenario labels. Each proposal includes a measurable validation target.
 
-### 1. `pair_004811` — Label noise
+### 1. `pair_004947` — Alias missed
+
+- Split/family: `test_unseen_family` / design
+- True label: **Partially Suitable**; prediction: **Suitable** (confidence 0.981); score: 55.
+- Features: `{'mandatory_skill_coverage': 0.75, 'preferred_skill_coverage': 0.5, 'resume_skills_missing': 0.0, 'role_family_similarity': 1.0, 'experience_gap': 0.0, 'experience_missing': 0.0, 'education_match': 1.0, 'education_missing': 0.0, 'keyword_stuffing_indicator': 1.0, 'skill_density': 0.188}`
+- Resume snippet: “CAREER OBJECTIVE Design professional with experience in user journey mapping / Adobe XD and Figma. TOOLS AND METHODS user journey mapping &#124; Adobe XD &#124; Figma &#124; motion design &#124; design critique &#124; Adobe Photoshop &#124; typography &#124; interaction design &#124; iconography &#124; color theory &#124; layout”
+- JD snippet: “Senior Design Specialist &#124; Senior &#124; design Core requirements (3+ years): visual storytelling; motion design; Adobe Photoshop and brand identity design. Bonus background: layout design and UX research. Education requireme”
+- Measurable proposal: Add a regression test for the displayed alias and require 100% extraction of that alias in the fixture before changing the fuzzy threshold.
+
+### 2. `pair_004811` — Label noise
 
 - Split/family: `test_unseen_family` / design
 - True label: **Partially Suitable**; prediction: **Suitable** (confidence 0.993); score: 88.
@@ -164,16 +178,16 @@ The following eight examples are high-confidence errors from the regular test an
 - JD snippet: “Entry Design Specialist Role family: design Seniority: Entry Minimum experience: 7 years. Required skills: typography; animation; interaction design and brand identity design. Preferred skills: user journey mapping and i”
 - Measurable proposal: Audit the score/class disagreement cohort and report its macro-F1 separately; do not overwrite labels from the noisy score without reviewing the documented perturbation.
 
-### 2. `pair_002039` — Missing info
+### 3. `pair_003407` — Missing info
 
-- Split/family: `test` / DevOps and cloud
-- True label: **Partially Suitable**; prediction: **Unsuitable** (confidence 0.974); score: 55.
-- Features: `{'mandatory_skill_coverage': 0.0, 'preferred_skill_coverage': 0.0, 'resume_skills_missing': 0.0, 'role_family_similarity': 0.0, 'experience_gap': 8.0, 'experience_missing': 0.0, 'education_match': 1.0, 'education_missing': 1.0, 'keyword_stuffing_indicator': 0.5, 'skill_density': 0.095}`
-- Resume snippet: “TECHNICAL TOOLKIT C#, design patterns CAREER HISTORY Experience: 9 years across software development roles. Selected work: delivered improvements using design patterns.”
-- JD snippet: “We are hiring a Entry Devops And Cloud Specialist (DevOps and cloud). Candidates should bring at least 1 years of experience and demonstrate GitHub Actions; Grafana; observability and incident response. Knowledge of Open”
+- Split/family: `test` / finance and accounting
+- True label: **Partially Suitable**; prediction: **Suitable** (confidence 0.945); score: 69.
+- Features: `{'mandatory_skill_coverage': 0.5, 'preferred_skill_coverage': 1.0, 'resume_skills_missing': 0.0, 'role_family_similarity': 1.0, 'experience_gap': 'unknown', 'experience_missing': 1.0, 'education_match': 1.0, 'education_missing': 1.0, 'keyword_stuffing_indicator': 'unknown', 'skill_density': 0.333}`
+- Resume snippet: “PROFESSIONAL SUMMARY Finance And Accounting professional with experience in payroll accounting; AP and tax preparation. TECHNICAL TOOLKIT payroll accounting, AP, tax preparation, internal controls, discounted cash flow, financial analysis, cost accounting, AR, accounting, account”
+- JD snippet: “POSITION — Entry Finance And Accounting Specialist Must have • SAP FI • account reconciliation • treasury • GAAP Nice to have: NetSuite and payroll accounting. Experience: 10+ years. Education: no specific degree. Team: ”
 - Measurable proposal: Keep this cohort separate and track its macro-F1 plus extraction-missing rate; reject any change that converts unknown evidence into a confirmed mismatch.
 
-### 3. `pair_001212` — Keyword stuffing
+### 4. `pair_001212` — Keyword stuffing
 
 - Split/family: `test` / web and frontend
 - True label: **Suitable**; prediction: **Partially Suitable** (confidence 0.994); score: 71.
@@ -182,22 +196,13 @@ The following eight examples are high-confidence errors from the regular test an
 - JD snippet: “Entry Web And Frontend Specialist Role family: web and frontend Seniority: Entry Minimum experience: 7 years. Required skills: Remix / Svelte / Angular and Redux. Preferred skills: web security and Next.js. Education: no”
 - Measurable proposal: Compare error rate for listed skills with and without experience/project mentions; verify the contextual-skill indicator on at least 100 held-out resumes.
 
-### 4. `pair_004416` — Label noise
+### 5. `pair_004416` — Label noise
 
 - Split/family: `test` / sales
 - True label: **Partially Suitable**; prediction: **Suitable** (confidence 0.993); score: 78.
-- Features: `{'mandatory_skill_coverage': 0.5, 'preferred_skill_coverage': 0.0, 'resume_skills_missing': 0.0, 'role_family_similarity': 1.0, 'experience_gap': 8.0, 'experience_missing': 0.0, 'education_match': 1.0, 'education_missing': 0.0, 'keyword_stuffing_indicator': 0.625, 'skill_density': 0.119}`
+- Features: `{'mandatory_skill_coverage': 0.667, 'preferred_skill_coverage': 0.0, 'resume_skills_missing': 0.0, 'role_family_similarity': 1.0, 'experience_gap': 8.0, 'experience_missing': 0.0, 'education_match': 1.0, 'education_missing': 0.0, 'keyword_stuffing_indicator': 0.625, 'skill_density': 0.119}`
 - Resume snippet: “PROFESSIONAL SUMMARY - Sales professional with experience in account management; lead qualification and inbound sales. TECHNICAL TOOLKIT - account management - lead qualification - inbound sales - MEDDIC - sales operations - customer retention - key account strategy - customer su”
 - JD snippet: “We are hiring a Entry Sales Specialist (sales). Candidates should bring at least 1 years of experience and demonstrate sales enablement / sales operations / product demonstrations and MEDDIC. Knowledge of channel sales a”
-- Measurable proposal: Audit the score/class disagreement cohort and report its macro-F1 separately; do not overwrite labels from the noisy score without reviewing the documented perturbation.
-
-### 5. `pair_002216` — Label noise
-
-- Split/family: `test` / DevOps and cloud
-- True label: **Partially Suitable**; prediction: **Suitable** (confidence 0.991); score: 81.
-- Features: `{'mandatory_skill_coverage': 0.5, 'preferred_skill_coverage': 0.5, 'resume_skills_missing': 0.0, 'role_family_similarity': 1.0, 'experience_gap': 12.0, 'experience_missing': 0.0, 'education_match': 1.0, 'education_missing': 0.0, 'keyword_stuffing_indicator': 0.786, 'skill_density': 0.182}`
-- Resume snippet: “SUMMARY Devops And Cloud professional with experience in Nginx, Argo CD and site reliability engineering. SKILLS Nginx &#124; Argo CD &#124; site reliability engineering &#124; Linux administration &#124; serverless computing &#124; OpenTelemetry &#124; Ansible &#124; Helm &#124; Bash scripting &#124; Grafana &#124; Docker &#124; Git”
-- JD snippet: “POSITION — Entry Devops And Cloud Specialist Must have • secrets management • Bash scripting • Jenkins • Linux administration Nice to have: Git and Argo CD. Experience: 2+ years. Education: no specific degree. Team: DevO”
 - Measurable proposal: Audit the score/class disagreement cohort and report its macro-F1 separately; do not overwrite labels from the noisy score without reviewing the documented perturbation.
 
 ### 6. `pair_003015` — Label noise
@@ -209,20 +214,20 @@ The following eight examples are high-confidence errors from the regular test an
 - JD snippet: “Entry Finance And Accounting Specialist Role family: finance and accounting Seniority: Entry Minimum experience: 3 years. Required skills: NetSuite / Excel / budgeting and financial analysis. Preferred skills: QuickBooks”
 - Measurable proposal: Audit the score/class disagreement cohort and report its macro-F1 separately; do not overwrite labels from the noisy score without reviewing the documented perturbation.
 
-### 7. `pair_005617` — Label noise
-
-- Split/family: `test_unseen_family` / operations
-- True label: **Partially Suitable**; prediction: **Suitable** (confidence 0.990); score: 73.
-- Features: `{'mandatory_skill_coverage': 0.5, 'preferred_skill_coverage': 0.5, 'resume_skills_missing': 0.0, 'role_family_similarity': 1.0, 'experience_gap': -1.0, 'experience_missing': 0.0, 'education_match': 1.0, 'education_missing': 0.0, 'keyword_stuffing_indicator': 1.0, 'skill_density': 0.241}`
-- Resume snippet: “PROFILE Operations professional with experience in resource allocation / operational reporting and logistics. CORE SKILLS resource allocation, operational reporting, logistics, capacity planning, facilities management, compliance management, program management, customer support o”
-- JD snippet: “We are hiring a Entry Operations Specialist (operations). Candidates should bring at least 7 years of experience and demonstrate procurement, supply chain management, root cause analysis and compliance management. Knowle”
-- Measurable proposal: Audit the score/class disagreement cohort and report its macro-F1 separately; do not overwrite labels from the noisy score without reviewing the documented perturbation.
-
-### 8. `pair_004008` — Label noise
+### 7. `pair_004008` — Label noise
 
 - Split/family: `test` / human resources
 - True label: **Partially Suitable**; prediction: **Suitable** (confidence 0.988); score: 87.
 - Features: `{'mandatory_skill_coverage': 0.75, 'preferred_skill_coverage': 0.0, 'resume_skills_missing': 0.0, 'role_family_similarity': 1.0, 'experience_gap': -1.0, 'experience_missing': 0.0, 'education_match': 1.0, 'education_missing': 0.0, 'keyword_stuffing_indicator': 0.667, 'skill_density': 0.132}`
 - Resume snippet: “SUMMARY - Human Resources professional with experience in succession planning, organizational development and performance management. SKILLS - succession planning - organizational development - performance management - HRIS - candidate sourcing - applicant tracking systems - Work”
 - JD snippet: “POSITION — Entry Human Resources Specialist Must have • background screening • succession planning • leave administration • HRIS Nice to have: conflict resolution and talent acquisition. Experience: 3+ years. Education: ”
+- Measurable proposal: Audit the score/class disagreement cohort and report its macro-F1 separately; do not overwrite labels from the noisy score without reviewing the documented perturbation.
+
+### 8. `pair_000019` — Label noise
+
+- Split/family: `test` / software development
+- True label: **Partially Suitable**; prediction: **Suitable** (confidence 0.986); score: 75.
+- Features: `{'mandatory_skill_coverage': 0.5, 'preferred_skill_coverage': 0.0, 'resume_skills_missing': 0.0, 'role_family_similarity': 1.0, 'experience_gap': 8.0, 'experience_missing': 0.0, 'education_match': 1.0, 'education_missing': 0.0, 'keyword_stuffing_indicator': 0.75, 'skill_density': 0.171}`
+- Resume snippet: “PROFESSIONAL SUMMARY - Software Development professional with experience in Express.js; Django and Scala. TECHNICAL TOOLKIT - Express.js - Django - Scala - distributed systems - GraphQL - API security - integration testing - Python - Spring Boot - Swift - FastAPI - Flask CAREER H”
+- JD snippet: “Entry Software Development Specialist Role family: software development Seniority: Entry Minimum experience: 2 years. Required skills: unit testing, Django, Ruby on Rails and Express.js. Preferred skills: Laravel and C#.”
 - Measurable proposal: Audit the score/class disagreement cohort and report its macro-F1 separately; do not overwrite labels from the noisy score without reviewing the documented perturbation.

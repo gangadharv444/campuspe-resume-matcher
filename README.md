@@ -123,13 +123,12 @@ The tested environment and measured prediction timing were:
 
 ## Score meaning
 
-The returned integer score is computed from calibrated class probabilities
-and training-set class-score averages. The bands below describe the
-synthetic label-generation thresholds, not guaranteed boundaries for the
-classifier's predicted class. `suitability` is selected by the largest
-calibrated class probability, so it may not always match the score band.
+`raw_score` is the unrounded expected score from calibrated class probabilities
+and training-set class-score averages. The returned integer `score` is rounded
+and clipped to the band for the probability-selected `suitability`, so its band
+always agrees with the predicted class.
 
-| Score | Synthetic label range | Interpretation |
+| Returned score band | `suitability` | Interpretation |
 | ---: | --- | --- |
 | 70-100 | Suitable | Stronger overall match on the generated criteria |
 | 45-69 | Partially Suitable | Mixed or partial evidence on the generated criteria |

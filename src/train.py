@@ -34,6 +34,11 @@ from src.features import PairFeatureBuilder, load_pair_texts
 LOGGER = logging.getLogger(__name__)
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 LABELS = ("Unsuitable", "Partially Suitable", "Suitable")
+SCORE_BANDS = {
+    "Unsuitable": (0, 44),
+    "Partially Suitable": (45, 69),
+    "Suitable": (70, 100),
+}
 SEED = 42
 OUTER_FOLDS = 5
 INNER_FOLDS = 3
@@ -45,6 +50,13 @@ _BASE_FEATURES: dict[tuple[tuple[str, ...], tuple[str, ...]], pd.DataFrame] = {}
 _TRANSFORMED_FEATURES: dict[
     tuple[tuple[str, ...], tuple[str, ...], tuple[str, ...]], np.ndarray
 ] = {}
+
+
+def _clip_score(raw_score: float, label: str) -> int:
+    """Keep the displayed integer score inside the model's predicted class band."""
+    lower, upper = SCORE_BANDS[label]
+    return int(np.clip(np.rint(raw_score), lower, upper))
+
 
 FEATURE_GROUPS: dict[str, tuple[str, ...]] = {
     "input_quality": (
@@ -246,9 +258,12 @@ class SavedMatcher:
         )
         row = probabilities[0]
         confidence = float(np.max(row))
+        label = LABELS[int(np.argmax(row))]
+        raw_score = float(np.dot(row, self.class_score_means))
         return {
-            "label": LABELS[int(np.argmax(row))],
-            "score": float(np.dot(row, self.class_score_means)),
+            "label": label,
+            "score": _clip_score(raw_score, label),
+            "raw_score": raw_score,
             "probabilities": {
                 label: float(row[index]) for index, label in enumerate(LABELS)
             },

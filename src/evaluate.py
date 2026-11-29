@@ -42,6 +42,7 @@ from src.train import (
     SavedMatcher,
     _aligned_probabilities,
     _calibration_error,
+    _clip_score,
     _markdown_table,
 )
 from src.sanity_checks import _fit_and_measure_folds, _label_shuffle_check
@@ -81,12 +82,52 @@ def _score_predictions(matcher: SavedMatcher, probabilities: np.ndarray) -> np.n
     return probabilities @ matcher.class_score_means
 
 
+def _score_band_label(score: float) -> str:
+    """Translate a score into the documented 0–44, 45–69, or 70–100 band."""
+    if score < 45:
+        return "Unsuitable"
+    if score < 70:
+        return "Partially Suitable"
+    return "Suitable"
+
+
+def _clip_scores(raw_scores: np.ndarray, labels: Sequence[str]) -> np.ndarray:
+    """Apply the same predicted-class score bands as the public prediction API."""
+    return np.asarray(
+        [
+            _clip_score(float(score), str(label))
+            for score, label in zip(raw_scores, labels)
+        ],
+        dtype=int,
+    )
+
+
+def _score_band_disagreements(scores: np.ndarray, labels: Sequence[str]) -> np.ndarray:
+    """Flag scores whose class band conflicts with the probability-selected label."""
+    return np.asarray(
+        [
+            _score_band_label(float(score)) != str(label)
+            for score, label in zip(scores, labels)
+        ],
+        dtype=bool,
+    )
+
+
 def _metrics(matcher: SavedMatcher, pairs: pd.DataFrame) -> dict[str, Any]:
     """Measure classification, score, ranking, and calibration quality on one split."""
     probabilities = _probabilities(matcher, pairs)
     actual = pairs["label"].to_numpy()
     predicted = np.asarray(LABELS)[probabilities.argmax(axis=1)]
-    score_prediction = _score_predictions(matcher, probabilities)
+    raw_score_prediction = _score_predictions(matcher, probabilities)
+    clipped_score_prediction = _clip_scores(raw_score_prediction, predicted)
+    score_band_disagreements = _score_band_disagreements(
+        raw_score_prediction,
+        predicted,
+    )
+    clipped_band_disagreements = _score_band_disagreements(
+        clipped_score_prediction,
+        predicted,
+    )
     class_ids = np.asarray([LABELS.index(label) for label in actual])
     class_f1 = precision_recall_fscore_support(
         actual,
@@ -95,20 +136,38 @@ def _metrics(matcher: SavedMatcher, pairs: pd.DataFrame) -> dict[str, Any]:
         zero_division=0,
     )
     try:
-        score_correlation = float(spearmanr(pairs["score"], score_prediction).statistic)
+        score_correlation = float(
+            spearmanr(pairs["score"], raw_score_prediction).statistic
+        )
+        clipped_score_correlation = float(
+            spearmanr(pairs["score"], clipped_score_prediction).statistic
+        )
     except (ValueError, FloatingPointError):
         score_correlation = float("nan")
+        clipped_score_correlation = float("nan")
     return {
         "probabilities": probabilities,
         "predicted": predicted,
-        "score_prediction": score_prediction,
+        "score_prediction": raw_score_prediction,
+        "raw_score_prediction": raw_score_prediction,
+        "clipped_score_prediction": clipped_score_prediction,
         "macro_f1": float(
             f1_score(actual, predicted, labels=LABELS, average="macro", zero_division=0)
         ),
         "accuracy": float(accuracy_score(actual, predicted)),
         "balanced_accuracy": float(balanced_accuracy_score(actual, predicted)),
-        "score_mae": float(np.mean(np.abs(pairs["score"].to_numpy() - score_prediction))),
+        "score_mae": float(
+            np.mean(np.abs(pairs["score"].to_numpy() - raw_score_prediction))
+        ),
         "score_spearman": score_correlation,
+        "clipped_score_mae": float(
+            np.mean(np.abs(pairs["score"].to_numpy() - clipped_score_prediction))
+        ),
+        "clipped_score_spearman": clipped_score_correlation,
+        "score_band_disagreement_count": int(score_band_disagreements.sum()),
+        "score_band_disagreement_rate": float(score_band_disagreements.mean()),
+        "clipped_score_band_disagreement_count": int(clipped_band_disagreements.sum()),
+        "clipped_score_band_disagreement_rate": float(clipped_band_disagreements.mean()),
         "calibration_error": _calibration_error(probabilities, actual),
         "roc_auc_ovr": float(
             roc_auc_score(
@@ -739,6 +798,9 @@ def run_evaluation(
         "",
         "## Held-out evaluation metrics",
         "",
+        "Raw scores are the unclipped calibrated-probability expectation. Displayed scores are "
+        "rounded to integers and clipped to the predicted class band (0–44, 45–69, or 70–100).",
+        "",
     ]
     for split, result in metrics_by_split.items():
         lines.extend(
@@ -748,8 +810,17 @@ def run_evaluation(
                 f"- Macro-F1: **{result['macro_f1']:.3f}**",
                 f"- Balanced accuracy: **{result['balanced_accuracy']:.3f}**",
                 f"- Accuracy: **{result['accuracy']:.3f}**",
-                f"- Score MAE: **{result['score_mae']:.2f}**",
-                f"- Score Spearman correlation: **{result['score_spearman']:.3f}**",
+                f"- Raw-score MAE before clipping: **{result['score_mae']:.2f}**",
+                f"- Raw-score Spearman before clipping: **{result['score_spearman']:.3f}**",
+                f"- Displayed-score MAE after clipping: **{result['clipped_score_mae']:.2f}**",
+                f"- Displayed-score Spearman after clipping: "
+                f"**{result['clipped_score_spearman']:.3f}**",
+                f"- Score-band disagreement before clipping: "
+                f"**{result['score_band_disagreement_count']} / {len(split_pairs)} "
+                f"({result['score_band_disagreement_rate']:.1%})**",
+                f"- Score-band disagreement after clipping: "
+                f"**{result['clipped_score_band_disagreement_count']} / {len(split_pairs)} "
+                f"({result['clipped_score_band_disagreement_rate']:.1%})**",
                 f"- Multiclass ROC-AUC (OvR macro): **{result['roc_auc_ovr']:.3f}**",
                 f"- Top-label expected calibration error: **{result['calibration_error']:.3f}**",
                 "",
@@ -998,7 +1069,7 @@ def run_evaluation(
     )
     lines.extend(_render_cases(errors))
     output = report_path / "evaluation.md"
-    output.write_text("\n".join(lines) + "\n", encoding="utf-8")
+    output.write_text("\n".join(lines).rstrip() + "\n", encoding="utf-8")
     LOGGER.info("Evaluation written to %s", output)
     return output
 

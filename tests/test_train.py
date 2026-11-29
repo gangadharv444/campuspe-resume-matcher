@@ -125,5 +125,7 @@ def test_saved_matcher_returns_json_serializable_single_prediction():
     result = matcher.predict(None, "garbage input")
 
     assert result["label"] == "Suitable"
+    assert result["score"] == 70
+    assert result["raw_score"] == 63.0
     assert result["uncertain"] is True
     assert json.loads(json.dumps(result)) == result
