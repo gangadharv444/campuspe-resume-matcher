@@ -172,6 +172,16 @@ def _feature_value_text(
                     f"Matched {matched_count} of {total_count} recognised "
                     f"{skill_type} skills"
                 )
+    if name == "mandatory_skill_coverage" and features is not None:
+        matched_count = features.iloc[0].get("matched_mandatory_skill_count")
+        missing_count = features.iloc[0].get("missing_mandatory_skill_count")
+        if pd.notna(matched_count) and pd.notna(missing_count):
+            matched = int(round(float(matched_count)))
+            total = matched + int(round(float(missing_count)))
+            return (
+                f"Matched {matched} of {total} recognised mandatory skills; "
+                f"{label} was {value:.0%}"
+            )
     if name in {"missing_mandatory_skill_count", "missing_preferred_skill_count"}:
         skill_type = "mandatory" if name == "missing_mandatory_skill_count" else "preferred"
         count = int(round(value))
@@ -544,10 +554,10 @@ def _predict(resume: object, job_description: object) -> dict[str, Any]:
             suitability,
         )
     except Exception as error:
-        LOGGER.exception("SHAP explanation failed; using Random Forest feature importances.")
+        LOGGER.exception("SHAP explanation failed; using tree-model feature importances.")
         explanation = _importance_explanation(classifier, feature_names, feature_frame)
         warnings.append(
-            "SHAP explanation failed; a global Random Forest feature-importance explanation "
+            "SHAP explanation failed; a global tree-model feature-importance explanation "
             f"was used ({type(error).__name__})."
         )
 
