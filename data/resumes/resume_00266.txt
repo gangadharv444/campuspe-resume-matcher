@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in pandas / statistics and data quality.
+
+TECHNICAL TOOLKIT
+pandas, statistics, data quality, data visualization, deep learning, ML, XGBoost, feature engineering, recommender systems, computer vision, scikit-learn, PyTorch, probability, hyperparameter tuning, NLP
+
+CAREER HISTORY
+Experience: 1 years across data and machine learning roles.
+Selected work: delivered improvements using statistics / data quality and data visualization.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

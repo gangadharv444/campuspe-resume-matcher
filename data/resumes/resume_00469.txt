@@ -1,0 +1,11 @@
+SUMMARY
+Devops And Cloud professional with experience in DNS management, Amazon Web Services and Kubernetes.
+
+SKILLS
+DNS management, Amazon Web Services, Kubernetes, Jenkins, CloudFormation, Linux administration, Google Cloud Platform, GitLab CI, observability, Git, Nginx, GitHub Actions, Ansible
+
+EMPLOYMENT
+Experience: 22 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+Education: master's degree.

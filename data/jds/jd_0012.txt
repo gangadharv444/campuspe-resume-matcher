@@ -1,0 +1,3 @@
+Associate Software Development Specialist | Associate | software development
+Core requirements (10+ years): Flask / FastAPI / integration testing and unit testing.
+Bonus background: Go and API security. Education requirement: master's degree.

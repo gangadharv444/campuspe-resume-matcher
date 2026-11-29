@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in ML, data pipelines and MLOps.
+
+TOOLS AND METHODS
+ML, data pipelines, MLOps, XGBoost, time series, model evaluation, TensorFlow, neural networks, Jupyter
+
+PROJECT HIGHLIGHTS
+Experience: 6 years across data and machine learning roles.
+
+EDUCATION
+Education: associate degree.

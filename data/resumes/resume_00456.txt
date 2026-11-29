@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Jenkins, Docker and Ansible.
+
+TOOLS AND METHODS
+Jenkins | Docker | Ansible | CloudFormation | AWS | service mesh | cloud networking | site reliability engineering | OpenTelemetry | Helm | Bash scripting | Terraform | Grafana | Pulumi | GitLab CI | Nginx | Linux administration | strategic thinker | results-driven | fast learner | cross-functional
+
+PROJECT HIGHLIGHTS
+Experience: 4 years across DevOps and cloud roles.
+Selected work: delivered improvements using Docker / Ansible and CloudFormation.
+
+EDUCATION
+Education: bachelor's degree.

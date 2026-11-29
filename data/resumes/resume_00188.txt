@@ -1,0 +1,20 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in data quality; data visualization and scikit-learn.
+
+AREAS OF EXPERTISE
+- data quality
+- data visualization
+- scikit-learn
+- Jupyter
+- generative AI
+- embeddings
+- PyTorch
+- NumPy
+- time series
+
+SELECTED WORK
+- Experience: 14 years across data and machine learning roles.
+Selected work: delivered improvements using data visualization, scikit-learn and Jupyter.
+
+EDUCATION & TRAINING
+- Education: bootcamp certificate.

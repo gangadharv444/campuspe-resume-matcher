@@ -1,0 +1,25 @@
+PROFILE
+- Software Development professional with experience in Ruby / Rust and design patterns.
+
+CORE SKILLS
+- Ruby
+- Rust
+- design patterns
+- .NET
+- Python
+- concurrency
+- GraphQL
+- Express.js
+- Go
+- Swift
+- Scala
+- distributed systems
+- integration testing
+- system design
+
+EXPERIENCE
+- Experience: 3 years across software development roles.
+Selected work: delivered improvements using Rust / design patterns and .NET.
+
+EDUCATION
+- Education: bachelor's degree.

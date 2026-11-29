@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in Django, REST APIs and GraphQL.
+
+TECHNICAL TOOLKIT
+Django, REST APIs, GraphQL, Kotlin, concurrency, Scala, .NET, FastAPI, microservices, Express.js, API security, Ruby on Rails
+
+CAREER HISTORY
+Experience: 15 years across software development roles.
+Selected work: delivered improvements using REST APIs, GraphQL and Kotlin.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

@@ -1,0 +1,12 @@
+SUMMARY
+Devops And Cloud professional with experience in Pulumi; GitLab CI and Git.
+
+SKILLS
+Pulumi, GitLab CI, Git, observability, Docker, OpenTelemetry, serverless computing, Kubernetes, incident response, Linux administration, Argo CD, cloud networking
+
+EMPLOYMENT
+Experience: 11 years across DevOps and cloud roles.
+Selected work: delivered improvements using GitLab CI / Git and observability.
+
+QUALIFICATIONS
+Education: bachelor's degree.

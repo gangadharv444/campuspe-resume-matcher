@@ -1,0 +1,33 @@
+PROFESSIONAL SUMMARY
+- Transitioning from software development into web and frontend; transferable experience includes integration testing
+- Kotlin
+- microservices
+- design patterns
+- Scala
+- Django
+- REST API.
+
+TECHNICAL TOOLKIT
+- integration testing
+- Kotlin
+- microservices
+- design patterns
+- Scala
+- Django
+- REST APIs
+- design systems
+- C#
+- Ruby
+- unit testing
+- Java
+- Python
+- API security
+- Laravel
+- Remix
+
+CAREER HISTORY
+- Experience: 10 years across web and frontend roles.
+Selected work: delivered improvements using Kotlin, microservices and design patterns.
+
+ACADEMIC BACKGROUND
+- Education: bootcamp certificate.

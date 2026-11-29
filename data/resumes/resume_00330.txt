@@ -1,0 +1,11 @@
+PROFILE
+Web And Frontend professional with experience in Svelte / Next.js and Web Components.
+
+CORE SKILLS
+Svelte | Next.js | Web Components | TypeScript | HTML | responsive design | Jest | Remix | CSS | server-side rendering | javascript | frontend performance
+
+EXPERIENCE
+Experience: 0 years across web and frontend roles.
+
+EDUCATION
+Education: master's degree.

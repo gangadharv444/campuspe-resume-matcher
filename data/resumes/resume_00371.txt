@@ -1,0 +1,11 @@
+ABOUT ME
+Web And Frontend professional with experience in responsive design / Angular and JavaScript.
+
+AREAS OF EXPERTISE
+responsive design | Angular | JavaScript | server-side rendering | progressive web apps | Vite | frontend performance | Cypress | CSS | web security | web accessibility | Playwright | Redux | Nuxt
+
+SELECTED WORK
+Experience: 23 years across web and frontend roles.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

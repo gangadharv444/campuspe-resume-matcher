@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Web And Frontend professional with experience in Vue.js, frontend performance and Sass.
+
+TECHNICAL TOOLKIT
+Vue.js, frontend performance, Sass, browser APIs, HTML, Storybook, Svelte, Angular, React, web security, Playwright, progressive web apps
+
+CAREER HISTORY
+Experience: 10 years across web and frontend roles.
+Selected work: delivered improvements using frontend performance; Sass and browser APIs.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

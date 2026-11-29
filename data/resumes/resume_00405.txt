@@ -1,0 +1,20 @@
+PROFILE
+- Web And Frontend professional with experience in Webpack, responsive design and Jest.
+
+CORE SKILLS
+- Webpack
+- responsive design
+- Jest
+- Nuxt
+- web accessibility
+- HTML
+- Vite
+- Svelte
+- web security
+- Zustand
+
+EXPERIENCE
+- Experience: 1 years across web and frontend roles.
+
+EDUCATION
+- Education: bachelor's degree.

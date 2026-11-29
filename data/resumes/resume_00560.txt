@@ -1,0 +1,21 @@
+PROFESSIONAL SUMMARY
+- Devops And Cloud professional with experience in Terraform; Docker and Amazon Web Services.
+
+TECHNICAL TOOLKIT
+- Terraform
+- Docker
+- Amazon Web Services
+- Git
+- Nginx
+- Jenkins
+- CloudFormation
+- Google Cloud Platform
+- serverless computing
+- site reliability engineering
+
+CAREER HISTORY
+- Experience: 1 years across DevOps and cloud roles.
+Selected work: delivered improvements using Docker / Amazon Web Services and Git.
+
+ACADEMIC BACKGROUND
+- Education: doctoral degree.

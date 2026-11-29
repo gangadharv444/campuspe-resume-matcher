@@ -1,0 +1,12 @@
+SUMMARY
+Web And Frontend professional with experience in Angular, Tailwind CSS and Jest.
+
+SKILLS
+Angular, Tailwind CSS, Jest, responsive design, web accessibility, Nuxt, web security, Vue.js, Svelte, Sass, browser APIs
+
+EMPLOYMENT
+Experience: 8 years across web and frontend roles.
+Selected work: delivered improvements using Tailwind CSS / Jest and responsive design.
+
+QUALIFICATIONS
+Education: doctoral degree.

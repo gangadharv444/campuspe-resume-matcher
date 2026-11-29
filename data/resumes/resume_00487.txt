@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in cloud networking; observability and GitLab CI.
+
+TECHNICAL TOOLKIT
+cloud networking, observability, GitLab CI, Terraform, OpenTelemetry, Git, Google Cloud Platform, Ansible, DNS management
+
+CAREER HISTORY
+Experience: 7 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: bootcamp certificate.

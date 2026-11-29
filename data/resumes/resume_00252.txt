@@ -1,0 +1,12 @@
+PROFILE
+Data And Machine Learning professional with experience in LightGBM; recommender systems and XGBoost.
+
+CORE SKILLS
+LightGBM | recommender systems | XGBoost | CV | data quality | neural networks | deep learning | MLOps | experiment design | statistics | pandas | Jupyter | probability | TensorFlow | model evaluation | NumPy | PyTorch | strategic thinker | results-driven | fast learner | cross-functional
+
+EXPERIENCE
+Experience: 2 years across data and machine learning roles.
+Selected work: delivered improvements using recommender systems, XGBoost and CV.
+
+EDUCATION
+Education: bachelor's degree.

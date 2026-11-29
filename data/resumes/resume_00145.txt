@@ -1,0 +1,29 @@
+PROFESSIONAL SUMMARY
+- Transitioning from data and machine learning into software development; transferable experience includes PyTorch
+- probability
+- scikit-learn
+- LightGBM
+- natural language processing
+- generative.
+
+TECHNICAL TOOLKIT
+- PyTorch
+- probability
+- scikit-learn
+- LightGBM
+- natural language processing
+- generative AI
+- hyperparameter tuning
+- microservices
+- unit testing
+- TensorFlow
+- causal inference
+- statistics
+- data visualization
+- computer vision
+
+CAREER HISTORY
+- Experience: 15 years across software development roles.
+
+ACADEMIC BACKGROUND
+- Education: master's degree.

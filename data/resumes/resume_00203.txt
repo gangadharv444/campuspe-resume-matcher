@@ -1,0 +1,11 @@
+ABOUT ME
+Data And Machine Learning professional with experience in MLOps; data pipelines and scikit-learn.
+
+AREAS OF EXPERTISE
+MLOps, data pipelines, scikit-learn, experiment design, NumPy, deep learning, feature engineering, Jupyter
+
+SELECTED WORK
+Experience: 14 years across data and machine learning roles.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

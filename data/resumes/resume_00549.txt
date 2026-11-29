@@ -1,0 +1,12 @@
+ABOUT ME
+Devops And Cloud professional with experience in Nginx / Microsoft Azure and GCP.
+
+AREAS OF EXPERTISE
+Nginx, Microsoft Azure, GCP, observability, Terraform, DNS management, Git, site reliability engineering, identity and access management, GitHub Actions, Prometheus, Linux administration, OpenTelemetry, CloudFormation, incident response, secrets management, Helm, Docker, Pulumi, GitLab CI, strategic thinker, results-driven, fast learner, cross-functional
+
+SELECTED WORK
+Experience: 5 years across DevOps and cloud roles.
+Selected work: delivered improvements using Microsoft Azure, GCP and observability.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

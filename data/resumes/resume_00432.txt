@@ -1,0 +1,23 @@
+PROFESSIONAL SUMMARY
+- Web And Frontend professional with experience in web security, React and Remix.
+
+TECHNICAL TOOLKIT
+- web security
+- React
+- Remix
+- browser APIs
+- Nuxt
+- Vue.js
+- Angular
+- responsive design
+- Vite
+- web accessibility
+- design systems
+- Redux
+
+CAREER HISTORY
+- Experience: 8 years across web and frontend roles.
+Selected work: delivered improvements using React, Remix and browser APIs.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

@@ -1,0 +1,12 @@
+ABOUT ME
+Devops And Cloud professional with experience in Ansible / CloudFormation and observability.
+
+AREAS OF EXPERTISE
+Ansible, CloudFormation, observability, Prometheus, identity and access management, Kubernetes, Terraform, Docker, Grafana
+
+SELECTED WORK
+Experience: 2 years across DevOps and cloud roles.
+Selected work: delivered improvements using CloudFormation, observability and Prometheus.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

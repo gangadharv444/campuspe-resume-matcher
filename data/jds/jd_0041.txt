@@ -1,0 +1,11 @@
+POSITION — Entry Web And Frontend Specialist
+
+Must have
+• Zustand
+• Redux
+• React
+• Sass
+
+Nice to have: browser APIs and Angular.
+Experience: 2+ years. Education: no specific degree.
+Team: web and frontend; level: Entry.

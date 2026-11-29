@@ -1,0 +1,22 @@
+SUMMARY
+- Software Development professional with experience in GraphQL; Flask and PHP.
+
+SKILLS
+- GraphQL
+- Flask
+- PHP
+- Rust
+- Go
+- FastAPI
+- Spring Boot
+- Ruby on Rails
+- unit testing
+- Ruby
+- microservices
+
+EMPLOYMENT
+- Experience: 4 years across software development roles.
+Selected work: delivered improvements using Flask; PHP and Rust.
+
+QUALIFICATIONS
+- Education: associate degree.

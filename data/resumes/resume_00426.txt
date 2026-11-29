@@ -1,0 +1,11 @@
+ABOUT ME
+Web And Frontend professional with experience in Svelte, responsive design and Remix.
+
+AREAS OF EXPERTISE
+Svelte, responsive design, Remix, web accessibility, Tailwind CSS, JavaScript, CSS, frontend performance, Vite, Angular, browser APIs, Storybook, Vue.js, React, Webpack
+
+SELECTED WORK
+Experience: 12 years across web and frontend roles.
+
+EDUCATION & TRAINING
+Education: associate degree.

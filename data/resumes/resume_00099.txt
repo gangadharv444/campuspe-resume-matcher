@@ -1,0 +1,6 @@
+TECHNICAL TOOLKIT
+concurrency, C++, PHP
+
+CAREER HISTORY
+Experience: 3 years across software development roles.
+Selected work: delivered improvements using C++ and PHP.

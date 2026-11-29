@@ -1,0 +1,12 @@
+ABOUT ME
+Data And Machine Learning professional with experience in scikit-learn / data warehousing and deep learning.
+
+AREAS OF EXPERTISE
+scikit-learn, data warehousing, deep learning, statistics, machine learning, PyTorch, CV, data quality, MLOps, generative AI
+
+SELECTED WORK
+Experience: 10 years across data and machine learning roles.
+Selected work: delivered improvements using data warehousing; deep learning and statistics.
+
+EDUCATION & TRAINING
+Education: associate degree.

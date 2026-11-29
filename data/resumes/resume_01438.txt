@@ -1,0 +1,27 @@
+CAREER OBJECTIVE
+- Transitioning from DevOps and cloud into operations; transferable experience includes Pulumi
+- quality management
+- GitHub Actions
+- site reliability engineering
+- Git
+- Micros.
+
+TOOLS AND METHODS
+- Pulumi
+- quality management
+- GitHub Actions
+- site reliability engineering
+- Git
+- Microsoft Azure
+- Lean
+- Jenkins
+- serverless computing
+- service mesh
+- cloud networking
+
+PROJECT HIGHLIGHTS
+- Experience: 13 years across operations roles.
+Selected work: delivered improvements using quality management / GitHub Actions and site reliability engineering.
+
+EDUCATION
+- Education: master's degree.

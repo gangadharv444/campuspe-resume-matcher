@@ -1,0 +1,12 @@
+PROFILE
+Software Development professional with experience in FastAPI; Laravel and microservices.
+
+CORE SKILLS
+FastAPI | Laravel | microservices | concurrency | Elixir | C++ | Java | integration testing | Go
+
+EXPERIENCE
+Experience: 4 years across software development roles.
+Selected work: delivered improvements using Laravel, microservices and concurrency.
+
+EDUCATION
+Education: bachelor's degree.

@@ -1,0 +1,24 @@
+PROFESSIONAL SUMMARY
+- Web And Frontend professional with experience in Remix / design systems and CSS.
+
+TECHNICAL TOOLKIT
+- Remix
+- design systems
+- CSS
+- Sass
+- Nuxt
+- responsive design
+- Vue.js
+- Tailwind CSS
+- Web Components
+- TS
+- server-side rendering
+- progressive web apps
+- web accessibility
+
+CAREER HISTORY
+- Experience: 7 years across web and frontend roles.
+Selected work: delivered improvements using design systems, CSS and Sass.
+
+ACADEMIC BACKGROUND
+- Education: bootcamp certificate.

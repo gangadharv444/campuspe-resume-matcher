@@ -1,0 +1,6 @@
+TOOLS AND METHODS
+GitHub Actions | observability | Ansible
+
+PROJECT HIGHLIGHTS
+Experience: 4 years across DevOps and cloud roles.
+Selected work: delivered improvements using observability and Ansible.

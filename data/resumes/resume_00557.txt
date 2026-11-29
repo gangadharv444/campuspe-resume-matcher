@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Bash scripting / Grafana and Google Cloud Platform.
+
+TOOLS AND METHODS
+Bash scripting | Grafana | Google Cloud Platform | Amazon Web Services | Microsoft Azure | observability | Nginx | Pulumi | secrets management | Jenkins | Terraform | serverless computing | site reliability engineering | incident response | Ansible | CloudFormation | Kubernetes | Argo CD | strategic thinker | results-driven | fast learner | cross-functional
+
+PROJECT HIGHLIGHTS
+Experience: 9 years across DevOps and cloud roles.
+Selected work: delivered improvements using Grafana; Google Cloud Platform and Amazon Web Services.
+
+EDUCATION
+Education: bachelor's degree.

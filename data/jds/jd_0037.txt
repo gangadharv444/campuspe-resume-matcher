@@ -1,0 +1,11 @@
+POSITION — Associate Web And Frontend Specialist
+
+Must have
+• JavaScript
+• responsive design
+• Web Components
+• frontend performance
+
+Nice to have: Playwright and Webpack.
+Experience: 5+ years. Education: bachelor's degree.
+Team: web and frontend; level: Associate.

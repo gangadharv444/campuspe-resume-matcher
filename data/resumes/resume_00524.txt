@@ -1,0 +1,11 @@
+SUMMARY
+Devops And Cloud professional with experience in GCP, Git and Grafana.
+
+SKILLS
+GCP, Git, Grafana, secrets management, identity and access management, Microsoft Azure, DNS management, Argo CD, Pulumi, Jenkins, Ansible, Prometheus, GitLab CI, Amazon Web Services
+
+EMPLOYMENT
+Experience: 6 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

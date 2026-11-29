@@ -1,0 +1,12 @@
+ABOUT ME
+Software Development professional with experience in .NET, Pyhton and REST APIs.
+
+AREAS OF EXPERTISE
+.NET, Pyhton, REST APIs, Laravel, Ruby, Flask, Swift, Django, Express.js, Rust, distributed systems, Scala, Elixir, Spring Boot
+
+SELECTED WORK
+Experience: 2 years across software development roles.
+Selected work: delivered improvements using Pyhton / REST APIs and Laravel.
+
+EDUCATION & TRAINING
+Education: master's degree.

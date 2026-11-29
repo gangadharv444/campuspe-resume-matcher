@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in data quality / model evaluation and data warehousing.
+
+TOOLS AND METHODS
+data quality, model evaluation, data warehousing, recommender systems, deep learning, CV, pandas, time series, scikit-learn, Apache Spark, TensorFlow, machine learning

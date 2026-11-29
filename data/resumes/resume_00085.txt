@@ -1,0 +1,5 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in PHP, design patterns and .NET.
+
+TECHNICAL TOOLKIT
+PHP | design patterns | .NET | Kotlin | system design | Go | FastAPI | Laravel | Ruby | Python

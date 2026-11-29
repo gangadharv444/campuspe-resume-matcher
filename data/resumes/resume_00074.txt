@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in Express.js / system design and C++.
+
+TECHNICAL TOOLKIT
+Express.js, system design, C++, Swift, integration testing, REST APIs, Scala, PHP, unit testing, Flask, concurrency, Kotlin, Java, API security
+
+CAREER HISTORY
+Experience: 22 years across software development roles.
+Selected work: delivered improvements using system design; C++ and Swift.
+
+ACADEMIC BACKGROUND
+Education: doctoral degree.

@@ -1,0 +1,13 @@
+PROFILE
+- Data And Machine Learning professional with experience in Jupyter / generative AI and TensorFlow.
+
+CORE SKILLS
+- Jupyter
+- generative AI
+- TensorFlow
+- probability
+- feature engineering
+- statistics
+- deep learning
+- LightGBM
+- pandas

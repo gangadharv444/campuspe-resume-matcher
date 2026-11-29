@@ -1,0 +1,11 @@
+PROFILE
+Web And Frontend professional with experience in Web Components / Zustand and progressive web apps.
+
+CORE SKILLS
+Web Components, Zustand, progressive web apps, design systems, server-side rendering, Next.js, Sass, web security, Vue.js, Tailwind CSS, Redux, JS, Remix
+
+EXPERIENCE
+Experience: 7 years across web and frontend roles.
+
+EDUCATION
+Education: bachelor's degree.

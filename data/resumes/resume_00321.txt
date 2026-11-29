@@ -1,0 +1,20 @@
+CAREER OBJECTIVE
+- Web And Frontend professional with experience in web security / frontend performance and Playwright.
+
+TOOLS AND METHODS
+- web security
+- frontend performance
+- Playwright
+- design systems
+- browser APIs
+- Web Components
+- Jest
+- HTML
+- Remix
+- Vue.js
+
+PROJECT HIGHLIGHTS
+- Experience: 0 years across web and frontend roles.
+
+EDUCATION
+- Education: bachelor's degree.

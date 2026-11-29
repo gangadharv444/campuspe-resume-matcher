@@ -1,0 +1,12 @@
+ABOUT ME
+Data And Machine Learning professional with experience in probability / feature engineering and data quality.
+
+AREAS OF EXPERTISE
+probability, feature engineering, data quality, computer vision, data pipelines, time series, LightGBM, ML
+
+SELECTED WORK
+Experience: 13 years across data and machine learning roles.
+Selected work: delivered improvements using feature engineering / data quality and computer vision.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

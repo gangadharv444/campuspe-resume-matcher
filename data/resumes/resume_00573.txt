@@ -1,0 +1,24 @@
+PROFESSIONAL SUMMARY
+- Devops And Cloud professional with experience in service mesh; Bash scripting and incident response.
+
+TECHNICAL TOOLKIT
+- service mesh
+- Bash scripting
+- incident response
+- Argo CD
+- Docker
+- CloudFormation
+- GitLab CI
+- serverless computing
+- Ansible
+- Git
+- DNS management
+- site reliability engineering
+- GitHub Actions
+
+CAREER HISTORY
+- Experience: 19 years across DevOps and cloud roles.
+Selected work: delivered improvements using Bash scripting / incident response and Argo CD.
+
+ACADEMIC BACKGROUND
+- Education: doctoral degree.

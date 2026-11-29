@@ -1,0 +1,23 @@
+CAREER OBJECTIVE
+- Web And Frontend professional with experience in web security; Next.js and Angular.
+
+TOOLS AND METHODS
+- web security
+- Next.js
+- Angular
+- React
+- Playwright
+- Tailwind CSS
+- Vite
+- Svelte
+- Zustand
+- TypeScript
+- HTML
+- Vue.js
+
+PROJECT HIGHLIGHTS
+- Experience: 7 years across web and frontend roles.
+Selected work: delivered improvements using Next.js / Angular and React.
+
+EDUCATION
+- Education: bachelor's degree.

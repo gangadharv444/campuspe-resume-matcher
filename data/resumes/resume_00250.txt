@@ -1,0 +1,29 @@
+PROFILE
+- Data And Machine Learning professional with experience in PyTorch, pandas and NumPy.
+
+CORE SKILLS
+- PyTorch
+- pandas
+- NumPy
+- CV
+- natural language processing
+- neural networks
+- TensorFlow
+- MLOps
+- XGBoost
+- recommender systems
+- LightGBM
+- ML
+- data warehousing
+- statistics
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+EXPERIENCE
+- Experience: 5 years across data and machine learning roles.
+Selected work: delivered improvements using pandas; NumPy and CV.
+
+EDUCATION
+- Education: master's degree.

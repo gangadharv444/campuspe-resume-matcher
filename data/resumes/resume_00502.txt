@@ -1,0 +1,11 @@
+ABOUT ME
+Devops And Cloud professional with experience in site reliability engineering / GitHub Actions and OpenTelemetry.
+
+AREAS OF EXPERTISE
+site reliability engineering, GitHub Actions, OpenTelemetry, CloudFormation, service mesh, Helm, Prometheus, Terraform, Pulumi, Docker, observability, Jenkins, Linux administration, Bash scripting, DNS management
+
+SELECTED WORK
+Experience: 0 years across DevOps and cloud roles.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

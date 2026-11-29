@@ -1,0 +1,5 @@
+PROFILE
+Devops And Cloud professional with experience in GitHub Actions; Pulumi and secrets management.
+
+CORE SKILLS
+GitHub Actions | Pulumi | secrets management | Grafana | DNS management | Google Cloud Platform | Bash scripting | Docker | Kubernetes | Microsoft Azure | Prometheus

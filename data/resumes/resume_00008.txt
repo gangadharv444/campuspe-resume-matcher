@@ -1,0 +1,21 @@
+ABOUT ME
+- Software Development professional with experience in Express.js; Kotlin and Laravel.
+
+AREAS OF EXPERTISE
+- Express.js
+- Kotlin
+- Laravel
+- PHP
+- microservices
+- distributed systems
+- .NET
+- unit testing
+- Ruby on Rails
+- Ruby
+
+SELECTED WORK
+- Experience: 12 years across software development roles.
+Selected work: delivered improvements using Kotlin; Laravel and PHP.
+
+EDUCATION & TRAINING
+- Education: bootcamp certificate.

@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Linux administration / Prometheus and Jenkins.
+
+TECHNICAL TOOLKIT
+Linux administration, Prometheus, Jenkins, Terraform, k8s, Bash scripting, Nginx, CloudFormation
+
+CAREER HISTORY
+Experience: 17 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

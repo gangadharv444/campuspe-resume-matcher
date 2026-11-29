@@ -1,0 +1,20 @@
+PROFESSIONAL SUMMARY
+- Devops And Cloud professional with experience in Argo CD, site reliability engineering and service mesh.
+
+TECHNICAL TOOLKIT
+- Argo CD
+- site reliability engineering
+- service mesh
+- GCP
+- serverless computing
+- Grafana
+- GitLab CI
+- observability
+- identity and access management
+
+CAREER HISTORY
+- Experience: 12 years across DevOps and cloud roles.
+Selected work: delivered improvements using site reliability engineering / service mesh and GCP.
+
+ACADEMIC BACKGROUND
+- Education: master's degree.

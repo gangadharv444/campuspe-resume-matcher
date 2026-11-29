@@ -1,0 +1,22 @@
+CAREER OBJECTIVE
+- Web And Frontend professional with experience in web accessibility; Remix and design systems.
+
+TOOLS AND METHODS
+- web accessibility
+- Remix
+- design systems
+- web security
+- Vue.js
+- TypeScript
+- Playwright
+- Webpack
+- CSS
+- Sass
+- progressive web apps
+
+PROJECT HIGHLIGHTS
+- Experience: 2 years across web and frontend roles.
+Selected work: delivered improvements using Remix; design systems and web security.
+
+EDUCATION
+- Education: bachelor's degree.

@@ -1,0 +1,1 @@
+We are hiring a Lead Data And Machine Learning Specialist (data and machine learning). Candidates should bring at least 3 years of experience and demonstrate natural language processing / data quality / Jupyter and experiment design. Knowledge of data pipelines and Apache Spark is a plus. A no specific degree is required where specified by the role.

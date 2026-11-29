@@ -1,0 +1,11 @@
+PROFILE
+Data And Machine Learning professional with experience in NLP, pandas and hyperparameter tuning.
+
+CORE SKILLS
+NLP, pandas, hyperparameter tuning, recommender systems, MLOps, XGBoost, model evaluation, experiment design, data warehousing
+
+EXPERIENCE
+Experience: 13 years across data and machine learning roles.
+
+EDUCATION
+Education: bachelor's degree.

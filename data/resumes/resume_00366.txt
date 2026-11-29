@@ -1,0 +1,20 @@
+CAREER OBJECTIVE
+- Web And Frontend professional with experience in React; CSS and web accessibility.
+
+TOOLS AND METHODS
+- React
+- CSS
+- web accessibility
+- TypeScript
+- responsive design
+- Redux
+- Web Components
+- Nuxt
+- Zustand
+- Tailwind CSS
+
+PROJECT HIGHLIGHTS
+- Experience: 14 years across web and frontend roles.
+
+EDUCATION
+- Education: bachelor's degree.

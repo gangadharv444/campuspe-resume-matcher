@@ -1,0 +1,7 @@
+Senior Web And Frontend Specialist
+Role family: web and frontend
+Seniority: Senior
+Minimum experience: 1 years.
+Required skills: TypeScript; Sass; Playwright and React.
+Preferred skills: Cypress and Web Components.
+Education: master's degree.

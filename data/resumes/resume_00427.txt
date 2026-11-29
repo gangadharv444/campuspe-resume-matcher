@@ -1,0 +1,11 @@
+ABOUT ME
+Web And Frontend professional with experience in Cypress, CSS and Svelte.
+
+AREAS OF EXPERTISE
+Cypress | CSS | Svelte | Tailwind CSS | Vite | TypeScript | Jest | javascript | Zustand | Webpack | Web Components | frontend performance | Angular
+
+SELECTED WORK
+Experience: 1 years across web and frontend roles.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

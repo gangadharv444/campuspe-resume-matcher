@@ -1,0 +1,12 @@
+PROFILE
+Devops And Cloud professional with experience in site reliability engineering; Docker and Microsoft Azure.
+
+CORE SKILLS
+site reliability engineering, Docker, Microsoft Azure, Helm, serverless computing, Kubernetes, Nginx, Prometheus, Amazon Web Services, GitLab CI, cloud networking, OpenTelemetry, Linux administration, Terraform
+
+EXPERIENCE
+Experience: 12 years across DevOps and cloud roles.
+Selected work: delivered improvements using Docker / Microsoft Azure and Helm.
+
+EDUCATION
+Education: high school.

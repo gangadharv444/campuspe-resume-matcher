@@ -1,0 +1,5 @@
+SKILLS
+Microsoft Azure, Git, GitLab CI
+
+EMPLOYMENT
+Experience: 15 years across DevOps and cloud roles.

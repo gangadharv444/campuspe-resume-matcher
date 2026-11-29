@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Software Development professional with experience in FastAPI / microservices and API security.
+
+TOOLS AND METHODS
+FastAPI, microservices, API security, Go, Swift, Kotlin, Django, design patterns, Java, C#, .NET, Scala, Python, GraphQL
+
+PROJECT HIGHLIGHTS
+Experience: 19 years across software development roles.
+Selected work: delivered improvements using microservices; API security and Go.
+
+EDUCATION
+Education: bachelor's degree.

@@ -1,0 +1,11 @@
+PROFILE
+Devops And Cloud professional with experience in Grafana, incident response and service mesh.
+
+CORE SKILLS
+Grafana, incident response, service mesh, Microsoft Azure, GitHub Actions, Pulumi, Nginx, serverless computing, CloudFormation, Helm, secrets management
+
+EXPERIENCE
+Experience: 8 years across DevOps and cloud roles.
+
+EDUCATION
+Education: bachelor's degree.

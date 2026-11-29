@@ -1,0 +1,24 @@
+PROFILE
+- Web And Frontend professional with experience in web accessibility / progressive web apps and Webpack.
+
+CORE SKILLS
+- web accessibility
+- progressive web apps
+- Webpack
+- Remix
+- Vite
+- Svelte
+- web security
+- frontend performance
+- Angular
+- Jest
+- Zustand
+- TS
+- Cypress
+
+EXPERIENCE
+- Experience: 5 years across web and frontend roles.
+Selected work: delivered improvements using progressive web apps; Webpack and Remix.
+
+EDUCATION
+- Education: bachelor's degree.

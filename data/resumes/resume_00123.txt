@@ -1,0 +1,12 @@
+PROFILE
+Software Development professional with experience in Express.js, Ruby and Java.
+
+CORE SKILLS
+Express.js | Ruby | Java | Spring Boot | Rust | Elixir | Python | design patterns | Ruby on Rails | integration testing | Swift | Scala | Flask
+
+EXPERIENCE
+Experience: 7 years across software development roles.
+Selected work: delivered improvements using Ruby, Java and Spring Boot.
+
+EDUCATION
+Education: bootcamp certificate.

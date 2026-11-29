@@ -1,0 +1,30 @@
+ABOUT ME
+- Transitioning from DevOps and cloud into software development; transferable experience includes REST APIs
+- Jenkins
+- serverless computing
+- Terraform
+- GCP
+- DNS management
+- Scala
+- se.
+
+AREAS OF EXPERTISE
+- REST APIs
+- Jenkins
+- serverless computing
+- Terraform
+- GCP
+- DNS management
+- Scala
+- secrets management
+- site reliability engineering
+- service mesh
+- identity and access management
+- incident response
+
+SELECTED WORK
+- Experience: 1 years across software development roles.
+Selected work: delivered improvements using Jenkins, serverless computing and Terraform.
+
+EDUCATION & TRAINING
+- Education: high school.

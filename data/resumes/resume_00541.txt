@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Transitioning from data and machine learning into DevOps and cloud; transferable experience includes XGBoost | data warehousing | NumPy | natural language processing | model evaluation | Git .
+
+TECHNICAL TOOLKIT
+XGBoost | data warehousing | NumPy | natural language processing | model evaluation | Git | experiment design | MLOps | Google Cloud Platform | machine learning | causal inference | pandas
+
+CAREER HISTORY
+Experience: 2 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in XGBoost; Apache Spark and data quality.
+
+TOOLS AND METHODS
+XGBoost | Apache Spark | data quality | causal inference | data visualization | TensorFlow | feature engineering | embeddings | scikit-learn | data warehousing | hyperparameter tuning | Jupyter
+
+PROJECT HIGHLIGHTS
+Experience: 15 years across data and machine learning roles.
+Selected work: delivered improvements using Apache Spark, data quality and causal inference.
+
+EDUCATION
+Education: bachelor's degree.

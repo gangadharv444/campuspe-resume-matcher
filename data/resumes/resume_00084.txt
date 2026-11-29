@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Software Development professional with experience in Spring Boot / concurrency and Python.
+
+TOOLS AND METHODS
+Spring Boot | concurrency | Python | design patterns | Kotlin | C# | Express.js | PHP | system design | unit testing | Flask | GraphQL | Swift

@@ -1,0 +1,11 @@
+SUMMARY
+Web And Frontend professional with experience in web accessibility; Playwright and JavaScript.
+
+SKILLS
+web accessibility, Playwright, JavaScript, Jest, Angular, React, CSS, HTML, responsive design
+
+EMPLOYMENT
+Experience: 8 years across web and frontend roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

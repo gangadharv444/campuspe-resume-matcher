@@ -1,0 +1,8 @@
+CAREER OBJECTIVE
+Web And Frontend professional with experience in Sass; Angular and Cypress.
+
+TOOLS AND METHODS
+Sass, Angular, Cypress, Web Components, Zustand, Vite, Vue.js, Storybook, Tailwind CSS, Next.js, frontend performance, Playwright
+
+EDUCATION
+Education: associate degree.

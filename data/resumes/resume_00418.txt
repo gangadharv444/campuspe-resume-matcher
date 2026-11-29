@@ -1,0 +1,19 @@
+CAREER OBJECTIVE
+- Web And Frontend professional with experience in design systems; React and TS.
+
+TOOLS AND METHODS
+- design systems
+- React
+- TS
+- server-side rendering
+- Playwright
+- HTML
+- JavaScript
+- Vue.js
+- Tailwind CSS
+
+PROJECT HIGHLIGHTS
+- Experience: 4 years across web and frontend roles.
+
+EDUCATION
+- Education: bachelor's degree.

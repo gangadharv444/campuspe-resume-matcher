@@ -1,0 +1,34 @@
+PROFESSIONAL SUMMARY
+- Software Development professional with experience in Ruby on Rails; C# and GraphQL.
+
+TECHNICAL TOOLKIT
+- Ruby on Rails
+- C#
+- GraphQL
+- Flask
+- Django
+- Go
+- integration testing
+- .NET
+- Rust
+- API security
+- Elixir
+- Java
+- Swift
+- Scala
+- PHP
+- Python
+- unit testing
+- microservices
+- distributed systems
+- FastAPI
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+CAREER HISTORY
+- Experience: 3 years across software development roles.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

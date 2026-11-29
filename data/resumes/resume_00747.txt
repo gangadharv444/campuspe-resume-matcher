@@ -1,0 +1,33 @@
+PROFILE
+- Transitioning from data and machine learning into marketing; transferable experience includes probability
+- CV
+- PyTorch
+- experiment design
+- data warehousing
+- neural networks
+- embe.
+
+CORE SKILLS
+- probability
+- CV
+- PyTorch
+- experiment design
+- data warehousing
+- neural networks
+- embeddings
+- influencer marketing
+- pandas
+- XGBoost
+- recommender systems
+- landing page optimization
+- statistics
+- generative AI
+- machine learning
+- model evaluation
+
+EXPERIENCE
+- Experience: 9 years across marketing roles.
+Selected work: delivered improvements using CV, PyTorch and experiment design.
+
+EDUCATION
+- Education: bachelor's degree.

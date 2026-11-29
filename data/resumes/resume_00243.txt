@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Transitioning from software development into data and machine learning; transferable experience includes Flask | Express.js | Java | distributed systems | Jupyter | Go | design patterns | Elixir .
+
+TECHNICAL TOOLKIT
+Flask | Express.js | Java | distributed systems | Jupyter | Go | design patterns | Elixir | PHP | Django | Rust | Swift | statistics | unit testing
+
+CAREER HISTORY
+Experience: 9 years across data and machine learning roles.
+Selected work: delivered improvements using Express.js, Java and distributed systems.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

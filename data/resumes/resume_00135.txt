@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in design patterns; concurrency and Rust.
+
+TECHNICAL TOOLKIT
+design patterns, concurrency, Rust, Kotlin, Swift, integration testing, Django, Java
+
+CAREER HISTORY
+Experience: 1 years across software development roles.
+Selected work: delivered improvements using concurrency, Rust and Kotlin.
+
+ACADEMIC BACKGROUND
+Education: bootcamp certificate.

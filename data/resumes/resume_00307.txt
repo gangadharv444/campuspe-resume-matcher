@@ -1,0 +1,12 @@
+PROFILE
+Web And Frontend professional with experience in Angular / Redux and Svelte.
+
+CORE SKILLS
+Angular | Redux | Svelte | Nuxt | Remix | Sass | Vue.js | Jest | frontend performance
+
+EXPERIENCE
+Experience: 13 years across web and frontend roles.
+Selected work: delivered improvements using Redux; Svelte and Nuxt.
+
+EDUCATION
+Education: doctoral degree.

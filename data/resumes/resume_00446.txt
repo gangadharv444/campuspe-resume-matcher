@@ -1,0 +1,11 @@
+SUMMARY
+Transitioning from software development into web and frontend; transferable experience includes Kotlin | Spring Boot | REST APIs | Tailwind CSS | PHP | Scala | C++ | Rust | React | .NET.
+
+SKILLS
+Kotlin | Spring Boot | REST APIs | Tailwind CSS | PHP | Scala | C++ | Rust | React | .NET
+
+EMPLOYMENT
+Experience: 9 years across web and frontend roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Nginx; incident response and secrets management.
+
+TOOLS AND METHODS
+Nginx, incident response, secrets management, GitLab CI, Kubernetes, Bash scripting, identity and access management, Git, Google Cloud Platform, Ansible
+
+PROJECT HIGHLIGHTS
+Experience: 1 years across DevOps and cloud roles.
+Selected work: delivered improvements using incident response / secrets management and GitLab CI.
+
+EDUCATION
+Education: bachelor's degree.

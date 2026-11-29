@@ -1,0 +1,11 @@
+ABOUT ME
+Devops And Cloud professional with experience in Docker; Prometheus and Nginx.
+
+AREAS OF EXPERTISE
+Docker, Prometheus, Nginx, cloud networking, Grafana, site reliability engineering, serverless computing, Kubernetes, Jenkins
+
+SELECTED WORK
+Experience: 1 years across DevOps and cloud roles.
+
+EDUCATION & TRAINING
+Education: master's degree.

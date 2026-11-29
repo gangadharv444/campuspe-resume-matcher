@@ -1,0 +1,13 @@
+PROFILE
+- Data And Machine Learning professional with experience in feature engineering, neural networks and NLP.
+
+CORE SKILLS
+- feature engineering
+- neural networks
+- NLP
+- generative AI
+- computer vision
+- scikit-learn
+- pandas
+- Jupyter
+- deep learning

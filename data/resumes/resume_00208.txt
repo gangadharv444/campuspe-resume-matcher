@@ -1,0 +1,19 @@
+CAREER OBJECTIVE
+- Data And Machine Learning professional with experience in time series; data warehousing and embeddings.
+
+TOOLS AND METHODS
+- time series
+- data warehousing
+- embeddings
+- XGBoost
+- neural networks
+- statistics
+- pandas
+- MLOps
+- probability
+
+PROJECT HIGHLIGHTS
+- Experience: 10 years across data and machine learning roles.
+
+EDUCATION
+- Education: bachelor's degree.

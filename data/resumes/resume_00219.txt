@@ -1,0 +1,12 @@
+ABOUT ME
+Data And Machine Learning professional with experience in NLP; data warehousing and data quality.
+
+AREAS OF EXPERTISE
+NLP, data warehousing, data quality, NumPy, data visualization, machine learning, time series, TensorFlow, XGBoost, statistics, MLOps, Apache Spark
+
+SELECTED WORK
+Experience: 12 years across data and machine learning roles.
+Selected work: delivered improvements using data warehousing / data quality and NumPy.
+
+EDUCATION & TRAINING
+Education: master's degree.

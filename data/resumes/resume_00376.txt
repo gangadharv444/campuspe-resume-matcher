@@ -1,0 +1,5 @@
+SUMMARY
+Web And Frontend professional with experience in HTML, progressive web apps and Tailwind CSS.
+
+SKILLS
+HTML | progressive web apps | Tailwind CSS | Web Components | Angular | web security | browser APIs | frontend performance

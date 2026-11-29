@@ -1,0 +1,3 @@
+Mid-level Web And Frontend Specialist | Mid-level | web and frontend
+Core requirements (2+ years): Storybook / progressive web apps / Jest and TypeScript.
+Bonus background: Playwright and frontend performance. Education requirement: no specific degree.

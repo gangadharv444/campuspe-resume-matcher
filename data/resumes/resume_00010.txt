@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Software Development professional with experience in C#, REST APIs and microservices.
+
+TOOLS AND METHODS
+C#, REST APIs, microservices, Elixir, Java, .NET, Scala, distributed systems, system design, Django, Spring Boot, GraphQL, concurrency, integration testing
+
+PROJECT HIGHLIGHTS
+Experience: 7 years across software development roles.
+Selected work: delivered improvements using REST APIs, microservices and Elixir.
+
+EDUCATION
+Education: bachelor's degree.

@@ -1,0 +1,23 @@
+SUMMARY
+- Software Development professional with experience in C++, Spring Boot and Swift.
+
+SKILLS
+- C++
+- Spring Boot
+- Swift
+- integration testing
+- PHP
+- design patterns
+- Java
+- Rust
+- Ruby on Rails
+- FastAPI
+- Django
+- GraphQL
+- C#
+
+EMPLOYMENT
+- Experience: 10 years across software development roles.
+
+QUALIFICATIONS
+- Education: associate degree.

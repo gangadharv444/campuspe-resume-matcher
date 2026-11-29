@@ -1,0 +1,5 @@
+ABOUT ME
+Data And Machine Learning professional with experience in NumPy, Apache Spark and data warehousing.
+
+AREAS OF EXPERTISE
+NumPy | Apache Spark | data warehousing | causal inference | XGBoost | recommender systems | deep learning | scikit-learn | data visualization | experiment design | embeddings | data pipelines | neural networks | MLOps

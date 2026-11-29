@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Transitioning from web and frontend into software development; transferable experience includes Tailwind CSS | Jest | server-side rendering | browser APIs | responsive design | design sy.
+
+TOOLS AND METHODS
+Tailwind CSS | Jest | server-side rendering | browser APIs | responsive design | design systems | HTML | Next.js | Svelte | Redux | Django | Nuxt | Cypress | unit testing | Remix
+
+PROJECT HIGHLIGHTS
+Experience: 3 years across software development roles.
+Selected work: delivered improvements using Jest / server-side rendering and browser APIs.
+
+EDUCATION
+Education: bachelor's degree.

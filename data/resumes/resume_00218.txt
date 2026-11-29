@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in scikit-learn, experiment design and pandas.
+
+TECHNICAL TOOLKIT
+scikit-learn, experiment design, pandas, PyTorch, data warehousing, data quality, neural networks, data visualization, data pipelines
+
+CAREER HISTORY
+Experience: 1 years across data and machine learning roles.
+
+ACADEMIC BACKGROUND
+Education: associate degree.

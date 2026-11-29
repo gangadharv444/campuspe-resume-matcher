@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Ansible / cloud networking and identity and access management.
+
+TECHNICAL TOOLKIT
+Ansible, cloud networking, identity and access management, Docker, k8s, DNS management, OpenTelemetry, Helm, service mesh, Terraform, Bash scripting, Nginx, secrets management, Prometheus, Grafana, Jenkins, Pulumi, strategic thinker, results-driven, fast learner, cross-functional
+
+CAREER HISTORY
+Experience: 13 years across DevOps and cloud roles.
+Selected work: delivered improvements using cloud networking / identity and access management and Docker.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

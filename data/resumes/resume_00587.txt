@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Docker; site reliability engineering and Microsoft Azure.
+
+TOOLS AND METHODS
+Docker, site reliability engineering, Microsoft Azure, GitLab CI, CloudFormation, incident response, Kubernets, Nginx, Google Cloud Platform, Bash scripting
+
+PROJECT HIGHLIGHTS
+Experience: 3 years across DevOps and cloud roles.
+Selected work: delivered improvements using site reliability engineering; Microsoft Azure and GitLab CI.
+
+EDUCATION
+Education: bootcamp certificate.

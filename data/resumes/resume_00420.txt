@@ -1,0 +1,23 @@
+SUMMARY
+- Web And Frontend professional with experience in Remix / CSS and Svelte.
+
+SKILLS
+- Remix
+- CSS
+- Svelte
+- Web Components
+- TS
+- Nuxt
+- responsive design
+- Jest
+- browser APIs
+- Vite
+- frontend performance
+- Playwright
+
+EMPLOYMENT
+- Experience: 13 years across web and frontend roles.
+Selected work: delivered improvements using CSS / Svelte and Web Components.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

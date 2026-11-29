@@ -1,0 +1,5 @@
+ABOUT ME
+Web And Frontend professional with experience in Tailwind CSS, Sass and web accessibility.
+
+AREAS OF EXPERTISE
+Tailwind CSS, Sass, web accessibility, TS, Next.js, Nuxt, Vue.js, responsive design, Vite

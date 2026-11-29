@@ -1,0 +1,5 @@
+SUMMARY
+Data And Machine Learning professional with experience in statistics, feature engineering and pandas.
+
+SKILLS
+statistics, feature engineering, pandas, NLP, data visualization, recommender systems, data warehousing, generative AI, MLOps, probability

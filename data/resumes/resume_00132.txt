@@ -1,0 +1,11 @@
+PROFILE
+Software Development professional with experience in Go / design patterns and Scala.
+
+CORE SKILLS
+Go, design patterns, Scala, C++, Kotlin, microservices, Express.js, concurrency, Laravel, REST APIs, unit testing, Ruby, Spring Boot, system design
+
+EXPERIENCE
+Experience: 8 years across software development roles.
+
+EDUCATION
+Education: bachelor's degree.

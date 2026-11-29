@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Linux administration, Terraform and Kubernets.
+
+TECHNICAL TOOLKIT
+Linux administration, Terraform, Kubernets, DNS management, Git, Bash scripting, identity and access management, Jenkins, site reliability engineering, CloudFormation, serverless computing, Pulumi, GCP, Docker
+
+CAREER HISTORY
+Experience: 5 years across DevOps and cloud roles.
+Selected work: delivered improvements using Terraform; Kubernets and DNS management.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

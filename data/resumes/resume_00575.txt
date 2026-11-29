@@ -1,0 +1,12 @@
+PROFILE
+Devops And Cloud professional with experience in Bash scripting; Prometheus and k8s.
+
+CORE SKILLS
+Bash scripting | Prometheus | k8s | CloudFormation | Pulumi | secrets management | Google Cloud Platform | Helm | Nginx | Grafana | Amazon Web Services | cloud networking
+
+EXPERIENCE
+Experience: 23 years across DevOps and cloud roles.
+Selected work: delivered improvements using Prometheus / k8s and CloudFormation.
+
+EDUCATION
+Education: bootcamp certificate.

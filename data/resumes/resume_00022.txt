@@ -1,0 +1,11 @@
+SUMMARY
+Software Development professional with experience in Kotlin; microservices and C++.
+
+SKILLS
+Kotlin | microservices | C++ | integration testing | Django | Scala | Go | system design | .NET | Spring Boot | Laravel
+
+EMPLOYMENT
+Experience: 13 years across software development roles.
+
+QUALIFICATIONS
+Education: associate degree.

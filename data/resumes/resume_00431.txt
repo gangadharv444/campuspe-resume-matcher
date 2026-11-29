@@ -1,0 +1,11 @@
+SUMMARY
+Web And Frontend professional with experience in javascript, React and web security.
+
+SKILLS
+javascript | React | web security | Tailwind CSS | Zustand | Vue.js | Playwright | CSS | HTML
+
+EMPLOYMENT
+Experience: 3 years across web and frontend roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

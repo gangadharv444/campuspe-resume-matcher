@@ -1,0 +1,12 @@
+PROFILE
+Data And Machine Learning professional with experience in recommender systems; generative AI and NumPy.
+
+CORE SKILLS
+recommender systems, generative AI, NumPy, data visualization, LightGBM, embeddings, Apache Spark, time series, probability, experiment design
+
+EXPERIENCE
+Experience: 15 years across data and machine learning roles.
+Selected work: delivered improvements using generative AI / NumPy and data visualization.
+
+EDUCATION
+Education: bootcamp certificate.

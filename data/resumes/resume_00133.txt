@@ -1,0 +1,22 @@
+ABOUT ME
+- Software Development professional with experience in integration testing / Spring Boot and Express.js.
+
+AREAS OF EXPERTISE
+- integration testing
+- Spring Boot
+- Express.js
+- Ruby
+- Java
+- Rust
+- FastAPI
+- Go
+- REST APIs
+- API security
+- Flask
+- unit testing
+
+SELECTED WORK
+- Experience: 1 years across software development roles.
+
+EDUCATION & TRAINING
+- Education: bachelor's degree.

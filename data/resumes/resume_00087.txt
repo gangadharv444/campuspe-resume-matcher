@@ -1,0 +1,26 @@
+PROFILE
+- Software Development professional with experience in Python; Laravel and API security.
+
+CORE SKILLS
+- Python
+- Laravel
+- API security
+- GraphQL
+- .NET
+- Ruby
+- system design
+- Flask
+- distributed systems
+- unit testing
+- PHP
+- Ruby on Rails
+- design patterns
+- concurrency
+- microservices
+
+EXPERIENCE
+- Experience: 5 years across software development roles.
+Selected work: delivered improvements using Laravel, API security and GraphQL.
+
+EDUCATION
+- Education: associate degree.

@@ -1,0 +1,11 @@
+PROFILE
+Transitioning from web and frontend into software development; transferable experience includes Cypress | Vite | CSS | React | web security | progressive web apps | Express.js | Tailwind.
+
+CORE SKILLS
+Cypress | Vite | CSS | React | web security | progressive web apps | Express.js | Tailwind CSS | Storybook | Next.js | web accessibility | system design | frontend performance | server-side rendering
+
+EXPERIENCE
+Experience: 3 years across software development roles.
+
+EDUCATION
+Education: bachelor's degree.

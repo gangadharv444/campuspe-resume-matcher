@@ -1,0 +1,6 @@
+CORE SKILLS
+data pipelines, MLOps, model evaluation
+
+EXPERIENCE
+Experience: 12 years across data and machine learning roles.
+Selected work: delivered improvements using MLOps and model evaluation.

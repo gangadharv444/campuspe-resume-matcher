@@ -1,0 +1,7 @@
+Mid-level Software Development Specialist
+Role family: software development
+Seniority: Mid-level
+Minimum experience: 0 years.
+Required skills: Ruby on Rails / C# / Express.js and API security.
+Preferred skills: C++ and Spring Boot.
+Education: no specific degree.

@@ -1,0 +1,19 @@
+SUMMARY
+- Web And Frontend professional with experience in Nuxt / Tailwind CSS and server-side rendering.
+
+SKILLS
+- Nuxt
+- Tailwind CSS
+- server-side rendering
+- progressive web apps
+- CSS
+- Zustand
+- Svelte
+- web accessibility
+
+EMPLOYMENT
+- Experience: 0 years across web and frontend roles.
+Selected work: delivered improvements using Tailwind CSS; server-side rendering and progressive web apps.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

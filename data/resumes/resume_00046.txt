@@ -1,0 +1,31 @@
+SUMMARY
+- Transitioning from data and machine learning into software development; transferable experience includes Jupyter
+- LightGBM
+- integration testing
+- causal inference
+- data warehousing
+- scikit-le.
+
+SKILLS
+- Jupyter
+- LightGBM
+- integration testing
+- causal inference
+- data warehousing
+- scikit-learn
+- data visualization
+- Django
+- MLOps
+- statistics
+- embeddings
+- CV
+- NumPy
+- XGBoost
+- feature engineering
+
+EMPLOYMENT
+- Experience: 7 years across software development roles.
+Selected work: delivered improvements using LightGBM; integration testing and causal inference.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

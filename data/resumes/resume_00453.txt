@@ -1,0 +1,33 @@
+SUMMARY
+- Devops And Cloud professional with experience in Docker, service mesh and cloud networking.
+
+SKILLS
+- Docker
+- service mesh
+- cloud networking
+- Terraform
+- GCP
+- Ansible
+- serverless computing
+- Bash scripting
+- secrets management
+- Grafana
+- Git
+- identity and access management
+- OpenTelemetry
+- Helm
+- site reliability engineering
+- AWS
+- k8s
+- Argo CD
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+EMPLOYMENT
+- Experience: 5 years across DevOps and cloud roles.
+Selected work: delivered improvements using service mesh; cloud networking and Terraform.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

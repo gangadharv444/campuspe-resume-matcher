@@ -1,0 +1,11 @@
+SUMMARY
+Data And Machine Learning professional with experience in deep learning / TensorFlow and Apache Spark.
+
+SKILLS
+deep learning | TensorFlow | Apache Spark | scikit-learn | computer vision | data pipelines | hyperparameter tuning | LightGBM | experiment design | data quality | generative AI | model evaluation | XGBoost | data visualization | feature engineering
+
+EMPLOYMENT
+Experience: 1 years across data and machine learning roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

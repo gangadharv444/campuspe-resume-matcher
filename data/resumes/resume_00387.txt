@@ -1,0 +1,11 @@
+ABOUT ME
+Web And Frontend professional with experience in Nuxt; JavaScript and Playwright.
+
+AREAS OF EXPERTISE
+Nuxt | JavaScript | Playwright | Vite | Cypress | Vue.js | web accessibility | Remix | Web Components | CSS | design systems | Svelte
+
+SELECTED WORK
+Experience: 2 years across web and frontend roles.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

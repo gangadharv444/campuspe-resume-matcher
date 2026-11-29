@@ -1,0 +1,17 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in generative AI, recommender systems and data quality.
+
+AREAS OF EXPERTISE
+- generative AI
+- recommender systems
+- data quality
+- time series
+- PyTorch
+- Jupyter
+- embeddings
+- statistics
+- data visualization
+- experiment design
+- pandas
+- LightGBM
+- hyperparameter tuning

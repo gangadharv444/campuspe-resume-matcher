@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in Ruby on Rails, Django and Spring Boot.
+
+TECHNICAL TOOLKIT
+Ruby on Rails | Django | Spring Boot | unit testing | Ruby | GraphQL | Laravel | C# | C++ | Python | Express.js | Scala | API security | microservices
+
+CAREER HISTORY
+Experience: 3 years across software development roles.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

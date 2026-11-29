@@ -1,0 +1,19 @@
+ABOUT ME
+- Web And Frontend professional with experience in server-side rendering; design systems and Redux.
+
+AREAS OF EXPERTISE
+- server-side rendering
+- design systems
+- Redux
+- Playwright
+- React
+- Cypress
+- web security
+- CSS
+- Svelte
+- JS
+- TypeScript
+- Tailwind CSS
+- browser APIs
+- Remix
+- web accessibility

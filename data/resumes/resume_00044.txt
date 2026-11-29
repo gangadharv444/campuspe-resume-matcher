@@ -1,0 +1,11 @@
+ABOUT ME
+Transitioning from DevOps and cloud into software development; transferable experience includes Docker | secrets management | Nginx | Terraform | C# | OpenTelemetry | observability | Clo.
+
+AREAS OF EXPERTISE
+Docker | secrets management | Nginx | Terraform | C# | OpenTelemetry | observability | CloudFormation | Amazon Web Services | GraphQL | Prometheus | DNS management
+
+SELECTED WORK
+Experience: 0 years across software development roles.
+
+EDUCATION & TRAINING
+Education: associate degree.

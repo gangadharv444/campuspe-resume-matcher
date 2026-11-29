@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Helm / Pulumi and DNS management.
+
+TOOLS AND METHODS
+Helm, Pulumi, DNS management, Nginx, incident response, Grafana, Docker, Git, CloudFormation, Microsoft Azure, Argo CD, Ansible, AWS, Bash scripting, OpenTelemetry, Google Cloud Platform, strategic thinker, results-driven, fast learner, cross-functional
+
+PROJECT HIGHLIGHTS
+Experience: 4 years across DevOps and cloud roles.
+
+EDUCATION
+Education: bachelor's degree.

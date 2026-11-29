@@ -1,0 +1,11 @@
+SUMMARY
+Devops And Cloud professional with experience in serverless computing; Grafana and Docker.
+
+SKILLS
+serverless computing | Grafana | Docker | GitLab CI | Git | Linux administration | CloudFormation | Helm | Microsoft Azure | incident response | Pulumi | Kubernets | Bash scripting | OpenTelemetry
+
+EMPLOYMENT
+Experience: 5 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+Education: master's degree.

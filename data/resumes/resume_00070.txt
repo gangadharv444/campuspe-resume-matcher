@@ -1,0 +1,24 @@
+PROFILE
+- Software Development professional with experience in Express.js; Ruby on Rails and Scala.
+
+CORE SKILLS
+- Express.js
+- Ruby on Rails
+- Scala
+- FastAPI
+- API security
+- system design
+- Rust
+- integration testing
+- PHP
+- distributed systems
+- Spring Boot
+- unit testing
+- Laravel
+
+EXPERIENCE
+- Experience: 25 years across software development roles.
+Selected work: delivered improvements using Ruby on Rails, Scala and FastAPI.
+
+EDUCATION
+- Education: bachelor's degree.

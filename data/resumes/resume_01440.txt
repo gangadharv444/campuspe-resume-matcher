@@ -1,0 +1,12 @@
+SUMMARY
+Transitioning from DevOps and cloud into operations; transferable experience includes site reliability engineering, secrets management, Terraform, Argo CD, cloud networking.
+
+SKILLS
+site reliability engineering, secrets management, Terraform, Argo CD, cloud networking, incident response, Bash scripting, business continuity, Kubernetes, operational reporting, GitLab CI
+
+EMPLOYMENT
+Experience: 12 years across operations roles.
+Selected work: delivered improvements using secrets management / Terraform and Argo CD.
+
+QUALIFICATIONS
+Education: bachelor's degree.

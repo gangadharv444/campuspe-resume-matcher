@@ -1,0 +1,17 @@
+CAREER OBJECTIVE
+- Devops And Cloud professional with experience in Argo CD / GitLab CI and incident response.
+
+TOOLS AND METHODS
+- Argo CD
+- GitLab CI
+- incident response
+- observability
+- identity and access management
+- CloudFormation
+- serverless computing
+- Prometheus
+- Grafana
+- site reliability engineering
+
+EDUCATION
+- Education: bachelor's degree.

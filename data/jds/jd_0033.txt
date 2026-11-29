@@ -1,0 +1,11 @@
+POSITION — Mid-level Web And Frontend Specialist
+
+Must have
+• Vue.js
+• Cypress
+• Playwright
+• CSS
+
+Nice to have: frontend performance and Sass.
+Experience: 0+ years. Education: bachelor's degree.
+Team: web and frontend; level: Mid-level.

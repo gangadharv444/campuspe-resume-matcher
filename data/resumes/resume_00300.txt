@@ -1,0 +1,5 @@
+SKILLS
+XGBoost, pandas
+
+EMPLOYMENT
+Experience: 8 years across data and machine learning roles.

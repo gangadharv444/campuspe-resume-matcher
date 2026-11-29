@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in Rust / Python and FastAPI.
+
+TECHNICAL TOOLKIT
+Rust, Python, FastAPI, PHP, design patterns, integration testing, API security, distributed systems, C#
+
+CAREER HISTORY
+Experience: 12 years across software development roles.
+Selected work: delivered improvements using Python; FastAPI and PHP.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

@@ -1,0 +1,33 @@
+CAREER OBJECTIVE
+- Transitioning from software development into data and machine learning; transferable experience includes C#
+- API security
+- Rust
+- Laravel
+- data quality
+- Spring Boot
+- Flask
+- concurrency
+- Py.
+
+TOOLS AND METHODS
+- C#
+- API security
+- Rust
+- Laravel
+- data quality
+- Spring Boot
+- Flask
+- concurrency
+- Python
+- Go
+- Django
+- PHP
+- LightGBM
+- Elixir
+- integration testing
+
+PROJECT HIGHLIGHTS
+- Experience: 10 years across data and machine learning roles.
+
+EDUCATION
+- Education: bachelor's degree.

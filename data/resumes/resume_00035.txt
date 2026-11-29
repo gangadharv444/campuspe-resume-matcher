@@ -1,0 +1,23 @@
+PROFILE
+- Software Development professional with experience in C# / microservices and Python.
+
+CORE SKILLS
+- C#
+- microservices
+- Python
+- integration testing
+- REST APIs
+- Laravel
+- Swift
+- Express.js
+- Rust
+- PHP
+- Django
+- Flask
+
+EXPERIENCE
+- Experience: 0 years across software development roles.
+Selected work: delivered improvements using microservices, Python and integration testing.
+
+EDUCATION
+- Education: bachelor's degree.

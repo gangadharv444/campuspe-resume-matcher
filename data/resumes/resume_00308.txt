@@ -1,0 +1,12 @@
+ABOUT ME
+Web And Frontend professional with experience in Webpack; Jest and Remix.
+
+AREAS OF EXPERTISE
+Webpack | Jest | Remix | Svelte | web security | Angular | responsive design | React | TypeScript | web accessibility | Nuxt
+
+SELECTED WORK
+Experience: 1 years across web and frontend roles.
+Selected work: delivered improvements using Jest; Remix and Svelte.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

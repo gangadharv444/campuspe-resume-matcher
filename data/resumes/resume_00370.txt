@@ -1,0 +1,24 @@
+PROFESSIONAL SUMMARY
+- Web And Frontend professional with experience in Webpack, HTML and Remix.
+
+TECHNICAL TOOLKIT
+- Webpack
+- HTML
+- Remix
+- Zustand
+- responsive design
+- web accessibility
+- JavaScript
+- Angular
+- Jest
+- React
+- server-side rendering
+- Cypress
+- Playwright
+- Redux
+
+CAREER HISTORY
+- Experience: 18 years across web and frontend roles.
+
+ACADEMIC BACKGROUND
+- Education: bootcamp certificate.

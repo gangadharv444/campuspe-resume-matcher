@@ -1,0 +1,21 @@
+ABOUT ME
+- Software Development professional with experience in FastAPI; C# and Go.
+
+AREAS OF EXPERTISE
+- FastAPI
+- C#
+- Go
+- Rust
+- API security
+- design patterns
+- Scala
+- Django
+- microservices
+- distributed systems
+
+SELECTED WORK
+- Experience: 13 years across software development roles.
+Selected work: delivered improvements using C#; Go and Rust.
+
+EDUCATION & TRAINING
+- Education: associate degree.

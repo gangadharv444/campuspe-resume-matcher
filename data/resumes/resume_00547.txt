@@ -1,0 +1,28 @@
+SUMMARY
+- Transitioning from software development into DevOps and cloud; transferable experience includes distributed systems
+- unit testing
+- AWS
+- Prometheus
+- Express.js
+- Django
+- .NET
+- syste.
+
+SKILLS
+- distributed systems
+- unit testing
+- AWS
+- Prometheus
+- Express.js
+- Django
+- .NET
+- system design
+- Go
+- Spring Boot
+- microservices
+
+EMPLOYMENT
+- Experience: 8 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

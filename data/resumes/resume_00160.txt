@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in computer vision / causal inference and hyperparameter tuning.
+
+TOOLS AND METHODS
+computer vision, causal inference, hyperparameter tuning, statistics, PyTorch, NumPy, deep learning, data pipelines
+
+PROJECT HIGHLIGHTS
+Experience: 8 years across data and machine learning roles.
+Selected work: delivered improvements using causal inference, hyperparameter tuning and statistics.
+
+EDUCATION
+Education: bachelor's degree.

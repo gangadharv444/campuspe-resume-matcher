@@ -1,0 +1,23 @@
+PROFILE
+- Software Development professional with experience in distributed systems; API security and unit testing.
+
+CORE SKILLS
+- distributed systems
+- API security
+- unit testing
+- Ruby
+- .NET
+- Spring Boot
+- design patterns
+- Swift
+- GraphQL
+- Flask
+- FastAPI
+- REST APIs
+- Go
+
+EXPERIENCE
+- Experience: 14 years across software development roles.
+
+EDUCATION
+- Education: associate degree.

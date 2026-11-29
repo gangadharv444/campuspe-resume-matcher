@@ -1,0 +1,5 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in Go / unit testing and Ruby on Rails.
+
+TECHNICAL TOOLKIT
+Go, unit testing, Ruby on Rails, Laravel, design patterns, Java, Kotlin, FastAPI, Rust

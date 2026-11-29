@@ -1,0 +1,6 @@
+SKILLS
+PHP | GraphQL | Go
+
+EMPLOYMENT
+Experience: 4 years across software development roles.
+Selected work: delivered improvements using GraphQL and Go.

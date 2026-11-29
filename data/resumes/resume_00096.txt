@@ -1,0 +1,6 @@
+AREAS OF EXPERTISE
+Elixir | concurrency
+
+SELECTED WORK
+Experience: 7 years across software development roles.
+Selected work: delivered improvements using concurrency.

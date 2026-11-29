@@ -1,0 +1,17 @@
+PROFILE
+- Web And Frontend professional with experience in Angular; Next.js and Zustand.
+
+CORE SKILLS
+- Angular
+- Next.js
+- Zustand
+- CSS
+- Remix
+- browser APIs
+- Redux
+- Tailwind CSS
+- Jest
+- HTML
+- Webpack
+- React
+- Vite

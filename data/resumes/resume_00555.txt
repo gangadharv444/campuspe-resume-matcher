@@ -1,0 +1,12 @@
+SUMMARY
+Devops And Cloud professional with experience in Git / service mesh and site reliability engineering.
+
+SKILLS
+Git | service mesh | site reliability engineering | Nginx | DNS management | Docker | AWS | Prometheus | GitLab CI | incident response | Jenkins | secrets management | serverless computing | cloud networking | observability | CloudFormation | Grafana | Helm | Argo CD | strategic thinker | results-driven | fast learner | cross-functional
+
+EMPLOYMENT
+Experience: 9 years across DevOps and cloud roles.
+Selected work: delivered improvements using service mesh, site reliability engineering and Nginx.
+
+QUALIFICATIONS
+Education: bachelor's degree.

@@ -1,0 +1,26 @@
+PROFILE
+- Devops And Cloud professional with experience in DNS management / Terraform and secrets management.
+
+CORE SKILLS
+- DNS management
+- Terraform
+- secrets management
+- service mesh
+- CloudFormation
+- Pulumi
+- incident response
+- Prometheus
+- Bash scripting
+- serverless computing
+- Kubernetes
+- OpenTelemetry
+- GitHub Actions
+- Ansible
+- Argo CD
+
+EXPERIENCE
+- Experience: 4 years across DevOps and cloud roles.
+Selected work: delivered improvements using Terraform, secrets management and service mesh.
+
+EDUCATION
+- Education: bachelor's degree.

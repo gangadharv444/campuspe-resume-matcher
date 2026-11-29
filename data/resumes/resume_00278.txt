@@ -1,0 +1,5 @@
+ABOUT ME
+Data And Machine Learning professional with experience in TensorFlow / probability and computer vision.
+
+AREAS OF EXPERTISE
+TensorFlow, probability, computer vision, generative AI, feature engineering, NumPy, MLOps, data pipelines, embeddings, LightGBM

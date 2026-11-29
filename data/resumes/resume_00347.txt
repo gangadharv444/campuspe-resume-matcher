@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Transitioning from software development into web and frontend; transferable experience includes unit testing, GraphQL, .NET, Flask, distributed systems, Python, Swift, Zustand, R.
+
+TECHNICAL TOOLKIT
+unit testing, GraphQL, .NET, Flask, distributed systems, Python, Swift, Zustand, Redux, C#, Go, Ruby
+
+CAREER HISTORY
+Experience: 9 years across web and frontend roles.
+Selected work: delivered improvements using GraphQL, .NET and Flask.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

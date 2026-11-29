@@ -1,0 +1,11 @@
+PROFILE
+Devops And Cloud professional with experience in Ansible, Git and Pulumi.
+
+CORE SKILLS
+Ansible | Git | Pulumi | Nginx | Google Cloud Platform | observability | Helm | GitHub Actions | serverless computing | OpenTelemetry | site reliability engineering | Microsoft Azure | Argo CD | Docker
+
+EXPERIENCE
+Experience: 1 years across DevOps and cloud roles.
+
+EDUCATION
+Education: bachelor's degree.

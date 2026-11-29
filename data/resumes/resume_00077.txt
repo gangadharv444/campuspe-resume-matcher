@@ -1,0 +1,5 @@
+SUMMARY
+Software Development professional with experience in Flask; concurrency and Express.js.
+
+SKILLS
+Flask | concurrency | Express.js | PHP | Elixir | Go | REST APIs | Swift | system design

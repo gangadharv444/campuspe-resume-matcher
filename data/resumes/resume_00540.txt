@@ -1,0 +1,12 @@
+SUMMARY
+Transitioning from software development into DevOps and cloud; transferable experience includes Helm | Ruby on Rails | Rust | Flask | FastAPI | Swift | C++ | system design | REST APIs | .
+
+SKILLS
+Helm | Ruby on Rails | Rust | Flask | FastAPI | Swift | C++ | system design | REST APIs | Linux administration | .NET
+
+EMPLOYMENT
+Experience: 8 years across DevOps and cloud roles.
+Selected work: delivered improvements using Ruby on Rails, Rust and Flask.
+
+QUALIFICATIONS
+Education: bachelor's degree.

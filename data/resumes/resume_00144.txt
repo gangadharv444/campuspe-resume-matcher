@@ -1,0 +1,12 @@
+SUMMARY
+Transitioning from DevOps and cloud into software development; transferable experience includes k8s, incident response, observability, Docker, Grafana, GCP, Jenkins, OpenTelemetry.
+
+SKILLS
+k8s, incident response, observability, Docker, Grafana, GCP, Jenkins, OpenTelemetry, Nginx, C#, Argo CD, Amazon Web Services, Helm, system design, GitLab CI
+
+EMPLOYMENT
+Experience: 8 years across software development roles.
+Selected work: delivered improvements using incident response / observability and Docker.
+
+QUALIFICATIONS
+Education: master's degree.

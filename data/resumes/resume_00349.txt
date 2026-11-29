@@ -1,0 +1,34 @@
+PROFILE
+- Web And Frontend professional with experience in Nuxt; Web Components and Playwright.
+
+CORE SKILLS
+- Nuxt
+- Web Components
+- Playwright
+- Vite
+- Tailwind CSS
+- progressive web apps
+- React
+- Storybook
+- Svelte
+- frontend performance
+- web security
+- CSS
+- web accessibility
+- design systems
+- Cypress
+- Next.js
+- HTML
+- Jest
+- javascript
+- Vue.js
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+EXPERIENCE
+- Experience: 13 years across web and frontend roles.
+
+EDUCATION
+- Education: bachelor's degree.

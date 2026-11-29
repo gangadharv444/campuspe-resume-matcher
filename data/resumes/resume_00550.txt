@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in GitLab CI / site reliability engineering and Docker.
+
+TECHNICAL TOOLKIT
+GitLab CI | site reliability engineering | Docker | Helm | observability | Nginx | Prometheus | Amazon Web Services | Terraform | secrets management | Bash scripting | cloud networking | serverless computing | CloudFormation | Jenkins | Microsoft Azure | OpenTelemetry | strategic thinker | results-driven | fast learner | cross-functional
+
+CAREER HISTORY
+Experience: 4 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

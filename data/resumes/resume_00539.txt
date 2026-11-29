@@ -1,0 +1,12 @@
+PROFILE
+Transitioning from software development into DevOps and cloud; transferable experience includes distributed systems | Spring Boot | C# | Go | Kotlin | unit testing | REST APIs | Laravel .
+
+CORE SKILLS
+distributed systems | Spring Boot | C# | Go | Kotlin | unit testing | REST APIs | Laravel | Python | k8s | GitLab CI | Java | Elixir | Ruby on Rails | Swift | PHP
+
+EXPERIENCE
+Experience: 8 years across DevOps and cloud roles.
+Selected work: delivered improvements using Spring Boot; C# and Go.
+
+EDUCATION
+Education: bachelor's degree.

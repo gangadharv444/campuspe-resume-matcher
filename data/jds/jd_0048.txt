@@ -1,0 +1,11 @@
+POSITION — Mid-level Devops And Cloud Specialist
+
+Must have
+• Amazon Web Services
+• Linux administration
+• Google Cloud Platform
+• Nginx
+
+Nice to have: CloudFormation and Kubernetes.
+Experience: 3+ years. Education: bachelor's degree.
+Team: DevOps and cloud; level: Mid-level.

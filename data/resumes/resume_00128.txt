@@ -1,0 +1,12 @@
+ABOUT ME
+Software Development professional with experience in Django; Java and Spring Boot.
+
+AREAS OF EXPERTISE
+Django | Java | Spring Boot | Laravel | FastAPI | C# | Rust | REST APIs | GraphQL | design patterns | Flask | Swift | C++
+
+SELECTED WORK
+Experience: 9 years across software development roles.
+Selected work: delivered improvements using Java, Spring Boot and Laravel.
+
+EDUCATION & TRAINING
+Education: high school.

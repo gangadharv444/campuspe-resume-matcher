@@ -1,0 +1,17 @@
+CAREER OBJECTIVE
+- Data And Machine Learning professional with experience in recommender systems / data quality and embeddings.
+
+TOOLS AND METHODS
+- recommender systems
+- data quality
+- embeddings
+- time series
+- experiment design
+- statistics
+- NumPy
+- data visualization
+- probability
+- data pipelines
+- model evaluation
+- TensorFlow
+- XGBoost

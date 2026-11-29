@@ -1,0 +1,19 @@
+CAREER OBJECTIVE
+- Devops And Cloud professional with experience in Git, Microsoft Azure and secrets management.
+
+TOOLS AND METHODS
+- Git
+- Microsoft Azure
+- secrets management
+- cloud networking
+- GitHub Actions
+- Bash scripting
+- Jenkins
+- Argo CD
+- AWS
+
+PROJECT HIGHLIGHTS
+- Experience: 5 years across DevOps and cloud roles.
+
+EDUCATION
+- Education: bootcamp certificate.

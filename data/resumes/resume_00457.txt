@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Argo CD; Linux administration and Bash scripting.
+
+TOOLS AND METHODS
+Argo CD | Linux administration | Bash scripting | GitHub Actions | Jenkins | GitLab CI | secrets management | Grafana | Amazon Web Services | service mesh | Microsoft Azure | observability | Helm | cloud networking | Ansible | strategic thinker | results-driven | fast learner | cross-functional
+
+PROJECT HIGHLIGHTS
+Experience: 3 years across DevOps and cloud roles.
+Selected work: delivered improvements using Linux administration, Bash scripting and GitHub Actions.
+
+EDUCATION
+Education: bootcamp certificate.

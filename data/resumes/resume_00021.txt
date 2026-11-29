@@ -1,0 +1,24 @@
+ABOUT ME
+- Software Development professional with experience in integration testing / system design and Ruby on Rails.
+
+AREAS OF EXPERTISE
+- integration testing
+- system design
+- Ruby on Rails
+- distributed systems
+- Django
+- GraphQL
+- .NET
+- Rust
+- Flask
+- Express.js
+- Laravel
+- Ruby
+- unit testing
+
+SELECTED WORK
+- Experience: 7 years across software development roles.
+Selected work: delivered improvements using system design; Ruby on Rails and distributed systems.
+
+EDUCATION & TRAINING
+- Education: master's degree.

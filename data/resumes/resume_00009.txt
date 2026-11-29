@@ -1,0 +1,12 @@
+ABOUT ME
+Software Development professional with experience in design patterns / REST APIs and API security.
+
+AREAS OF EXPERTISE
+design patterns | REST APIs | API security | Java | Scala | microservices | C++ | Swift
+
+SELECTED WORK
+Experience: 2 years across software development roles.
+Selected work: delivered improvements using REST APIs, API security and Java.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

@@ -1,0 +1,35 @@
+ABOUT ME
+- Devops And Cloud professional with experience in OpenTelemetry; serverless computing and site reliability engineering.
+
+AREAS OF EXPERTISE
+- OpenTelemetry
+- serverless computing
+- site reliability engineering
+- Amazon Web Services
+- Git
+- GitHub Actions
+- Nginx
+- incident response
+- identity and access management
+- DNS management
+- Docker
+- Grafana
+- secrets management
+- cloud networking
+- service mesh
+- Jenkins
+- Prometheus
+- Bash scripting
+- Ansible
+- Linux administration
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+SELECTED WORK
+- Experience: 5 years across DevOps and cloud roles.
+Selected work: delivered improvements using serverless computing / site reliability engineering and Amazon Web Services.
+
+EDUCATION & TRAINING
+- Education: master's degree.

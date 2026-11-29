@@ -1,0 +1,12 @@
+ABOUT ME
+Transitioning from software development into DevOps and cloud; transferable experience includes .NET | Microsoft Azure | C# | API security | GraphQL | Laravel | Ansible | integration tes.
+
+AREAS OF EXPERTISE
+.NET | Microsoft Azure | C# | API security | GraphQL | Laravel | Ansible | integration testing | unit testing | Go | Ruby
+
+SELECTED WORK
+Experience: 1 years across DevOps and cloud roles.
+Selected work: delivered improvements using Microsoft Azure, C# and API security.
+
+EDUCATION & TRAINING
+Education: high school.

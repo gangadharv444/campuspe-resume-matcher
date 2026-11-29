@@ -1,0 +1,26 @@
+CAREER OBJECTIVE
+- Devops And Cloud professional with experience in CloudFormation; GitLab CI and OpenTelemetry.
+
+TOOLS AND METHODS
+- CloudFormation
+- GitLab CI
+- OpenTelemetry
+- Microsoft Azure
+- Helm
+- observability
+- Pulumi
+- Docker
+- Prometheus
+- GCP
+- Ansible
+- incident response
+- cloud networking
+- Terraform
+- identity and access management
+
+PROJECT HIGHLIGHTS
+- Experience: 7 years across DevOps and cloud roles.
+Selected work: delivered improvements using GitLab CI / OpenTelemetry and Microsoft Azure.
+
+EDUCATION
+- Education: bachelor's degree.

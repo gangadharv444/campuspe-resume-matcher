@@ -1,0 +1,12 @@
+PROFILE
+Devops And Cloud professional with experience in service mesh; Microsoft Azure and GitLab CI.
+
+CORE SKILLS
+service mesh, Microsoft Azure, GitLab CI, cloud networking, DNS management, Kubernetes, Google Cloud Platform, Helm, Docker, OpenTelemetry, identity and access management, GitHub Actions, site reliability engineering, Nginx
+
+EXPERIENCE
+Experience: 6 years across DevOps and cloud roles.
+Selected work: delivered improvements using Microsoft Azure; GitLab CI and cloud networking.
+
+EDUCATION
+Education: bachelor's degree.

@@ -1,0 +1,14 @@
+PROFILE
+- Devops And Cloud professional with experience in Pulumi, OpenTelemetry and Jenkins.
+
+CORE SKILLS
+- Pulumi
+- OpenTelemetry
+- Jenkins
+- incident response
+- DNS management
+- GitLab CI
+- Microsoft Azure
+- serverless computing
+- Bash scripting
+- Terraform

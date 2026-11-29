@@ -1,0 +1,22 @@
+CAREER OBJECTIVE
+- Software Development professional with experience in C#, Spring Boot and REST APIs.
+
+TOOLS AND METHODS
+- C#
+- Spring Boot
+- REST APIs
+- Express.js
+- API security
+- Elixir
+- Swift
+- C++
+- Ruby on Rails
+- Flask
+- Python
+
+PROJECT HIGHLIGHTS
+- Experience: 10 years across software development roles.
+Selected work: delivered improvements using Spring Boot / REST APIs and Express.js.
+
+EDUCATION
+- Education: associate degree.

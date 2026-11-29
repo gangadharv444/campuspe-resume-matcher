@@ -1,0 +1,7 @@
+Entry Software Development Specialist
+Role family: software development
+Seniority: Entry
+Minimum experience: 2 years.
+Required skills: unit testing, Django, Ruby on Rails and Express.js.
+Preferred skills: Laravel and C#.
+Education: bachelor's degree.

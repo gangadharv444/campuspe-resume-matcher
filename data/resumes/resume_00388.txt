@@ -1,0 +1,19 @@
+CAREER OBJECTIVE
+- Web And Frontend professional with experience in server-side rendering / web security and TypeScript.
+
+TOOLS AND METHODS
+- server-side rendering
+- web security
+- TypeScript
+- Svelte
+- CSS
+- Javascrpt
+- Web Components
+- responsive design
+
+PROJECT HIGHLIGHTS
+- Experience: 9 years across web and frontend roles.
+Selected work: delivered improvements using web security / TypeScript and Svelte.
+
+EDUCATION
+- Education: master's degree.

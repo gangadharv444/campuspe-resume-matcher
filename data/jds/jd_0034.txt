@@ -1,0 +1,3 @@
+Senior Web And Frontend Specialist | Senior | web and frontend
+Core requirements (10+ years): Jest; browser APIs; Remix and Web Components.
+Bonus background: responsive design and Cypress. Education requirement: bachelor's degree.

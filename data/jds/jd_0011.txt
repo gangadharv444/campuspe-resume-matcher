@@ -1,0 +1,11 @@
+POSITION — Entry Software Development Specialist
+
+Must have
+• API security
+• Swift
+• PHP
+• design patterns
+
+Nice to have: Ruby on Rails and Scala.
+Experience: 7+ years. Education: bachelor's degree.
+Team: software development; level: Entry.

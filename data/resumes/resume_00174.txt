@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in feature engineering, CV and time series.
+
+TECHNICAL TOOLKIT
+feature engineering, CV, time series, model evaluation, scikit-learn, Jupyter, XGBoost, neural networks, hyperparameter tuning, recommender systems, probability
+
+CAREER HISTORY
+Experience: 23 years across data and machine learning roles.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

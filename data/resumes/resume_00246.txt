@@ -1,0 +1,30 @@
+SUMMARY
+- Transitioning from finance and accounting into data and machine learning; transferable experience includes treasury
+- financial analysis
+- capital planning
+- accounting
+- company valuation
+- LightG.
+
+SKILLS
+- treasury
+- financial analysis
+- capital planning
+- accounting
+- company valuation
+- LightGBM
+- AP
+- embeddings
+- SOX compliance
+- audit
+- cash flow analysis
+- discounted cash flow
+- payroll accounting
+- cost accounting
+- NetSuite
+
+EMPLOYMENT
+- Experience: 2 years across data and machine learning roles.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

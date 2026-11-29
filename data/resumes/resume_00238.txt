@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Transitioning from software development into data and machine learning; transferable experience includes Swift, system design, .NET, data pipelines, Express.js, Scala, Django, time series .
+
+TOOLS AND METHODS
+Swift, system design, .NET, data pipelines, Express.js, Scala, Django, time series, PHP, Rust, Go, C#, design patterns, unit testing
+
+PROJECT HIGHLIGHTS
+Experience: 5 years across data and machine learning roles.
+Selected work: delivered improvements using system design, .NET and data pipelines.
+
+EDUCATION
+Education: bachelor's degree.

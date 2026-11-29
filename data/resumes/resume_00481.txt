@@ -1,0 +1,8 @@
+ABOUT ME
+Devops And Cloud professional with experience in Git / GitHub Actions and Pulumi.
+
+AREAS OF EXPERTISE
+Git, GitHub Actions, Pulumi, Argo CD, Linux administration, CloudFormation, cloud networking, Amazon Web Services, Nginx
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

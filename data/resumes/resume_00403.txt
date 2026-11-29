@@ -1,0 +1,11 @@
+PROFILE
+Web And Frontend professional with experience in Vue.js / Sass and Svelte.
+
+CORE SKILLS
+Vue.js | Sass | Svelte | Next.js | Vite | Web Components | Tailwind CSS | Angular | Nuxt | frontend performance | web security
+
+EXPERIENCE
+Experience: 6 years across web and frontend roles.
+
+EDUCATION
+Education: associate degree.

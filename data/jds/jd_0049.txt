@@ -1,0 +1,3 @@
+Senior Devops And Cloud Specialist | Senior | DevOps and cloud
+Core requirements (3+ years): Google Cloud Platform; DNS management; Docker and Prometheus.
+Bonus background: Terraform and Bash scripting. Education requirement: bachelor's degree.

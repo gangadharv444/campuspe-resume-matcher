@@ -1,0 +1,12 @@
+PROFILE
+Data And Machine Learning professional with experience in deep learning, scikit-learn and NumPy.
+
+CORE SKILLS
+deep learning, scikit-learn, NumPy, data visualization, embeddings, feature engineering, computer vision, LightGBM, experiment design, data quality, PyTorch, recommender systems
+
+EXPERIENCE
+Experience: 3 years across data and machine learning roles.
+Selected work: delivered improvements using scikit-learn / NumPy and data visualization.
+
+EDUCATION
+Education: high school.

@@ -1,0 +1,5 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Nginx; serverless computing and site reliability engineering.
+
+TECHNICAL TOOLKIT
+Nginx, serverless computing, site reliability engineering, Docker, CloudFormation, secrets management, Prometheus, GCP, GitLab CI

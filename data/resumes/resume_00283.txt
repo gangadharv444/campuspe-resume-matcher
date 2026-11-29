@@ -1,0 +1,13 @@
+SUMMARY
+- Data And Machine Learning professional with experience in data quality, deep learning and feature engineering.
+
+SKILLS
+- data quality
+- deep learning
+- feature engineering
+- XGBoost
+- recommender systems
+- LightGBM
+- pandas
+- TensorFlow
+- natural language processing

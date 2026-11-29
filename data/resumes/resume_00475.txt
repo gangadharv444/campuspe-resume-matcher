@@ -1,0 +1,11 @@
+ABOUT ME
+Devops And Cloud professional with experience in Prometheus; AWS and serverless computing.
+
+AREAS OF EXPERTISE
+Prometheus | AWS | serverless computing | DNS management | Linux administration | observability | Kubernetes | Argo CD | Helm | GitLab CI | GCP | Docker | Git | secrets management | CloudFormation
+
+SELECTED WORK
+Experience: 17 years across DevOps and cloud roles.
+
+EDUCATION & TRAINING
+Education: associate degree.

@@ -1,0 +1,12 @@
+SUMMARY
+Software Development professional with experience in Swift, distributed systems and Ruby.
+
+SKILLS
+Swift | distributed systems | Ruby | API security | REST APIs | Flask | design patterns | Django | Go | Laravel | Spring Boot
+
+EMPLOYMENT
+Experience: 8 years across software development roles.
+Selected work: delivered improvements using distributed systems; Ruby and API security.
+
+QUALIFICATIONS
+Education: master's degree.

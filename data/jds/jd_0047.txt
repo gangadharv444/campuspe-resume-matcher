@@ -1,0 +1,1 @@
+We are hiring a Associate Devops And Cloud Specialist (DevOps and cloud). Candidates should bring at least 0 years of experience and demonstrate Docker; Git; GitLab CI and Ansible. Knowledge of cloud networking and GitHub Actions is a plus. A bachelor's degree is required where specified by the role.

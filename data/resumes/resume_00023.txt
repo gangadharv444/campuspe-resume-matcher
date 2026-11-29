@@ -1,0 +1,22 @@
+CAREER OBJECTIVE
+- Software Development professional with experience in Flask, system design and Python.
+
+TOOLS AND METHODS
+- Flask
+- system design
+- Python
+- API security
+- GraphQL
+- Ruby
+- Scala
+- Swift
+- Rust
+- .NET
+- Spring Boot
+
+PROJECT HIGHLIGHTS
+- Experience: 14 years across software development roles.
+Selected work: delivered improvements using system design / Python and API security.
+
+EDUCATION
+- Education: bootcamp certificate.

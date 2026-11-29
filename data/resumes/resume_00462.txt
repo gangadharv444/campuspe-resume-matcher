@@ -1,0 +1,12 @@
+PROFILE
+Devops And Cloud professional with experience in Linux administration; serverless computing and Prometheus.
+
+CORE SKILLS
+Linux administration | serverless computing | Prometheus | Amazon Web Services | Pulumi | Git | OpenTelemetry | Nginx | incident response | Argo CD | Bash scripting | Ansible
+
+EXPERIENCE
+Experience: 14 years across DevOps and cloud roles.
+Selected work: delivered improvements using serverless computing / Prometheus and Amazon Web Services.
+
+EDUCATION
+Education: master's degree.

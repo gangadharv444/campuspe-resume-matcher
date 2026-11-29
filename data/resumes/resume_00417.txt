@@ -1,0 +1,11 @@
+PROFILE
+Web And Frontend professional with experience in web accessibility; Storybook and Nuxt.
+
+CORE SKILLS
+web accessibility | Storybook | Nuxt | Playwright | design systems | Cypress | Tailwind CSS | Svelte | Next.js | React | Sass | Jest | responsive design | Webpack | progressive web apps
+
+EXPERIENCE
+Experience: 10 years across web and frontend roles.
+
+EDUCATION
+Education: bachelor's degree.

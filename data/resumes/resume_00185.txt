@@ -1,0 +1,5 @@
+ABOUT ME
+Data And Machine Learning professional with experience in Jupyter; feature engineering and generative AI.
+
+AREAS OF EXPERTISE
+Jupyter, feature engineering, generative AI, scikit-learn, PyTorch, natural language processing, data warehousing, neural networks, NumPy, experiment design, TensorFlow, probability, model evaluation, machine-learning

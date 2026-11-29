@@ -1,0 +1,12 @@
+ABOUT ME
+Software Development professional with experience in API security, Elixir and Java.
+
+AREAS OF EXPERTISE
+API security, Elixir, Java, Ruby, REST APIs, PHP, integration testing, Flask, Kotlin, Ruby on Rails, microservices, Spring Boot, Laravel
+
+SELECTED WORK
+Experience: 10 years across software development roles.
+Selected work: delivered improvements using Elixir; Java and Ruby.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

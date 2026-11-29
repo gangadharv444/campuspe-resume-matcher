@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in feature engineering, TensorFlow and pandas.
+
+TOOLS AND METHODS
+feature engineering | TensorFlow | pandas | data visualization | neural networks | data quality | model evaluation | CV | scikit-learn | MLOps | experiment design | Jupyter | statistics | PyTorch | probability | NumPy | NLP | data pipelines | machine learning | time series | strategic thinker | results-driven | fast learner | cross-functional
+
+PROJECT HIGHLIGHTS
+Experience: 11 years across data and machine learning roles.
+Selected work: delivered improvements using TensorFlow; pandas and data visualization.
+
+EDUCATION
+Education: bachelor's degree.

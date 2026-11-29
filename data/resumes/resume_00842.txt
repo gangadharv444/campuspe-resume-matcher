@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Transitioning from data and machine learning into finance and accounting; transferable experience includes data visualization, Apache Spark, generative AI, model evaluation, neural networks, N.
+
+TOOLS AND METHODS
+data visualization, Apache Spark, generative AI, model evaluation, neural networks, NLP, financial reporting, experiment design, capital planning, XGBoost
+
+PROJECT HIGHLIGHTS
+Experience: 4 years across finance and accounting roles.
+Selected work: delivered improvements using Apache Spark / generative AI and model evaluation.
+
+EDUCATION
+Education: master's degree.

@@ -1,0 +1,12 @@
+SUMMARY
+Data And Machine Learning professional with experience in TensorFlow / PyTorch and LightGBM.
+
+SKILLS
+TensorFlow | PyTorch | LightGBM | model evaluation | causal inference | pandas | data warehousing | data pipelines | recommender systems | natural language processing | hyperparameter tuning | generative AI | data quality | scikit-learn | machine learning
+
+EMPLOYMENT
+Experience: 15 years across data and machine learning roles.
+Selected work: delivered improvements using PyTorch; LightGBM and model evaluation.
+
+QUALIFICATIONS
+Education: associate degree.

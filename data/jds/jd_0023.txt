@@ -1,0 +1,3 @@
+Mid-level Data And Machine Learning Specialist | Mid-level | data and machine learning
+Core requirements (1+ years): PyTorch, generative AI, pandas and hyperparameter tuning.
+Bonus background: data warehousing and TensorFlow. Education requirement: no specific degree.

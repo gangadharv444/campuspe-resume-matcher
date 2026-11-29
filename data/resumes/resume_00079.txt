@@ -1,0 +1,8 @@
+CAREER OBJECTIVE
+Software Development professional with experience in Ruby, Python and design patterns.
+
+TOOLS AND METHODS
+Ruby, Python, design patterns, FastAPI, Spring Boot, Kotlin, system design, C++
+
+EDUCATION
+Education: bachelor's degree.

@@ -1,0 +1,11 @@
+ABOUT ME
+Devops And Cloud professional with experience in DNS management / AWS and Google Cloud Platform.
+
+AREAS OF EXPERTISE
+DNS management, AWS, Google Cloud Platform, incident response, Microsoft Azure, Nginx, Argo CD, Kubernetes
+
+SELECTED WORK
+Experience: 10 years across DevOps and cloud roles.
+
+EDUCATION & TRAINING
+Education: master's degree.

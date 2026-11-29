@@ -1,0 +1,11 @@
+SUMMARY
+Devops And Cloud professional with experience in Prometheus; Terraform and DNS management.
+
+SKILLS
+Prometheus | Terraform | DNS management | GitHub Actions | service mesh | GitLab CI | Git | cloud networking | AWS | site reliability engineering | Nginx | Argo CD | Kubernetes | Ansible
+
+EMPLOYMENT
+Experience: 3 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

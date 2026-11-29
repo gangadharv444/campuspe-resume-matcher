@@ -1,0 +1,18 @@
+PROFILE
+- Web And Frontend professional with experience in Next.js / responsive design and Cypress.
+
+CORE SKILLS
+- Next.js
+- responsive design
+- Cypress
+- web security
+- Sass
+- browser APIs
+- Storybook
+- Web Components
+- CSS
+- Vite
+- Svelte
+- frontend performance
+- server-side rendering
+- Remix

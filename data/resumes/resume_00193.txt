@@ -1,0 +1,11 @@
+SUMMARY
+Data And Machine Learning professional with experience in recommender systems; model evaluation and statistics.
+
+SKILLS
+recommender systems | model evaluation | statistics | PyTorch | neural networks | machine learning | MLOps | data warehousing
+
+EMPLOYMENT
+Experience: 3 years across data and machine learning roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

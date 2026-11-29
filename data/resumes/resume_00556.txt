@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Linux administration / Kubernetes and secrets management.
+
+TECHNICAL TOOLKIT
+Linux administration | Kubernetes | secrets management | GCP | Nginx | Bash scripting | cloud networking | Argo CD | AWS | Microsoft Azure | incident response | Jenkins | Ansible | Docker | serverless computing | observability | Pulumi | Helm | DNS management | Git | Grafana | strategic thinker | results-driven | fast learner | cross-functional
+
+CAREER HISTORY
+Experience: 12 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

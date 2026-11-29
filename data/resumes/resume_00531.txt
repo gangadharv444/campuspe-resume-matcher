@@ -1,0 +1,23 @@
+ABOUT ME
+- Devops And Cloud professional with experience in Jenkins; Git and Pulumi.
+
+AREAS OF EXPERTISE
+- Jenkins
+- Git
+- Pulumi
+- cloud networking
+- GitHub Actions
+- Nginx
+- Bash scripting
+- Terraform
+- Prometheus
+- Linux administration
+- secrets management
+- Grafana
+- Docker
+
+SELECTED WORK
+- Experience: 13 years across DevOps and cloud roles.
+
+EDUCATION & TRAINING
+- Education: associate degree.

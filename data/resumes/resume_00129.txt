@@ -1,0 +1,12 @@
+ABOUT ME
+Software Development professional with experience in Scala / Express.js and Rust.
+
+AREAS OF EXPERTISE
+Scala, Express.js, Rust, microservices, Kotlin, Java, unit testing, .NET, C#, integration testing
+
+SELECTED WORK
+Experience: 8 years across software development roles.
+Selected work: delivered improvements using Express.js, Rust and microservices.
+
+EDUCATION & TRAINING
+Education: master's degree.

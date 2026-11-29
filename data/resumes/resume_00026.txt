@@ -1,0 +1,19 @@
+SUMMARY
+- Software Development professional with experience in .NET / Scala and C#.
+
+SKILLS
+- .NET
+- Scala
+- C#
+- Python
+- Elixir
+- REST APIs
+- Ruby on Rails
+- Flask
+- concurrency
+
+EMPLOYMENT
+- Experience: 14 years across software development roles.
+
+QUALIFICATIONS
+- Education: master's degree.

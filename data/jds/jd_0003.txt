@@ -1,0 +1,11 @@
+POSITION — Mid-level Software Development Specialist
+
+Must have
+• GraphQL
+• PHP
+• unit testing
+• system design
+
+Nice to have: Ruby on Rails and Ruby.
+Experience: 3+ years. Education: no specific degree.
+Team: software development; level: Mid-level.

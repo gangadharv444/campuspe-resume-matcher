@@ -1,0 +1,13 @@
+PROFESSIONAL SUMMARY
+- Data And Machine Learning professional with experience in PyTorch; data warehousing and pandas.
+
+TECHNICAL TOOLKIT
+- PyTorch
+- data warehousing
+- pandas
+- Jupyter
+- hyperparameter tuning
+- causal inference
+- model evaluation
+- computer vision
+- TensorFlow

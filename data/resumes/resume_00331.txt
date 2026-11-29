@@ -1,0 +1,25 @@
+CAREER OBJECTIVE
+- Web And Frontend professional with experience in web security / Cypress and Next.js.
+
+TOOLS AND METHODS
+- web security
+- Cypress
+- Next.js
+- TypeScript
+- web accessibility
+- javascript
+- React
+- CSS
+- Jest
+- Redux
+- Sass
+- Remix
+- Zustand
+- Vite
+
+PROJECT HIGHLIGHTS
+- Experience: 7 years across web and frontend roles.
+Selected work: delivered improvements using Cypress; Next.js and TypeScript.
+
+EDUCATION
+- Education: bachelor's degree.

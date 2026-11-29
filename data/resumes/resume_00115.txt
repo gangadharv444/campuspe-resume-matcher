@@ -1,0 +1,20 @@
+PROFESSIONAL SUMMARY
+- Software Development professional with experience in system design / Swift and Ruby on Rails.
+
+TECHNICAL TOOLKIT
+- system design
+- Swift
+- Ruby on Rails
+- concurrency
+- Flask
+- Python
+- Java
+- API security
+- design patterns
+
+CAREER HISTORY
+- Experience: 11 years across software development roles.
+Selected work: delivered improvements using Swift; Ruby on Rails and concurrency.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

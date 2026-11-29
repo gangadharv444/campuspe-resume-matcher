@@ -1,0 +1,1 @@
+We are hiring a Senior Data And Machine Learning Specialist (data and machine learning). Candidates should bring at least 2 years of experience and demonstrate Apache Spark; natural language processing; model evaluation and hyperparameter tuning. Knowledge of scikit-learn and feature engineering is a plus. A no specific degree is required where specified by the role.

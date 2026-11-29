@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in experiment design; computer vision and neural networks.
+
+TOOLS AND METHODS
+experiment design, computer vision, neural networks, NumPy, natural language processing, model evaluation, MLOps, feature engineering, Jupyter
+
+PROJECT HIGHLIGHTS
+Experience: 12 years across data and machine learning roles.
+
+EDUCATION
+Education: bachelor's degree.

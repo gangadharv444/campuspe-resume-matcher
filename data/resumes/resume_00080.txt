@@ -1,0 +1,20 @@
+PROFESSIONAL SUMMARY
+- Software Development professional with experience in Spring Boot, C++ and Elixir.
+
+TECHNICAL TOOLKIT
+- Spring Boot
+- C++
+- Elixir
+- Laravel
+- C#
+- design patterns
+- Rust
+- Go
+- integration testing
+- GraphQL
+- Django
+- system design
+- API security
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

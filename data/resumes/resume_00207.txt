@@ -1,0 +1,21 @@
+CAREER OBJECTIVE
+- Data And Machine Learning professional with experience in neural networks; probability and MLOps.
+
+TOOLS AND METHODS
+- neural networks
+- probability
+- MLOps
+- scikit-learn
+- LightGBM
+- Apache Spark
+- TensorFlow
+- PyTorch
+- natural language processing
+- deep learning
+
+PROJECT HIGHLIGHTS
+- Experience: 2 years across data and machine learning roles.
+Selected work: delivered improvements using probability, MLOps and scikit-learn.
+
+EDUCATION
+- Education: master's degree.

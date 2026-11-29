@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Amazon Web Services, incident response and Ansible.
+
+TOOLS AND METHODS
+Amazon Web Services | incident response | Ansible | service mesh | OpenTelemetry | Pulumi | Helm | GitHub Actions | observability | secrets management | Nginx | Jenkins | DNS management | identity and access management | Docker

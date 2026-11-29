@@ -1,0 +1,19 @@
+PROFILE
+- Software Development professional with experience in Ruby on Rails; distributed systems and Java.
+
+CORE SKILLS
+- Ruby on Rails
+- distributed systems
+- Java
+- REST APIs
+- Swift
+- Spring Boot
+- PHP
+- Go
+- .NET
+- Django
+- microservices
+- API security
+- GraphQL
+- Laravel
+- unit testing

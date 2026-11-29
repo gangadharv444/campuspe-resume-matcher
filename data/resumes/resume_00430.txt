@@ -1,0 +1,11 @@
+PROFILE
+Web And Frontend professional with experience in Next.js; web security and HTML.
+
+CORE SKILLS
+Next.js | web security | HTML | Zustand | Svelte | Tailwind CSS | Vite | Nuxt | progressive web apps | Cypress | responsive design | Web Components | TS | web accessibility | React
+
+EXPERIENCE
+Experience: 10 years across web and frontend roles.
+
+EDUCATION
+Education: master's degree.

@@ -1,0 +1,12 @@
+PROFILE
+Devops And Cloud professional with experience in serverless computing / service mesh and Amazon Web Services.
+
+CORE SKILLS
+serverless computing, service mesh, Amazon Web Services, incident response, GitLab CI, Bash scripting, Kubernetes, OpenTelemetry, GitHub Actions, Pulumi, CloudFormation, Ansible, identity and access management
+
+EXPERIENCE
+Experience: 6 years across DevOps and cloud roles.
+Selected work: delivered improvements using service mesh, Amazon Web Services and incident response.
+
+EDUCATION
+Education: bachelor's degree.

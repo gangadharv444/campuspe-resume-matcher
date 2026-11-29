@@ -1,0 +1,21 @@
+PROFILE
+- Web And Frontend professional with experience in HTML / Tailwind CSS and Playwright.
+
+CORE SKILLS
+- HTML
+- Tailwind CSS
+- Playwright
+- React
+- Zustand
+- Nuxt
+- web security
+- Sass
+- server-side rendering
+- Next.js
+
+EXPERIENCE
+- Experience: 20 years across web and frontend roles.
+Selected work: delivered improvements using Tailwind CSS / Playwright and React.
+
+EDUCATION
+- Education: bachelor's degree.

@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Software Development professional with experience in C++, Spring Boot and Go.
+
+TOOLS AND METHODS
+C++ | Spring Boot | Go | Java | API security | Scala | Ruby | design patterns | Rust | GraphQL | Kotlin | Pyhton | integration testing | Laravel | FastAPI
+
+PROJECT HIGHLIGHTS
+Experience: 2 years across software development roles.
+Selected work: delivered improvements using Spring Boot / Go and Java.
+
+EDUCATION
+Education: bachelor's degree.

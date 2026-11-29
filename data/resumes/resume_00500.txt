@@ -1,0 +1,7 @@
+TECHNICAL TOOLKIT
+- GitHub Actions
+- site reliability engineering
+
+CAREER HISTORY
+- Experience: 9 years across DevOps and cloud roles.
+Selected work: delivered improvements using site reliability engineering.

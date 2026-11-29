@@ -1,0 +1,11 @@
+PROFILE
+Data And Machine Learning professional with experience in scikit-learn; Jupyter and time series.
+
+CORE SKILLS
+scikit-learn, Jupyter, time series, NumPy, CV, deep learning, feature engineering, PyTorch, data warehousing, data visualization
+
+EXPERIENCE
+Experience: 5 years across data and machine learning roles.
+
+EDUCATION
+Education: bachelor's degree.

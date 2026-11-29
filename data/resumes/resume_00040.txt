@@ -1,0 +1,12 @@
+SUMMARY
+Transitioning from DevOps and cloud into software development; transferable experience includes Python, Jenkins, Ansible, Ruby, identity and access management, Amazon Web Services |.
+
+SKILLS
+Python, Jenkins, Ansible, Ruby, identity and access management, Amazon Web Services, Pulumi, Argo CD, Grafana, observability, Linux administration, Bash scripting, Helm, OpenTelemetry, site reliability engineering, incident response, Kubernetes
+
+EMPLOYMENT
+Experience: 1 years across software development roles.
+Selected work: delivered improvements using Jenkins / Ansible and Ruby.
+
+QUALIFICATIONS
+Education: bootcamp certificate.

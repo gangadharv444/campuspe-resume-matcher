@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in cloud networking; AWS and DNS management.
+
+TECHNICAL TOOLKIT
+cloud networking | AWS | DNS management | observability | GitLab CI | Kubernetes | Jenkins | Pulumi | Ansible | Google Cloud Platform | serverless computing | GitHub Actions | Terraform | incident response | Git
+
+CAREER HISTORY
+Experience: 3 years across DevOps and cloud roles.
+Selected work: delivered improvements using AWS; DNS management and observability.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

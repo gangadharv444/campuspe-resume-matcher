@@ -1,0 +1,33 @@
+ABOUT ME
+- Transitioning from web and frontend into design; transferable experience includes Redux
+- design systems
+- Tailwind CSS
+- Cypress
+- CSS
+- JavaScript
+- Vite
+- TS
+- usability.
+
+AREAS OF EXPERTISE
+- Redux
+- design systems
+- Tailwind CSS
+- Cypress
+- CSS
+- JavaScript
+- Vite
+- TS
+- usability evaluation
+- Webpack
+- typography
+- React
+- Svelte
+- Remix
+
+SELECTED WORK
+- Experience: 13 years across design roles.
+Selected work: delivered improvements using design systems, Tailwind CSS and Cypress.
+
+EDUCATION & TRAINING
+- Education: bachelor's degree.

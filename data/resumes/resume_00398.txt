@@ -1,0 +1,8 @@
+TOOLS AND METHODS
+- Web Components
+- Vue.js
+- Svelte
+
+PROJECT HIGHLIGHTS
+- Experience: 14 years across web and frontend roles.
+Selected work: delivered improvements using Vue.js and Svelte.

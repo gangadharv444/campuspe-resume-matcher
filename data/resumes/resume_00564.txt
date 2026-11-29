@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Linux administration, CloudFormation and DNS management.
+
+TOOLS AND METHODS
+Linux administration | CloudFormation | DNS management | secrets management | Git | Ansible | Kubernetes | cloud networking | Pulumi | Argo CD | observability | Terraform
+
+PROJECT HIGHLIGHTS
+Experience: 9 years across DevOps and cloud roles.
+Selected work: delivered improvements using CloudFormation / DNS management and secrets management.
+
+EDUCATION
+Education: bachelor's degree.

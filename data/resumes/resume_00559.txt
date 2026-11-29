@@ -1,0 +1,11 @@
+ABOUT ME
+Devops And Cloud professional with experience in identity and access management; Bash scripting and Ansible.
+
+AREAS OF EXPERTISE
+identity and access management | Bash scripting | Ansible | Google Cloud Platform | site reliability engineering | Jenkins | secrets management | Terraform | service mesh | Microsoft Azure | cloud networking | Linux administration
+
+SELECTED WORK
+Experience: 1 years across DevOps and cloud roles.
+
+EDUCATION & TRAINING
+Education: high school.

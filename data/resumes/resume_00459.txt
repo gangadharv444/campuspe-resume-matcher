@@ -1,0 +1,25 @@
+SUMMARY
+- Devops And Cloud professional with experience in Amazon Web Services; Nginx and CloudFormation.
+
+SKILLS
+- Amazon Web Services
+- Nginx
+- CloudFormation
+- Ansible
+- Grafana
+- service mesh
+- OpenTelemetry
+- DNS management
+- site reliability engineering
+- incident response
+- Kubernetes
+- GitHub Actions
+- cloud networking
+- observability
+
+EMPLOYMENT
+- Experience: 13 years across DevOps and cloud roles.
+Selected work: delivered improvements using Nginx / CloudFormation and Ansible.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

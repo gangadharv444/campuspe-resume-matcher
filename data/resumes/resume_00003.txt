@@ -1,0 +1,12 @@
+ABOUT ME
+Software Development professional with experience in Kotlin, FastAPI and REST APIs.
+
+AREAS OF EXPERTISE
+Kotlin | FastAPI | REST APIs | Elixir | PHP | C++ | Laravel | Express.js | design patterns
+
+SELECTED WORK
+Experience: 1 years across software development roles.
+Selected work: delivered improvements using FastAPI / REST APIs and Elixir.
+
+EDUCATION & TRAINING
+Education: master's degree.

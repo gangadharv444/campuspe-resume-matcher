@@ -1,0 +1,7 @@
+CORE SKILLS
+- Kubernetes
+- Helm
+
+EXPERIENCE
+- Experience: 5 years across DevOps and cloud roles.
+Selected work: delivered improvements using Helm.

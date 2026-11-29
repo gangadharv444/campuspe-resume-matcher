@@ -1,0 +1,11 @@
+ABOUT ME
+Web And Frontend professional with experience in Svelte; browser APIs and Cypress.
+
+AREAS OF EXPERTISE
+Svelte | browser APIs | Cypress | Webpack | Vue.js | TypeScript | Sass | Redux | progressive web apps | Angular | frontend performance | Tailwind CSS | Nuxt | Zustand
+
+SELECTED WORK
+Experience: 0 years across web and frontend roles.
+
+EDUCATION & TRAINING
+Education: bootcamp certificate.

@@ -1,0 +1,11 @@
+ABOUT ME
+Devops And Cloud professional with experience in Kubernetes, Prometheus and incident response.
+
+AREAS OF EXPERTISE
+Kubernetes, Prometheus, incident response, site reliability engineering, secrets management, Nginx, cloud networking, OpenTelemetry, Docker, DNS management, Git, Terraform
+
+SELECTED WORK
+Experience: 15 years across DevOps and cloud roles.
+
+EDUCATION & TRAINING
+Education: master's degree.

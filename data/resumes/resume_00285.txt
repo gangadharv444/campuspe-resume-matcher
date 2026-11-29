@@ -1,0 +1,5 @@
+PROFILE
+Data And Machine Learning professional with experience in XGBoost; Apache Spark and data quality.
+
+CORE SKILLS
+XGBoost, Apache Spark, data quality, machine learning, deep learning, feature engineering, time series, generative AI, pandas, MLOps

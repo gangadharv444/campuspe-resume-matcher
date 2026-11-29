@@ -1,0 +1,5 @@
+TOOLS AND METHODS
+site reliability engineering, CloudFormation, Grafana
+
+PROJECT HIGHLIGHTS
+Experience: 6 years across DevOps and cloud roles.

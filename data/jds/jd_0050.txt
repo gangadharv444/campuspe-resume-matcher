@@ -1,0 +1,7 @@
+Lead Devops And Cloud Specialist
+Role family: DevOps and cloud
+Seniority: Lead
+Minimum experience: 10 years.
+Required skills: Nginx / Amazon Web Services / incident response and secrets management.
+Preferred skills: Ansible and GitLab CI.
+Education: master's degree.

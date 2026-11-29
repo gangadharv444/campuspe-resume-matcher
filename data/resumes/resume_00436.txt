@@ -1,0 +1,12 @@
+ABOUT ME
+Transitioning from software development into web and frontend; transferable experience includes Redux | concurrency | Laravel | .NET | API security | browser APIs | Ruby | Go | C# | Djan.
+
+AREAS OF EXPERTISE
+Redux | concurrency | Laravel | .NET | API security | browser APIs | Ruby | Go | C# | Django | design patterns | microservices | Flask | unit testing
+
+SELECTED WORK
+Experience: 5 years across web and frontend roles.
+Selected work: delivered improvements using concurrency; Laravel and .NET.
+
+EDUCATION & TRAINING
+Education: high school.

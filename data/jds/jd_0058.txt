@@ -1,0 +1,7 @@
+Mid-level Devops And Cloud Specialist
+Role family: DevOps and cloud
+Seniority: Mid-level
+Minimum experience: 2 years.
+Required skills: Argo CD / observability / GitHub Actions and Jenkins.
+Preferred skills: DNS management and Docker.
+Education: master's degree.

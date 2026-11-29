@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Transitioning from data and machine learning into marketing; transferable experience includes data quality, time series, TensorFlow, data pipelines, causal inference, Marketo, fe.
+
+TECHNICAL TOOLKIT
+data quality, time series, TensorFlow, data pipelines, causal inference, Marketo, feature engineering, Apache Spark, machine-learning, customer segmentation, data warehousing, scikit-learn, MLOps, natural language processing, recommender systems
+
+CAREER HISTORY
+Experience: 0 years across marketing roles.
+Selected work: delivered improvements using time series / TensorFlow and data pipelines.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

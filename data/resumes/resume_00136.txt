@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Transitioning from data and machine learning into software development; transferable experience includes pandas, scikit-learn, embeddings, machine learning, experiment design, data quality |.
+
+TECHNICAL TOOLKIT
+pandas, scikit-learn, embeddings, machine learning, experiment design, data quality, FastAPI, deep learning, hyperparameter tuning, natural language processing, statistics, Apache Spark, TensorFlow, unit testing, MLOps, Jupyter, generative AI
+
+CAREER HISTORY
+Experience: 6 years across software development roles.
+Selected work: delivered improvements using scikit-learn; embeddings and machine learning.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

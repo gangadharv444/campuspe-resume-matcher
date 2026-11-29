@@ -1,0 +1,26 @@
+PROFESSIONAL SUMMARY
+- Devops And Cloud professional with experience in site reliability engineering, DNS management and GitLab CI.
+
+TECHNICAL TOOLKIT
+- site reliability engineering
+- DNS management
+- GitLab CI
+- Nginx
+- OpenTelemetry
+- service mesh
+- Kubernetes
+- Terraform
+- Microsoft Azure
+- Google Cloud Platform
+- Grafana
+- Argo CD
+- serverless computing
+- Ansible
+- Docker
+
+CAREER HISTORY
+- Experience: 0 years across DevOps and cloud roles.
+Selected work: delivered improvements using DNS management / GitLab CI and Nginx.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

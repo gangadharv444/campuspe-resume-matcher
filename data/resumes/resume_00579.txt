@@ -1,0 +1,15 @@
+PROFESSIONAL SUMMARY
+- Devops And Cloud professional with experience in Linux administration, Git and Pulumi.
+
+TECHNICAL TOOLKIT
+- Linux administration
+- Git
+- Pulumi
+- cloud networking
+- k8s
+- OpenTelemetry
+- service mesh
+- Docker
+- Ansible
+- Microsoft Azure
+- Nginx

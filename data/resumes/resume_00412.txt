@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Web And Frontend professional with experience in server-side rendering / JavaScript and Next.js.
+
+TOOLS AND METHODS
+server-side rendering, JavaScript, Next.js, Svelte, Tailwind CSS, Sass, Jest, Vue.js, Zustand, Vite, Cypress, responsive design, Storybook, React, progressive web apps
+
+PROJECT HIGHLIGHTS
+Experience: 2 years across web and frontend roles.
+
+EDUCATION
+Education: bootcamp certificate.

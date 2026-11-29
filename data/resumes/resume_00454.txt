@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Bash scripting, incident response and Argo CD.
+
+TOOLS AND METHODS
+Bash scripting, incident response, Argo CD, Jenkins, k8s, serverless computing, Terraform, GitLab CI, Nginx, Google Cloud Platform, GitHub Actions, service mesh, Microsoft Azure, OpenTelemetry, Helm, secrets management, Amazon Web Services, site reliability engineering, Git, strategic thinker, results-driven, fast learner, cross-functional
+
+PROJECT HIGHLIGHTS
+Experience: 8 years across DevOps and cloud roles.
+Selected work: delivered improvements using incident response; Argo CD and Jenkins.
+
+EDUCATION
+Education: doctoral degree.

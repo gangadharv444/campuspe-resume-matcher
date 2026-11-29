@@ -1,0 +1,32 @@
+PROFESSIONAL SUMMARY
+- Transitioning from software development into design; transferable experience includes Scala
+- Laravel
+- API security
+- Ruby
+- Swift
+- REST APIs
+- concurrency
+- GraphQL
+- Java
+- .
+
+TECHNICAL TOOLKIT
+- Scala
+- Laravel
+- API security
+- Ruby
+- Swift
+- REST APIs
+- concurrency
+- GraphQL
+- Java
+- layout design
+- PHP
+- color theory
+
+CAREER HISTORY
+- Experience: 8 years across design roles.
+Selected work: delivered improvements using Laravel / API security and Ruby.
+
+ACADEMIC BACKGROUND
+- Education: bootcamp certificate.

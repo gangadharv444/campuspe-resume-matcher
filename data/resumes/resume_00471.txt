@@ -1,0 +1,12 @@
+ABOUT ME
+Devops And Cloud professional with experience in Terraform, Jenkins and Argo CD.
+
+AREAS OF EXPERTISE
+Terraform | Jenkins | Argo CD | site reliability engineering | cloud networking | observability | Nginx | Amazon Web Services | Linux administration | k8s
+
+SELECTED WORK
+Experience: 20 years across DevOps and cloud roles.
+Selected work: delivered improvements using Jenkins; Argo CD and site reliability engineering.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

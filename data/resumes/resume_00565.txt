@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Jenkins; Ansible and DNS management.
+
+TECHNICAL TOOLKIT
+Jenkins | Ansible | DNS management | cloud networking | identity and access management | Linux administration | AWS | OpenTelemetry | GitLab CI | Bash scripting | Kubernetes | Google Cloud Platform | Terraform | CloudFormation | Argo CD
+
+CAREER HISTORY
+Experience: 2 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: bootcamp certificate.

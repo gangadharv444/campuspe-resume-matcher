@@ -1,0 +1,11 @@
+POSITION — Entry Devops And Cloud Specialist
+
+Must have
+• secrets management
+• Bash scripting
+• Jenkins
+• Linux administration
+
+Nice to have: Git and Argo CD.
+Experience: 2+ years. Education: no specific degree.
+Team: DevOps and cloud; level: Entry.

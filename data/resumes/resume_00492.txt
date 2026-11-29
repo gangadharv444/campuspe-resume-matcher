@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in observability; Jenkins and Google Cloud Platform.
+
+TOOLS AND METHODS
+observability | Jenkins | Google Cloud Platform | Argo CD | GitLab CI | Prometheus | Microsoft Azure | Pulumi | Ansible | identity and access management | OpenTelemetry | Bash scripting | Nginx
+
+PROJECT HIGHLIGHTS
+Experience: 9 years across DevOps and cloud roles.
+
+EDUCATION
+Education: bootcamp certificate.

@@ -1,0 +1,11 @@
+ABOUT ME
+Data And Machine Learning professional with experience in scikit-learn; neural networks and pandas.
+
+AREAS OF EXPERTISE
+scikit-learn, neural networks, pandas, recommender systems, embeddings, feature engineering, time series, hyperparameter tuning, probability, MLOps, XGBoost
+
+SELECTED WORK
+Experience: 6 years across data and machine learning roles.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

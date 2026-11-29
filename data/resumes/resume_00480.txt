@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in OpenTelemetry, Bash scripting and cloud networking.
+
+TOOLS AND METHODS
+OpenTelemetry, Bash scripting, cloud networking, GitLab CI, Prometheus, service mesh, Grafana, Microsoft Azure, Kubernetes, identity and access management, Argo CD, secrets management, site reliability engineering, incident response

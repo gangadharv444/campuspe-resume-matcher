@@ -1,0 +1,12 @@
+PROFILE
+Software Development professional with experience in FastAPI; Ruby and concurrency.
+
+CORE SKILLS
+FastAPI, Ruby, concurrency, REST APIs, Python, design patterns, API security, C++, Kotlin
+
+EXPERIENCE
+Experience: 14 years across software development roles.
+Selected work: delivered improvements using Ruby / concurrency and REST APIs.
+
+EDUCATION
+Education: master's degree.

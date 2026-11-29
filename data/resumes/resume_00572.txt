@@ -1,0 +1,22 @@
+SUMMARY
+- Devops And Cloud professional with experience in Terraform, site reliability engineering and Microsoft Azure.
+
+SKILLS
+- Terraform
+- site reliability engineering
+- Microsoft Azure
+- service mesh
+- observability
+- secrets management
+- k8s
+- Argo CD
+- Docker
+- identity and access management
+- Helm
+- Grafana
+
+EMPLOYMENT
+- Experience: 16 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+- Education: master's degree.

@@ -1,0 +1,11 @@
+POSITION — Associate Data And Machine Learning Specialist
+
+Must have
+• Jupyter
+• hyperparameter tuning
+• time series
+• probability
+
+Nice to have: data visualization and XGBoost.
+Experience: 0+ years. Education: master's degree.
+Team: data and machine learning; level: Associate.

@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Software Development professional with experience in system design / concurrency and FastAPI.
+
+TOOLS AND METHODS
+system design | concurrency | FastAPI | Go | Express.js | Swift | API security | integration testing | PHP | GraphQL | design patterns | Scala

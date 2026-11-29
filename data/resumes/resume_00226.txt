@@ -1,0 +1,12 @@
+PROFILE
+Data And Machine Learning professional with experience in data pipelines; computer vision and data warehousing.
+
+CORE SKILLS
+data pipelines | computer vision | data warehousing | TensorFlow | embeddings | XGBoost | Jupyter | hyperparameter tuning
+
+EXPERIENCE
+Experience: 10 years across data and machine learning roles.
+Selected work: delivered improvements using computer vision, data warehousing and TensorFlow.
+
+EDUCATION
+Education: bachelor's degree.

@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Transitioning from web and frontend into software development; transferable experience includes Zustand | browser APIs | microservices | Tailwind CSS | FastAPI | Jest | Next.js | Nuxt | .
+
+TECHNICAL TOOLKIT
+Zustand | browser APIs | microservices | Tailwind CSS | FastAPI | Jest | Next.js | Nuxt | TypeScript | Web Components
+
+CAREER HISTORY
+Experience: 6 years across software development roles.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

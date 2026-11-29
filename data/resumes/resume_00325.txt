@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Web And Frontend professional with experience in Nuxt / server-side rendering and responsive design.
+
+TOOLS AND METHODS
+Nuxt, server-side rendering, responsive design, Vue.js, web security, design systems, Webpack, web accessibility, Next.js, Zustand, Jest, React, HTML, Sass
+
+PROJECT HIGHLIGHTS
+Experience: 9 years across web and frontend roles.
+
+EDUCATION
+Education: bachelor's degree.

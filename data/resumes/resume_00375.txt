@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Web And Frontend professional with experience in HTML / Next.js and Angular.
+
+TOOLS AND METHODS
+HTML, Next.js, Angular, progressive web apps, Nuxt, design systems, Vue.js, Svelte, Webpack, TypeScript, server-side rendering, Zustand, browser APIs
+
+PROJECT HIGHLIGHTS
+Experience: 16 years across web and frontend roles.
+Selected work: delivered improvements using Next.js, Angular and progressive web apps.
+
+EDUCATION
+Education: master's degree.

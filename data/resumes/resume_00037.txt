@@ -1,0 +1,12 @@
+PROFILE
+Transitioning from DevOps and cloud into software development; transferable experience includes design patterns | Bash scripting | serverless computing | Jenkins | concurrency | Argo CD .
+
+CORE SKILLS
+design patterns | Bash scripting | serverless computing | Jenkins | concurrency | Argo CD | identity and access management | DNS management | Nginx | cloud networking
+
+EXPERIENCE
+Experience: 4 years across software development roles.
+Selected work: delivered improvements using Bash scripting; serverless computing and Jenkins.
+
+EDUCATION
+Education: bachelor's degree.

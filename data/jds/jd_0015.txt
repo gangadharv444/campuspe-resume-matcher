@@ -1,0 +1,11 @@
+POSITION — Lead Software Development Specialist
+
+Must have
+• Rust
+• C#
+• Express.js
+• PHP
+
+Nice to have: Python and .NET.
+Experience: 7+ years. Education: no specific degree.
+Team: software development; level: Lead.

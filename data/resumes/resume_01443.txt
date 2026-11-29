@@ -1,0 +1,12 @@
+ABOUT ME
+Transitioning from DevOps and cloud into operations; transferable experience includes Six Sigma, incident response, Git, procurement, Grafana, identity and access manageme.
+
+AREAS OF EXPERTISE
+Six Sigma, incident response, Git, procurement, Grafana, identity and access management, service mesh, GitLab CI, Nginx, secrets management, Docker
+
+SELECTED WORK
+Experience: 4 years across operations roles.
+Selected work: delivered improvements using incident response, Git and procurement.
+
+EDUCATION & TRAINING
+Education: master's degree.

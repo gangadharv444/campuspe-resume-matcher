@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in data visualization, recommender systems and Jupyter.
+
+TOOLS AND METHODS
+data visualization, recommender systems, Jupyter, model evaluation, data warehousing, PyTorch, pandas, hyperparameter tuning, experiment design, XGBoost, statistics, TensorFlow, computer vision
+
+PROJECT HIGHLIGHTS
+Experience: 9 years across data and machine learning roles.
+Selected work: delivered improvements using recommender systems / Jupyter and model evaluation.
+
+EDUCATION
+Education: high school.

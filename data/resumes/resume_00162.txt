@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in data quality, statistics and neural networks.
+
+TOOLS AND METHODS
+data quality | statistics | neural networks | hyperparameter tuning | recommender systems | deep learning | NumPy | data pipelines | generative AI | Apache Spark
+
+PROJECT HIGHLIGHTS
+Experience: 12 years across data and machine learning roles.
+Selected work: delivered improvements using statistics / neural networks and hyperparameter tuning.
+
+EDUCATION
+Education: bachelor's degree.

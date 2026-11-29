@@ -1,0 +1,11 @@
+SUMMARY
+Devops And Cloud professional with experience in secrets management, Git and CloudFormation.
+
+SKILLS
+secrets management, Git, CloudFormation, Bash scripting, service mesh, Pulumi, Jenkins, observability, Ansible, GitHub Actions, k8s, Helm, Docker, DNS management, identity and access management, cloud networking, Microsoft Azure, Linux administration, strategic thinker, results-driven, fast learner, cross-functional
+
+EMPLOYMENT
+Experience: 11 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+Education: associate degree.

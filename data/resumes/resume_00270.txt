@@ -1,0 +1,25 @@
+CAREER OBJECTIVE
+- Data And Machine Learning professional with experience in CV / statistics and recommender systems.
+
+TOOLS AND METHODS
+- CV
+- statistics
+- recommender systems
+- experiment design
+- natural language processing
+- generative AI
+- machine learning
+- embeddings
+- MLOps
+- scikit-learn
+- data pipelines
+- pandas
+- feature engineering
+- data visualization
+
+PROJECT HIGHLIGHTS
+- Experience: 20 years across data and machine learning roles.
+Selected work: delivered improvements using statistics; recommender systems and experiment design.
+
+EDUCATION
+- Education: bootcamp certificate.

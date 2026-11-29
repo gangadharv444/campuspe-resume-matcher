@@ -1,0 +1,32 @@
+PROFILE
+- Devops And Cloud professional with experience in Grafana; identity and access management and Amazon Web Services.
+
+CORE SKILLS
+- Grafana
+- identity and access management
+- Amazon Web Services
+- Nginx
+- Helm
+- Linux administration
+- Bash scripting
+- Jenkins
+- cloud networking
+- GitHub Actions
+- CloudFormation
+- serverless computing
+- Ansible
+- Google Cloud Platform
+- service mesh
+- Pulumi
+- observability
+- secrets management
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+EXPERIENCE
+- Experience: 11 years across DevOps and cloud roles.
+
+EDUCATION
+- Education: bachelor's degree.

@@ -1,0 +1,11 @@
+POSITION — Lead Web And Frontend Specialist
+
+Must have
+• frontend performance
+• TypeScript
+• Vite
+• Nuxt
+
+Nice to have: JavaScript and responsive design.
+Experience: 2+ years. Education: bachelor's degree.
+Team: web and frontend; level: Lead.

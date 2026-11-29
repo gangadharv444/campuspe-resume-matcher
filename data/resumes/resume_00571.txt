@@ -1,0 +1,22 @@
+CAREER OBJECTIVE
+- Devops And Cloud professional with experience in GitLab CI, Bash scripting and Prometheus.
+
+TOOLS AND METHODS
+- GitLab CI
+- Bash scripting
+- Prometheus
+- DNS management
+- Ansible
+- Jenkins
+- Argo CD
+- Microsoft Azure
+- Git
+- OpenTelemetry
+- Helm
+
+PROJECT HIGHLIGHTS
+- Experience: 21 years across DevOps and cloud roles.
+Selected work: delivered improvements using Bash scripting, Prometheus and DNS management.
+
+EDUCATION
+- Education: associate degree.

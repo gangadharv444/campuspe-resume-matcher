@@ -1,0 +1,11 @@
+PROFILE
+Software Development professional with experience in system design, Go and Flask.
+
+CORE SKILLS
+system design, Go, Flask, design patterns, integration testing, Kotlin, FastAPI, Python, microservices, Laravel, Elixir, API security, concurrency
+
+EXPERIENCE
+Experience: 9 years across software development roles.
+
+EDUCATION
+Education: bachelor's degree.

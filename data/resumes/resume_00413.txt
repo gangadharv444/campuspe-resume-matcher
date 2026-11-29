@@ -1,0 +1,25 @@
+ABOUT ME
+- Web And Frontend professional with experience in Sass, Tailwind CSS and progressive web apps.
+
+AREAS OF EXPERTISE
+- Sass
+- Tailwind CSS
+- progressive web apps
+- Redux
+- Angular
+- TS
+- browser APIs
+- Storybook
+- JavaScript
+- HTML
+- Remix
+- web security
+- Next.js
+- Webpack
+- Web Components
+
+SELECTED WORK
+- Experience: 2 years across web and frontend roles.
+
+EDUCATION & TRAINING
+- Education: bachelor's degree.

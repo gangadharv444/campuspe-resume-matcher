@@ -1,0 +1,7 @@
+Mid-level Web And Frontend Specialist
+Role family: web and frontend
+Seniority: Mid-level
+Minimum experience: 7 years.
+Required skills: Sass / Remix / Angular and responsive design.
+Preferred skills: frontend performance and progressive web apps.
+Education: master's degree.

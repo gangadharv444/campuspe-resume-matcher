@@ -1,0 +1,25 @@
+SUMMARY
+- Software Development professional with experience in Python, PHP and Ruby.
+
+SKILLS
+- Python
+- PHP
+- Ruby
+- C#
+- REST APIs
+- Rust
+- Flask
+- GraphQL
+- API security
+- Laravel
+- system design
+- Spring Boot
+- Kotlin
+- integration testing
+- C++
+
+EMPLOYMENT
+- Experience: 2 years across software development roles.
+
+QUALIFICATIONS
+- Education: master's degree.

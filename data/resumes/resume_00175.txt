@@ -1,0 +1,11 @@
+ABOUT ME
+Data And Machine Learning professional with experience in causal inference; hyperparameter tuning and time series.
+
+AREAS OF EXPERTISE
+causal inference, hyperparameter tuning, time series, neural networks, probability, TensorFlow, PyTorch, Jupyter, LightGBM
+
+SELECTED WORK
+Experience: 16 years across data and machine learning roles.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

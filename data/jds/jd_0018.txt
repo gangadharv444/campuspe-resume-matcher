@@ -1,0 +1,11 @@
+POSITION — Mid-level Data And Machine Learning Specialist
+
+Must have
+• experiment design
+• probability
+• data quality
+• PyTorch
+
+Nice to have: data warehousing and computer vision.
+Experience: 5+ years. Education: bachelor's degree.
+Team: data and machine learning; level: Mid-level.

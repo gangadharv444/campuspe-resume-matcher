@@ -1,0 +1,11 @@
+SUMMARY
+Web And Frontend professional with experience in JS / Web Components and frontend performance.
+
+SKILLS
+JS, Web Components, frontend performance, Tailwind CSS, Svelte, Jest, React, web accessibility, Playwright, Vite, Next.js, Nuxt, Storybook, design systems
+
+EMPLOYMENT
+Experience: 6 years across web and frontend roles.
+
+QUALIFICATIONS
+Education: doctoral degree.

@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in service mesh / Ansible and Helm.
+
+TECHNICAL TOOLKIT
+service mesh, Ansible, Helm, Bash scripting, AWS, site reliability engineering, observability, Docker, Terraform, DNS management, Nginx, Microsoft Azure, secrets management, serverless computing
+
+CAREER HISTORY
+Experience: 23 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

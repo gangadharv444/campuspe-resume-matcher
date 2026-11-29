@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in data warehousing, pandas and experiment design.
+
+TECHNICAL TOOLKIT
+data warehousing, pandas, experiment design, probability, natural language processing, generative AI, feature engineering, LightGBM, time series, data visualization, XGBoost, model evaluation
+
+CAREER HISTORY
+Experience: 10 years across data and machine learning roles.
+Selected work: delivered improvements using pandas, experiment design and probability.
+
+ACADEMIC BACKGROUND
+Education: doctoral degree.

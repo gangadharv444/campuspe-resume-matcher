@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in LightGBM / pandas and feature engineering.
+
+TOOLS AND METHODS
+LightGBM | pandas | feature engineering | generative AI | machine learning | data warehousing | statistics | data pipelines | deep learning | NumPy | experiment design | MLOps
+
+PROJECT HIGHLIGHTS
+Experience: 16 years across data and machine learning roles.
+Selected work: delivered improvements using pandas; feature engineering and generative AI.
+
+EDUCATION
+Education: master's degree.

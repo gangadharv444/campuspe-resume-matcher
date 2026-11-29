@@ -1,0 +1,12 @@
+ABOUT ME
+Web And Frontend professional with experience in web accessibility, design systems and React.
+
+AREAS OF EXPERTISE
+web accessibility | design systems | React | frontend performance | Cypress | JavaScript | Jest | Playwright | Angular | Storybook | Webpack | Next.js
+
+SELECTED WORK
+Experience: 9 years across web and frontend roles.
+Selected work: delivered improvements using design systems / React and frontend performance.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

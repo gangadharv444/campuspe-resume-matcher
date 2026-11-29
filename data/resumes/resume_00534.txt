@@ -1,0 +1,19 @@
+PROFILE
+- Devops And Cloud professional with experience in k8s / Ansible and Terraform.
+
+CORE SKILLS
+- k8s
+- Ansible
+- Terraform
+- AWS
+- Google Cloud Platform
+- Pulumi
+- Argo CD
+- secrets management
+
+EXPERIENCE
+- Experience: 2 years across DevOps and cloud roles.
+Selected work: delivered improvements using Ansible; Terraform and AWS.
+
+EDUCATION
+- Education: bachelor's degree.

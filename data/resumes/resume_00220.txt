@@ -1,0 +1,12 @@
+PROFILE
+Data And Machine Learning professional with experience in scikit-learn / MLOps and pandas.
+
+CORE SKILLS
+scikit-learn, MLOps, pandas, TensorFlow, feature engineering, Jupyter, neural networks, recommender systems, generative AI, data visualization, XGBoost
+
+EXPERIENCE
+Experience: 4 years across data and machine learning roles.
+Selected work: delivered improvements using MLOps; pandas and TensorFlow.
+
+EDUCATION
+Education: associate degree.

@@ -1,0 +1,7 @@
+Entry Data And Machine Learning Specialist
+Role family: data and machine learning
+Seniority: Entry
+Minimum experience: 5 years.
+Required skills: experiment design; XGBoost; machine learning and data warehousing.
+Preferred skills: Jupyter and probability.
+Education: no specific degree.

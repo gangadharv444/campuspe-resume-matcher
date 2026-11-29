@@ -1,0 +1,12 @@
+ABOUT ME
+Web And Frontend professional with experience in Remix; frontend performance and Cypress.
+
+AREAS OF EXPERTISE
+Remix, frontend performance, Cypress, TS, CSS, browser APIs, Storybook, Vite, Sass, web accessibility, Web Components, Webpack, Next.js, design systems
+
+SELECTED WORK
+Experience: 6 years across web and frontend roles.
+Selected work: delivered improvements using frontend performance; Cypress and TS.
+
+EDUCATION & TRAINING
+Education: master's degree.

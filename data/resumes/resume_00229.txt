@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in LightGBM; computer vision and NLP.
+
+TECHNICAL TOOLKIT
+LightGBM | computer vision | NLP | statistics | data warehousing | hyperparameter tuning | embeddings | data pipelines | deep learning | feature engineering | probability | Apache Spark | time series | neural networks
+
+CAREER HISTORY
+Experience: 0 years across data and machine learning roles.
+Selected work: delivered improvements using computer vision, NLP and statistics.
+
+ACADEMIC BACKGROUND
+Education: bootcamp certificate.

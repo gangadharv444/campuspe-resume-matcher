@@ -1,0 +1,12 @@
+PROFILE
+Web And Frontend professional with experience in Redux / CSS and React.
+
+CORE SKILLS
+Redux, CSS, React, TypeScript, Cypress, Nuxt, Webpack, Svelte, progressive web apps, Angular, Sass
+
+EXPERIENCE
+Experience: 14 years across web and frontend roles.
+Selected work: delivered improvements using CSS / React and TypeScript.
+
+EDUCATION
+Education: bootcamp certificate.

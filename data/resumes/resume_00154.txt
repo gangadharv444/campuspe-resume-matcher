@@ -1,0 +1,11 @@
+ABOUT ME
+Data And Machine Learning professional with experience in probability, feature engineering and experiment design.
+
+AREAS OF EXPERTISE
+probability | feature engineering | experiment design | data quality | neural networks | Jupyter | natural language processing | statistics | data visualization | data pipelines | XGBoost | time series | computer vision | causal inference | strategic thinker | results-driven | fast learner | cross-functional
+
+SELECTED WORK
+Experience: 4 years across data and machine learning roles.
+
+EDUCATION & TRAINING
+Education: high school.

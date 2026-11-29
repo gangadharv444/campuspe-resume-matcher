@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in observability, Nginx and identity and access management.
+
+TOOLS AND METHODS
+observability, Nginx, identity and access management, Helm, site reliability engineering, secrets management, DNS management, Pulumi, Kubernetes, Jenkins, GCP, Docker, Ansible, serverless computing, incident response, service mesh, GitHub Actions, CloudFormation, strategic thinker, results-driven, fast learner, cross-functional
+
+PROJECT HIGHLIGHTS
+Experience: 8 years across DevOps and cloud roles.
+Selected work: delivered improvements using Nginx; identity and access management and Helm.
+
+EDUCATION
+Education: bachelor's degree.

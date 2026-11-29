@@ -1,0 +1,5 @@
+ABOUT ME
+Data And Machine Learning professional with experience in LightGBM, Apache Spark and causal inference.
+
+AREAS OF EXPERTISE
+LightGBM | Apache Spark | causal inference | recommender systems | PyTorch | data pipelines | data warehousing | scikit-learn | NLP | XGBoost | generative AI | time series

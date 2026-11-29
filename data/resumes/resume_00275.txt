@@ -1,0 +1,11 @@
+PROFILE
+Data And Machine Learning professional with experience in Apache Spark; NLP and model evaluation.
+
+CORE SKILLS
+Apache Spark, NLP, model evaluation, XGBoost, Jupyter, computer vision, statistics, PyTorch, NumPy, hyperparameter tuning, machine-learning, deep learning, pandas, experiment design, data visualization
+
+EXPERIENCE
+Experience: 23 years across data and machine learning roles.
+
+EDUCATION
+Education: master's degree.

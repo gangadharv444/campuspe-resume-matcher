@@ -1,0 +1,12 @@
+PROFILE
+Transitioning from data and machine learning into software development; transferable experience includes CV, data visualization, PyTorch, causal inference, TensorFlow, unit testing, Apache .
+
+CORE SKILLS
+CV, data visualization, PyTorch, causal inference, TensorFlow, unit testing, Apache Spark, Jupyter, XGBoost, GraphQL
+
+EXPERIENCE
+Experience: 13 years across software development roles.
+Selected work: delivered improvements using data visualization; PyTorch and causal inference.
+
+EDUCATION
+Education: doctoral degree.

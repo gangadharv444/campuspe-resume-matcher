@@ -1,0 +1,12 @@
+PROFILE
+Software Development professional with experience in Python, Flask and Django.
+
+CORE SKILLS
+Python | Flask | Django | Rust | distributed systems | Java | Go | Kotlin | unit testing | Spring Boot | integration testing | .NET | Laravel | Ruby | PHP
+
+EXPERIENCE
+Experience: 6 years across software development roles.
+Selected work: delivered improvements using Flask, Django and Rust.
+
+EDUCATION
+Education: bachelor's degree.

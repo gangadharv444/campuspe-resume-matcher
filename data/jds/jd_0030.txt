@@ -1,0 +1,11 @@
+POSITION — Lead Data And Machine Learning Specialist
+
+Must have
+• embeddings
+• pandas
+• computer vision
+• recommender systems
+
+Nice to have: hyperparameter tuning and statistics.
+Experience: 1+ years. Education: no specific degree.
+Team: data and machine learning; level: Lead.

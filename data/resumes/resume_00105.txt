@@ -1,0 +1,12 @@
+ABOUT ME
+Software Development professional with experience in Java; Laravel and integration testing.
+
+AREAS OF EXPERTISE
+Java | Laravel | integration testing | design patterns | API security | Elixir | Kotlin | concurrency | Ruby | FastAPI
+
+SELECTED WORK
+Experience: 5 years across software development roles.
+Selected work: delivered improvements using Laravel, integration testing and design patterns.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

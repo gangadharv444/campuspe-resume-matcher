@@ -1,0 +1,11 @@
+POSITION — Entry Data And Machine Learning Specialist
+
+Must have
+• embeddings
+• data visualization
+• Jupyter
+• model evaluation
+
+Nice to have: recommender systems and neural networks.
+Experience: 1+ years. Education: bachelor's degree.
+Team: data and machine learning; level: Entry.

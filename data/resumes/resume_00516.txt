@@ -1,0 +1,12 @@
+ABOUT ME
+Devops And Cloud professional with experience in Ansible, site reliability engineering and Jenkins.
+
+AREAS OF EXPERTISE
+Ansible, site reliability engineering, Jenkins, Linux administration, Git, Nginx, cloud networking, DNS management, Helm, OpenTelemetry, Microsoft Azure, Terraform
+
+SELECTED WORK
+Experience: 3 years across DevOps and cloud roles.
+Selected work: delivered improvements using site reliability engineering / Jenkins and Linux administration.
+
+EDUCATION & TRAINING
+Education: associate degree.

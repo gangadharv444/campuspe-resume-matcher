@@ -1,0 +1,36 @@
+CAREER OBJECTIVE
+- Transitioning from web and frontend into design; transferable experience includes Jest
+- Redux
+- Angular
+- Remix
+- React
+- Adobe InDesign
+- Vite
+- JavaScript
+- Vue.js
+- Sve.
+
+TOOLS AND METHODS
+- Jest
+- Redux
+- Angular
+- Remix
+- React
+- Adobe InDesign
+- Vite
+- JavaScript
+- Vue.js
+- Svelte
+- design systems
+- Zustand
+- content design
+- Web Components
+- HTML
+- CSS
+- server-side rendering
+
+PROJECT HIGHLIGHTS
+- Experience: 10 years across design roles.
+
+EDUCATION
+- Education: bachelor's degree.

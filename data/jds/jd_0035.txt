@@ -1,0 +1,7 @@
+Lead Web And Frontend Specialist
+Role family: web and frontend
+Seniority: Lead
+Minimum experience: 5 years.
+Required skills: Angular / Sass / server-side rendering and Tailwind CSS.
+Preferred skills: Next.js and TypeScript.
+Education: master's degree.

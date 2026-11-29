@@ -1,0 +1,5 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Git, Docker and Google Cloud Platform.
+
+TECHNICAL TOOLKIT
+Git, Docker, Google Cloud Platform, Ansible, AWS, serverless computing, Microsoft Azure, incident response, CloudFormation, Prometheus, site reliability engineering, Nginx, cloud networking, Pulumi, GitHub Actions

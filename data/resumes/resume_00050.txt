@@ -1,0 +1,12 @@
+PROFILE
+Software Development professional with experience in Go, Java and GraphQL.
+
+CORE SKILLS
+Go, Java, GraphQL, C++, concurrency, Scala, Swift, Elixir, .NET, Spring Boot, C#, design patterns, Flask, system design, Python, Ruby on Rails, Rust, Laravel, strategic thinker, results-driven, fast learner, cross-functional
+
+EXPERIENCE
+Experience: 13 years across software development roles.
+Selected work: delivered improvements using Java, GraphQL and C++.
+
+EDUCATION
+Education: high school.

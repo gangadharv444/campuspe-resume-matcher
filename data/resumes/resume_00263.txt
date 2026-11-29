@@ -1,0 +1,12 @@
+PROFILE
+Data And Machine Learning professional with experience in data pipelines, MLOps and data quality.
+
+CORE SKILLS
+data pipelines | MLOps | data quality | recommender systems | scikit-learn | machine learning | neural networks | time series | LightGBM | feature engineering
+
+EXPERIENCE
+Experience: 10 years across data and machine learning roles.
+Selected work: delivered improvements using MLOps / data quality and recommender systems.
+
+EDUCATION
+Education: bachelor's degree.

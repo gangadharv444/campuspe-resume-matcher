@@ -1,0 +1,31 @@
+PROFILE
+- Web And Frontend professional with experience in HTML / server-side rendering and TypeScript.
+
+CORE SKILLS
+- HTML
+- server-side rendering
+- TypeScript
+- Playwright
+- Sass
+- responsive design
+- Redux
+- Next.js
+- browser APIs
+- Vite
+- Remix
+- React
+- Tailwind CSS
+- Web Components
+- web accessibility
+- Svelte
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+EXPERIENCE
+- Experience: 3 years across web and frontend roles.
+Selected work: delivered improvements using server-side rendering; TypeScript and Playwright.
+
+EDUCATION
+- Education: bachelor's degree.

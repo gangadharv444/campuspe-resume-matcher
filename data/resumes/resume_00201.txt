@@ -1,0 +1,24 @@
+PROFESSIONAL SUMMARY
+- Data And Machine Learning professional with experience in recommender systems, feature engineering and experiment design.
+
+TECHNICAL TOOLKIT
+- recommender systems
+- feature engineering
+- experiment design
+- statistics
+- machine learning
+- hyperparameter tuning
+- probability
+- MLOps
+- embeddings
+- LightGBM
+- data pipelines
+- generative AI
+- CV
+- neural networks
+
+CAREER HISTORY
+- Experience: 7 years across data and machine learning roles.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

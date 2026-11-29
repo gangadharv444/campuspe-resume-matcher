@@ -1,0 +1,13 @@
+PROFILE
+- Data And Machine Learning professional with experience in scikit-learn, generative AI and causal inference.
+
+CORE SKILLS
+- scikit-learn
+- generative AI
+- causal inference
+- pandas
+- data visualization
+- feature engineering
+- NumPy
+- PyTorch
+- MLOps

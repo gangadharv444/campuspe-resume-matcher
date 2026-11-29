@@ -1,0 +1,12 @@
+PROFILE
+Transitioning from data and machine learning into marketing; transferable experience includes Google Analytics, NumPy, NLP, SEM, PyTorch, CV, machine learning, recommender syste.
+
+CORE SKILLS
+Google Analytics, NumPy, NLP, SEM, PyTorch, CV, machine learning, recommender systems, deep learning, Apache Spark, causal inference, feature engineering, data quality, probability, LightGBM
+
+EXPERIENCE
+Experience: 14 years across marketing roles.
+Selected work: delivered improvements using NumPy / NLP and SEM.
+
+EDUCATION
+Education: associate degree.

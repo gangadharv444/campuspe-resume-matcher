@@ -1,0 +1,12 @@
+PROFILE
+Devops And Cloud professional with experience in Google Cloud Platform, Pulumi and GitLab CI.
+
+CORE SKILLS
+Google Cloud Platform, Pulumi, GitLab CI, CloudFormation, Terraform, identity and access management, Amazon Web Services, Microsoft Azure, Argo CD, Jenkins, service mesh
+
+EXPERIENCE
+Experience: 11 years across DevOps and cloud roles.
+Selected work: delivered improvements using Pulumi; GitLab CI and CloudFormation.
+
+EDUCATION
+Education: bootcamp certificate.

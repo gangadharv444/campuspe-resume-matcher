@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Kubernetes / GitHub Actions and Helm.
+
+TOOLS AND METHODS
+Kubernetes | GitHub Actions | Helm | CloudFormation | incident response | Prometheus | observability | GCP | Terraform | Ansible
+
+PROJECT HIGHLIGHTS
+Experience: 7 years across DevOps and cloud roles.
+
+EDUCATION
+Education: associate degree.

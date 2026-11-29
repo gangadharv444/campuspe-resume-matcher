@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in Spring Boot; distributed systems and GraphQL.
+
+TECHNICAL TOOLKIT
+Spring Boot | distributed systems | GraphQL | Laravel | REST APIs | Scala | microservices | Elixir | design patterns | Python | PHP
+
+CAREER HISTORY
+Experience: 3 years across software development roles.
+Selected work: delivered improvements using distributed systems / GraphQL and Laravel.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

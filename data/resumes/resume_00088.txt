@@ -1,0 +1,11 @@
+PROFILE
+Software Development professional with experience in Flask, REST APIs and Laravel.
+
+CORE SKILLS
+Flask | REST APIs | Laravel | C++ | integration testing | Java | Spring Boot | unit testing
+
+EXPERIENCE
+Experience: 0 years across software development roles.
+
+EDUCATION
+Education: master's degree.

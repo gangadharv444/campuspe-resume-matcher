@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Transitioning from software development into web and frontend; transferable experience includes Ruby, Vue.js, API security, FastAPI, .NET, Rust, Python, Spring Boot, concurrency .
+
+TOOLS AND METHODS
+Ruby, Vue.js, API security, FastAPI, .NET, Rust, Python, Spring Boot, concurrency, Vite, distributed systems
+
+PROJECT HIGHLIGHTS
+Experience: 9 years across web and frontend roles.
+Selected work: delivered improvements using Vue.js / API security and FastAPI.
+
+EDUCATION
+Education: doctoral degree.

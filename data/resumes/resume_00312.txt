@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Web And Frontend professional with experience in Tailwind CSS, server-side rendering and Cypress.
+
+TECHNICAL TOOLKIT
+Tailwind CSS, server-side rendering, Cypress, design systems, Redux, Playwright, Storybook, frontend performance, Remix, JavaScript, responsive design, progressive web apps, Angular, Sass, HTML
+
+CAREER HISTORY
+Experience: 4 years across web and frontend roles.
+Selected work: delivered improvements using server-side rendering, Cypress and design systems.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

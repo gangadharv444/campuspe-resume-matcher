@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in experiment design / time series and computer vision.
+
+TOOLS AND METHODS
+experiment design | time series | computer vision | natural language processing | Jupyter | NumPy | pandas | causal inference
+
+PROJECT HIGHLIGHTS
+Experience: 4 years across data and machine learning roles.
+Selected work: delivered improvements using time series / computer vision and natural language processing.
+
+EDUCATION
+Education: bootcamp certificate.

@@ -1,0 +1,5 @@
+TECHNICAL TOOLKIT
+React | Webpack | Vite
+
+CAREER HISTORY
+Experience: 7 years across web and frontend roles.

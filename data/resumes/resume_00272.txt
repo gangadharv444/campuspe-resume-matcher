@@ -1,0 +1,11 @@
+ABOUT ME
+Data And Machine Learning professional with experience in hyperparameter tuning, data warehousing and Apache Spark.
+
+AREAS OF EXPERTISE
+hyperparameter tuning, data warehousing, Apache Spark, machine learning, TensorFlow, CV, data visualization, experiment design, NumPy, LightGBM, NLP, generative AI
+
+SELECTED WORK
+Experience: 16 years across data and machine learning roles.
+
+EDUCATION & TRAINING
+Education: associate degree.

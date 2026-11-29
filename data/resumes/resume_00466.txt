@@ -1,0 +1,24 @@
+SUMMARY
+- Devops And Cloud professional with experience in OpenTelemetry, AWS and Nginx.
+
+SKILLS
+- OpenTelemetry
+- AWS
+- Nginx
+- Pulumi
+- Bash scripting
+- GitLab CI
+- identity and access management
+- Grafana
+- GitHub Actions
+- incident response
+- DNS management
+- Git
+- cloud networking
+
+EMPLOYMENT
+- Experience: 0 years across DevOps and cloud roles.
+Selected work: delivered improvements using AWS / Nginx and Pulumi.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

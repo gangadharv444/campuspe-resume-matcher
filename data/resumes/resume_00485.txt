@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Kubernetes / serverless computing and GitLab CI.
+
+TOOLS AND METHODS
+Kubernetes | serverless computing | GitLab CI | Docker | identity and access management | Grafana | Prometheus | site reliability engineering | incident response | Helm

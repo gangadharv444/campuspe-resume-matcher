@@ -1,0 +1,20 @@
+CAREER OBJECTIVE
+- Software Development professional with experience in Python / Ruby and Scala.
+
+TOOLS AND METHODS
+- Python
+- Ruby
+- Scala
+- .NET
+- concurrency
+- integration testing
+- distributed systems
+- Ruby on Rails
+- C++
+
+PROJECT HIGHLIGHTS
+- Experience: 8 years across software development roles.
+Selected work: delivered improvements using Ruby, Scala and .NET.
+
+EDUCATION
+- Education: master's degree.

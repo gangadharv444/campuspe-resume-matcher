@@ -1,0 +1,7 @@
+AREAS OF EXPERTISE
+- Helm
+- k8s
+
+SELECTED WORK
+- Experience: 14 years across DevOps and cloud roles.
+Selected work: delivered improvements using k8s.

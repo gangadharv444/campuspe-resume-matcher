@@ -1,0 +1,12 @@
+SUMMARY
+Transitioning from data and machine learning into software development; transferable experience includes data warehousing | probability | NumPy | Django | causal inference | deep learning | Light.
+
+SKILLS
+data warehousing | probability | NumPy | Django | causal inference | deep learning | LightGBM | model evaluation | data visualization | REST APIs | MLOps
+
+EMPLOYMENT
+Experience: 0 years across software development roles.
+Selected work: delivered improvements using probability, NumPy and Django.
+
+QUALIFICATIONS
+Education: associate degree.

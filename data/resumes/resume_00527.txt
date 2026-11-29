@@ -1,0 +1,19 @@
+PROFESSIONAL SUMMARY
+- Devops And Cloud professional with experience in Pulumi; OpenTelemetry and incident response.
+
+TECHNICAL TOOLKIT
+- Pulumi
+- OpenTelemetry
+- incident response
+- Microsoft Azure
+- site reliability engineering
+- GitHub Actions
+- AWS
+- CloudFormation
+
+CAREER HISTORY
+- Experience: 12 years across DevOps and cloud roles.
+Selected work: delivered improvements using OpenTelemetry, incident response and Microsoft Azure.
+
+ACADEMIC BACKGROUND
+- Education: master's degree.

@@ -1,0 +1,25 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in time series / pandas and probability.
+
+AREAS OF EXPERTISE
+- time series
+- pandas
+- probability
+- MLOps
+- embeddings
+- data quality
+- NLP
+- PyTorch
+- Apache Spark
+- deep learning
+- CV
+- scikit-learn
+- generative AI
+- feature engineering
+
+SELECTED WORK
+- Experience: 2 years across data and machine learning roles.
+Selected work: delivered improvements using pandas; probability and MLOps.
+
+EDUCATION & TRAINING
+- Education: master's degree.

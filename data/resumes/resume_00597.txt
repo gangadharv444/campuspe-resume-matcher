@@ -1,0 +1,5 @@
+TECHNICAL TOOLKIT
+Docker, Bash scripting
+
+CAREER HISTORY
+Experience: 10 years across DevOps and cloud roles.

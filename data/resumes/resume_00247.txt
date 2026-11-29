@@ -1,0 +1,12 @@
+ABOUT ME
+Transitioning from software development into data and machine learning; transferable experience includes REST APIs | deep learning | Go | microservices | Ruby | Flask | Rust | FastAPI | design pa.
+
+AREAS OF EXPERTISE
+REST APIs | deep learning | Go | microservices | Ruby | Flask | Rust | FastAPI | design patterns | neural networks | .NET | Django | Kotlin | PHP | Laravel | Spring Boot
+
+SELECTED WORK
+Experience: 9 years across data and machine learning roles.
+Selected work: delivered improvements using deep learning, Go and microservices.
+
+EDUCATION & TRAINING
+Education: master's degree.

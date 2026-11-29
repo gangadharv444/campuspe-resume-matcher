@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Software Development professional with experience in microservices, Spring Boot and integration testing.
+
+TOOLS AND METHODS
+microservices, Spring Boot, integration testing, Django, concurrency, Swift, C++, Elixir, PHP, Python, Flask, Laravel, REST APIs, unit testing, GraphQL
+
+PROJECT HIGHLIGHTS
+Experience: 13 years across software development roles.
+
+EDUCATION
+Education: bootcamp certificate.

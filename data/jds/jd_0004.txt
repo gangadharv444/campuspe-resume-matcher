@@ -1,0 +1,3 @@
+Senior Software Development Specialist | Senior | software development
+Core requirements (0+ years): Java, Django, GraphQL and Go.
+Bonus background: Express.js and PHP. Education requirement: bachelor's degree.

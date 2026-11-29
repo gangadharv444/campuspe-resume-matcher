@@ -1,0 +1,12 @@
+ABOUT ME
+Web And Frontend professional with experience in Tailwind CSS, Jest and web accessibility.
+
+AREAS OF EXPERTISE
+Tailwind CSS, Jest, web accessibility, TypeScript, browser APIs, Svelte, Storybook, Nuxt, Redux, Next.js, JavaScript, web security, CSS, Web Components, Vite, Remix, Vue.js, server-side rendering, Playwright, strategic thinker, results-driven, fast learner, cross-functional
+
+SELECTED WORK
+Experience: 1 years across web and frontend roles.
+Selected work: delivered improvements using Jest / web accessibility and TypeScript.
+
+EDUCATION & TRAINING
+Education: master's degree.

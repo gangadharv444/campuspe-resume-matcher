@@ -1,0 +1,20 @@
+ABOUT ME
+- Software Development professional with experience in API security, C# and Rust.
+
+AREAS OF EXPERTISE
+- API security
+- C#
+- Rust
+- Ruby on Rails
+- Scala
+- Ruby
+- unit testing
+- Django
+- Kotlin
+- REST APIs
+
+SELECTED WORK
+- Experience: 18 years across software development roles.
+
+EDUCATION & TRAINING
+- Education: high school.

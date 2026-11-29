@@ -1,0 +1,1 @@
+We are hiring a Senior Devops And Cloud Specialist (DevOps and cloud). Candidates should bring at least 5 years of experience and demonstrate Terraform; serverless computing; identity and access management and incident response. Knowledge of secrets management and site reliability engineering is a plus. A bachelor's degree is required where specified by the role.

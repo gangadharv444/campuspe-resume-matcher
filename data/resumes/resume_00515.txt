@@ -1,0 +1,12 @@
+SUMMARY
+Devops And Cloud professional with experience in incident response / Grafana and Argo CD.
+
+SKILLS
+incident response | Grafana | Argo CD | observability | Nginx | Git | Docker | Terraform
+
+EMPLOYMENT
+Experience: 6 years across DevOps and cloud roles.
+Selected work: delivered improvements using Grafana, Argo CD and observability.
+
+QUALIFICATIONS
+Education: associate degree.

@@ -1,0 +1,19 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in pandas; deep learning and recommender systems.
+
+AREAS OF EXPERTISE
+- pandas
+- deep learning
+- recommender systems
+- data pipelines
+- statistics
+- model evaluation
+- machine learning
+- data warehousing
+
+SELECTED WORK
+- Experience: 5 years across data and machine learning roles.
+Selected work: delivered improvements using deep learning, recommender systems and data pipelines.
+
+EDUCATION & TRAINING
+- Education: master's degree.

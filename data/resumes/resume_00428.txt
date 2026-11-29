@@ -1,0 +1,11 @@
+SUMMARY
+Web And Frontend professional with experience in Angular, Cypress and web accessibility.
+
+SKILLS
+Angular | Cypress | web accessibility | Storybook | Zustand | Tailwind CSS | responsive design | Remix | CSS | Nuxt
+
+EMPLOYMENT
+Experience: 0 years across web and frontend roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

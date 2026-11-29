@@ -1,0 +1,29 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in MLOps, NumPy and experiment design.
+
+AREAS OF EXPERTISE
+- MLOps
+- NumPy
+- experiment design
+- data pipelines
+- data warehousing
+- causal inference
+- data visualization
+- computer vision
+- statistics
+- Apache Spark
+- NLP
+- TensorFlow
+- deep learning
+- embeddings
+- probability
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+SELECTED WORK
+- Experience: 9 years across data and machine learning roles.
+
+EDUCATION & TRAINING
+- Education: bachelor's degree.

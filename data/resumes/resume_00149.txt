@@ -1,0 +1,12 @@
+ABOUT ME
+Software Development professional with experience in FastAPI; system design and .NET.
+
+AREAS OF EXPERTISE
+FastAPI, system design, .NET, C#, Ruby on Rails, Rust, integration testing, Go, Python, Spring Boot, Java, REST APIs, unit testing, GraphQL, Express.js, Flask, Scala, Laravel, strategic thinker, results-driven, fast learner, cross-functional
+
+SELECTED WORK
+Experience: 7 years across software development roles.
+Selected work: delivered improvements using system design; .NET and C#.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

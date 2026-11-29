@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in TensorFlow; model evaluation and natural language processing.
+
+TECHNICAL TOOLKIT
+TensorFlow, model evaluation, natural language processing, pandas, XGBoost, hyperparameter tuning, MLOps, LightGBM
+
+CAREER HISTORY
+Experience: 6 years across data and machine learning roles.
+Selected work: delivered improvements using model evaluation, natural language processing and pandas.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

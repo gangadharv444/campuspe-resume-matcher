@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Web And Frontend professional with experience in frontend performance; Jest and Remix.
+
+TECHNICAL TOOLKIT
+frontend performance, Jest, Remix, React, Vite, web accessibility, design systems, Web Components, Nuxt, JavaScript, CSS, Playwright, Next.js
+
+CAREER HISTORY
+Experience: 13 years across web and frontend roles.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

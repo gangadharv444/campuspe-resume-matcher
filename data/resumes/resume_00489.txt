@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Ansible, service mesh and Pulumi.
+
+TECHNICAL TOOLKIT
+Ansible | service mesh | Pulumi | Grafana | Amazon Web Services | GCP | incident response | Linux administration | OpenTelemetry | Jenkins | Argo CD | Terraform | identity and access management | Nginx
+
+CAREER HISTORY
+Experience: 11 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: associate degree.

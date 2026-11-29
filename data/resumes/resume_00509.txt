@@ -1,0 +1,11 @@
+ABOUT ME
+Devops And Cloud professional with experience in Ansible, Bash scripting and identity and access management.
+
+AREAS OF EXPERTISE
+Ansible | Bash scripting | identity and access management | Pulumi | Jenkins | Microsoft Azure | observability | Nginx
+
+SELECTED WORK
+Experience: 8 years across DevOps and cloud roles.
+
+EDUCATION & TRAINING
+Education: master's degree.

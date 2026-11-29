@@ -1,0 +1,30 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in Apache Spark / CV and causal inference.
+
+AREAS OF EXPERTISE
+- Apache Spark
+- CV
+- causal inference
+- model evaluation
+- PyTorch
+- generative AI
+- data quality
+- embeddings
+- feature engineering
+- data warehousing
+- statistics
+- NLP
+- TensorFlow
+- recommender systems
+- scikit-learn
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+SELECTED WORK
+- Experience: 13 years across data and machine learning roles.
+Selected work: delivered improvements using CV / causal inference and model evaluation.
+
+EDUCATION & TRAINING
+- Education: master's degree.

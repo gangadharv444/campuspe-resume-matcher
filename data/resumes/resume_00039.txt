@@ -1,0 +1,11 @@
+PROFILE
+Transitioning from web and frontend into software development; transferable experience includes frontend performance | React | Remix | web accessibility | Svelte | FastAPI | Playwright |.
+
+CORE SKILLS
+frontend performance | React | Remix | web accessibility | Svelte | FastAPI | Playwright | TS | Storybook | Nuxt | Vite | JavaScript | GraphQL | server-side rendering | Vue.js | Redux | Tailwind CSS
+
+EXPERIENCE
+Experience: 5 years across software development roles.
+
+EDUCATION
+Education: bachelor's degree.

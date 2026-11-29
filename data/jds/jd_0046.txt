@@ -1,0 +1,7 @@
+Entry Devops And Cloud Specialist
+Role family: DevOps and cloud
+Seniority: Entry
+Minimum experience: 3 years.
+Required skills: Prometheus; Nginx; Amazon Web Services and Linux administration.
+Preferred skills: Helm and site reliability engineering.
+Education: no specific degree.

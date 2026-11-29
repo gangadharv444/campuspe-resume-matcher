@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in CV, hyperparameter tuning and MLOps.
+
+TOOLS AND METHODS
+CV | hyperparameter tuning | MLOps | Jupyter | feature engineering | data visualization | experiment design | time series | data warehousing | generative AI | NumPy | causal inference | data pipelines | PyTorch | embeddings | strategic thinker | results-driven | fast learner | cross-functional
+
+PROJECT HIGHLIGHTS
+Experience: 11 years across data and machine learning roles.
+Selected work: delivered improvements using hyperparameter tuning; MLOps and Jupyter.
+
+EDUCATION
+Education: associate degree.

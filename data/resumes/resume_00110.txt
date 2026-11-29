@@ -1,0 +1,20 @@
+CAREER OBJECTIVE
+- Software Development professional with experience in Go; Swift and system design.
+
+TOOLS AND METHODS
+- Go
+- Swift
+- system design
+- Elixir
+- FastAPI
+- Scala
+- Spring Boot
+- .NET
+- Ruby
+
+PROJECT HIGHLIGHTS
+- Experience: 2 years across software development roles.
+Selected work: delivered improvements using Swift / system design and Elixir.
+
+EDUCATION
+- Education: bachelor's degree.

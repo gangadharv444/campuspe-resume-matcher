@@ -1,0 +1,32 @@
+CAREER OBJECTIVE
+- Transitioning from data and machine learning into software development; transferable experience includes PHP
+- feature engineering
+- model evaluation
+- PyTorch
+- probability
+- machine learning
+- .
+
+TOOLS AND METHODS
+- PHP
+- feature engineering
+- model evaluation
+- PyTorch
+- probability
+- machine learning
+- data visualization
+- experiment design
+- Go
+- NumPy
+- TensorFlow
+- causal inference
+- data pipelines
+- data quality
+- data warehousing
+
+PROJECT HIGHLIGHTS
+- Experience: 3 years across software development roles.
+Selected work: delivered improvements using feature engineering / model evaluation and PyTorch.
+
+EDUCATION
+- Education: bachelor's degree.

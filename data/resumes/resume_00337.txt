@@ -1,0 +1,12 @@
+PROFILE
+Transitioning from software development into web and frontend; transferable experience includes integration testing, Spring Boot, REST APIs, system design, Python, FastAPI, fronten.
+
+CORE SKILLS
+integration testing, Spring Boot, REST APIs, system design, Python, FastAPI, frontend performance, Tailwind CSS, concurrency, C#, Elixir, Kotlin, Go
+
+EXPERIENCE
+Experience: 5 years across web and frontend roles.
+Selected work: delivered improvements using Spring Boot, REST APIs and system design.
+
+EDUCATION
+Education: bootcamp certificate.

@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in time series / neural networks and probability.
+
+TOOLS AND METHODS
+time series, neural networks, probability, hyperparameter tuning, causal inference, NumPy, recommender systems, LightGBM, experiment design
+
+PROJECT HIGHLIGHTS
+Experience: 2 years across data and machine learning roles.
+
+EDUCATION
+Education: bachelor's degree.

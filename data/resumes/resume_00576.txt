@@ -1,0 +1,8 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Bash scripting; observability and OpenTelemetry.
+
+TOOLS AND METHODS
+Bash scripting | observability | OpenTelemetry | site reliability engineering | serverless computing | Helm | Microsoft Azure | Argo CD | Ansible | Linux administration | Jenkins | Grafana | k8s | incident response
+
+EDUCATION
+Education: bachelor's degree.

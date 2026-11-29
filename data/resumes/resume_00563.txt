@@ -1,0 +1,12 @@
+SUMMARY
+Devops And Cloud professional with experience in Ansible, GitLab CI and identity and access management.
+
+SKILLS
+Ansible | GitLab CI | identity and access management | OpenTelemetry | Jenkins | Nginx | service mesh | Amazon Web Services | DNS management | site reliability engineering | cloud networking | Grafana | Pulumi | Microsoft Azure
+
+EMPLOYMENT
+Experience: 3 years across DevOps and cloud roles.
+Selected work: delivered improvements using GitLab CI, identity and access management and OpenTelemetry.
+
+QUALIFICATIONS
+Education: master's degree.

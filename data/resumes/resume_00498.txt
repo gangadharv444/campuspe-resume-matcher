@@ -1,0 +1,5 @@
+CORE SKILLS
+secrets management, Argo CD
+
+EXPERIENCE
+Experience: 10 years across DevOps and cloud roles.

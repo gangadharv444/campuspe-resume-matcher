@@ -1,0 +1,25 @@
+PROFESSIONAL SUMMARY
+- Data And Machine Learning professional with experience in data quality, recommender systems and deep learning.
+
+TECHNICAL TOOLKIT
+- data quality
+- recommender systems
+- deep learning
+- XGBoost
+- PyTorch
+- MLOps
+- causal inference
+- Apache Spark
+- TensorFlow
+- pandas
+- computer vision
+- NumPy
+- statistics
+- hyperparameter tuning
+
+CAREER HISTORY
+- Experience: 10 years across data and machine learning roles.
+Selected work: delivered improvements using recommender systems; deep learning and XGBoost.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

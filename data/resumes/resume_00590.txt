@@ -1,0 +1,20 @@
+PROFILE
+- Devops And Cloud professional with experience in cloud networking; OpenTelemetry and site reliability engineering.
+
+CORE SKILLS
+- cloud networking
+- OpenTelemetry
+- site reliability engineering
+- incident response
+- Docker
+- Microsoft Azure
+- CloudFormation
+- serverless computing
+- GitHub Actions
+- identity and access management
+
+EXPERIENCE
+- Experience: 1 years across DevOps and cloud roles.
+
+EDUCATION
+- Education: bachelor's degree.

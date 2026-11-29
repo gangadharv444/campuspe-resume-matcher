@@ -1,0 +1,13 @@
+SUMMARY
+- Devops And Cloud professional with experience in CloudFormation, OpenTelemetry and Google Cloud Platform.
+
+SKILLS
+- CloudFormation
+- OpenTelemetry
+- Google Cloud Platform
+- Bash scripting
+- Ansible
+- identity and access management
+- observability
+- Docker
+- Argo CD

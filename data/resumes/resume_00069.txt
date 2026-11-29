@@ -1,0 +1,19 @@
+CAREER OBJECTIVE
+- Software Development professional with experience in Laravel, Go and Elixir.
+
+TOOLS AND METHODS
+- Laravel
+- Go
+- Elixir
+- design patterns
+- concurrency
+- C#
+- Scala
+- Spring Boot
+- API security
+
+PROJECT HIGHLIGHTS
+- Experience: 25 years across software development roles.
+
+EDUCATION
+- Education: bachelor's degree.

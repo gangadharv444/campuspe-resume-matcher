@@ -1,0 +1,12 @@
+SUMMARY
+Web And Frontend professional with experience in browser APIs, Tailwind CSS and HTML.
+
+SKILLS
+browser APIs, Tailwind CSS, HTML, responsive design, Webpack, progressive web apps, Nuxt, Vue.js, Zustand, web security, Sass
+
+EMPLOYMENT
+Experience: 3 years across web and frontend roles.
+Selected work: delivered improvements using Tailwind CSS; HTML and responsive design.
+
+QUALIFICATIONS
+Education: associate degree.

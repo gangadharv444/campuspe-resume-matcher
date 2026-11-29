@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Software Development professional with experience in Java; integration testing and FastAPI.
+
+TOOLS AND METHODS
+Java, integration testing, FastAPI, Flask, Spring Boot, C++, REST APIs, design patterns, GraphQL
+
+PROJECT HIGHLIGHTS
+Experience: 4 years across software development roles.
+Selected work: delivered improvements using integration testing / FastAPI and Flask.
+
+EDUCATION
+Education: associate degree.

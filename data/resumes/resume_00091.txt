@@ -1,0 +1,11 @@
+ABOUT ME
+Software Development professional with experience in Go / Ruby on Rails and .NET.
+
+AREAS OF EXPERTISE
+Go | Ruby on Rails | .NET | distributed systems | design patterns | Laravel | Django | C++ | Rust
+
+SELECTED WORK
+Experience: 3 years across software development roles.
+
+EDUCATION & TRAINING
+Education: high school.

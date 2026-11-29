@@ -1,0 +1,12 @@
+SUMMARY
+Software Development professional with experience in GraphQL / C# and Swift.
+
+SKILLS
+GraphQL, C#, Swift, PHP, Scala, design patterns, Go, Rust, Elixir
+
+EMPLOYMENT
+Experience: 4 years across software development roles.
+Selected work: delivered improvements using C# / Swift and PHP.
+
+QUALIFICATIONS
+Education: bachelor's degree.

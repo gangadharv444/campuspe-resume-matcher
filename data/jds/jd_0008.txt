@@ -1,0 +1,3 @@
+Mid-level Software Development Specialist | Mid-level | software development
+Core requirements (3+ years): integration testing / GraphQL / design patterns and .NET.
+Bonus background: Ruby on Rails and REST APIs. Education requirement: bachelor's degree.

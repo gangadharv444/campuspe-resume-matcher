@@ -1,0 +1,3 @@
+Senior Data And Machine Learning Specialist | Senior | data and machine learning
+Core requirements (1+ years): pandas; probability; model evaluation and scikit-learn.
+Bonus background: NumPy and XGBoost. Education requirement: bachelor's degree.

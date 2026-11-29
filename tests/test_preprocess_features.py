@@ -1,0 +1,237 @@
+from __future__ import annotations
+
+import logging
+import math
+import tempfile
+import unittest
+from pathlib import Path
+
+import pandas as pd
+
+from src.features import PairFeatureBuilder
+from src.preprocess import (
+    clean_text,
+    extract_education_level,
+    extract_pdf_text,
+    extract_role_family,
+    extract_skills,
+    extract_years_of_experience,
+    parse_job_description,
+    split_resume_sections,
+)
+
+
+class PreprocessingTests(unittest.TestCase):
+    def test_text_cleaning_sections_aliases_and_fuzzy_skills(self) -> None:
+        cleaned = clean_text("  SUMMARY  \r\n\r\nSKILLS: Javascrpt; ML; AWS  ")
+        self.assertEqual(cleaned, "SUMMARY\n\nSKILLS: Javascrpt; ML; AWS")
+        sections = split_resume_sections(
+            "SUMMARY\nDeveloper\n\nSKILLS\nJavascrpt; ML; AWS\n\nEDUCATION\nBSc"
+        )
+        self.assertIsNone(sections["experience"])
+        self.assertEqual(sections["skills"], "Javascrpt; ML; AWS")
+        skills, not_stated = extract_skills(sections["skills"])
+        self.assertFalse(not_stated)
+        self.assertEqual(skills, {"JavaScript", "machine learning", "Amazon Web Services"})
+        self.assertEqual(
+            extract_skills("Ruby on Rails and Express.js")[0],
+            {"Ruby on Rails", "Express.js"},
+        )
+        self.assertEqual(
+            extract_skills("market research; supply chain management")[0],
+            {"market research", "supply chain management"},
+        )
+
+    def test_years_and_education_keep_missing_distinct_from_none(self) -> None:
+        self.assertEqual(extract_years_of_experience("5 years of experience"), (5.0, False))
+        self.assertEqual(
+            extract_years_of_experience(
+                "EXPERIENCE\nJan 2019 - Dec 2022\nEngineer"
+            ),
+            (4.0, False),
+        )
+        self.assertEqual(extract_years_of_experience("No work history"), (None, True))
+        self.assertEqual(extract_education_level("Master's degree"), ("master", False))
+        self.assertEqual(extract_education_level("No formal education"), ("none", False))
+        self.assertEqual(extract_education_level(""), (None, True))
+
+    def test_role_family_uses_transition_destination(self) -> None:
+        self.assertEqual(
+            extract_role_family(
+                "Transitioning from design into marketing; transferable experience includes campaigns."
+            ),
+            ("marketing", False),
+        )
+        self.assertEqual(
+            extract_role_family("Software Development professional"),
+            ("software development", False),
+        )
+
+    def test_jd_parser_extracts_requirement_types_and_missing_flags(self) -> None:
+        parsed = parse_job_description(
+            "Senior Data and Machine Learning Specialist\n"
+            "Role family: data and machine learning\n"
+            "Required skills: Python, ML.\n"
+            "Preferred skills: pandas.\n"
+            "Minimum experience: 5 years.\n"
+            "Education: master's degree required."
+        )
+        self.assertEqual(parsed.mandatory_skills, {"Python", "machine learning"})
+        self.assertEqual(parsed.preferred_skills, {"pandas"})
+        self.assertEqual(parsed.min_experience_years, 5.0)
+        self.assertEqual(parsed.required_degree, "master")
+        self.assertFalse(parsed.mandatory_skills_not_stated)
+        self.assertFalse(parsed.preferred_skills_not_stated)
+        self.assertFalse(parsed.min_experience_not_stated)
+        self.assertFalse(parsed.required_degree_not_stated)
+        self.assertEqual(
+            parse_job_description("Minimum experience: 5-7 years.").min_experience_years,
+            5.0,
+        )
+        semicolon_list = parse_job_description(
+            "Required skills: Flask; .NET; C++ and FastAPI."
+        )
+        self.assertEqual(
+            semicolon_list.mandatory_skills,
+            {"Flask", ".NET", "C++", "FastAPI"},
+        )
+
+        missing = parse_job_description("A role with no stated criteria.")
+        self.assertTrue(missing.mandatory_skills_not_stated)
+        self.assertTrue(missing.preferred_skills_not_stated)
+        self.assertTrue(missing.min_experience_not_stated)
+        self.assertTrue(missing.required_degree_not_stated)
+        self.assertTrue(parse_job_description("Required skills: Python.").title_not_stated)
+
+    def test_pdf_failure_is_reported_without_raising(self) -> None:
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            missing_pdf = Path(temporary_directory) / "missing.pdf"
+            with self.assertLogs("src.preprocess", level=logging.WARNING):
+                result = extract_pdf_text(missing_pdf)
+            invalid_pdf = Path(temporary_directory) / "invalid.pdf"
+            invalid_pdf.write_text("not a PDF", encoding="utf-8")
+            with self.assertLogs("src.preprocess", level=logging.WARNING):
+                invalid_result = extract_pdf_text(invalid_pdf)
+        self.assertEqual(result, (None, True))
+        self.assertEqual(invalid_result, (None, True))
+
+
+class _FakeEncoder:
+    def __init__(self) -> None:
+        self.encoded: list[str] = []
+
+    def encode(
+        self,
+        sentences: list[str],
+        *,
+        batch_size: int = 32,
+        convert_to_numpy: bool = True,
+        show_progress_bar: bool = False,
+    ) -> list[list[float]]:
+        _ = batch_size, convert_to_numpy, show_progress_bar
+        self.encoded.extend(sentences)
+        return [
+            [float(len(sentence)), float(sentence.casefold().count("python") + 1)]
+            for sentence in sentences
+        ]
+
+
+class PairFeatureTests(unittest.TestCase):
+    def test_keyword_stuffing_counts_project_context(self) -> None:
+        pairs = pd.DataFrame(
+            [
+                {
+                    "split": "train",
+                    "job_family": "software development",
+                    "resume_text": (
+                        "PROFILE\nDeveloper\nTECHNICAL TOOLKIT\nPython; Django; Flask\n"
+                        "WORK EXPERIENCE\n3 years as a developer\n"
+                        "SELECTED WORK\nBuilt APIs in Python and Django"
+                    ),
+                    "jd_text": (
+                        "Software Development Engineer\n"
+                        "Role family: software development\n"
+                        "Required skills: Python, Django."
+                    ),
+                }
+            ]
+        )
+        features = PairFeatureBuilder(include_embeddings=False).fit(pairs).transform(pairs)
+
+        self.assertAlmostEqual(features.loc[0, "keyword_stuffing_indicator"], 1 / 3)
+
+    def test_pair_features_missingness_embeddings_and_train_only_tfidf(self) -> None:
+        train = pd.DataFrame(
+            [
+                {
+                    "split": "train",
+                    "job_family": "software development",
+                    "resume_text": (
+                        "PROFILE\nSoftware Development Engineer\nSKILLS\nPython; Django\n"
+                        "EXPERIENCE\n5 years of experience with Python and Django.\n"
+                        "EDUCATION\nBachelor's degree"
+                    ),
+                    "jd_text": (
+                        "Senior Software Development Engineer\n"
+                        "Role family: software development\n"
+                        "Required skills: Python, Django.\n"
+                        "Minimum experience: 3 years.\n"
+                        "Education: bachelor's degree required."
+                    ),
+                }
+            ]
+        )
+        test = pd.DataFrame(
+            [
+                {
+                    "split": "test",
+                    "job_family": "software development",
+                    "resume_text": "PROFILE\nCandidate with quasarlexicon experience.\nSKILLS\nDjango",
+                    "jd_text": "Required skills: Python.",
+                },
+                {
+                    "split": "test",
+                    "job_family": "software development",
+                    "resume_text": "",
+                    "jd_text": "Required skills: Python.",
+                },
+            ]
+        )
+        encoder = _FakeEncoder()
+        builder = PairFeatureBuilder(encoder=encoder).fit(train)
+        self.assertNotIn("quasarlexicon", builder._vectorizer.vocabulary_)
+        features = builder.transform(test)
+
+        self.assertEqual(features.loc[0, "mandatory_skill_coverage"], 0.0)
+        self.assertTrue(math.isnan(features.loc[0, "experience_gap"]))
+        self.assertEqual(features.loc[0, "experience_missing"], 1.0)
+        self.assertTrue(math.isnan(features.loc[1, "mandatory_skill_coverage"]))
+        self.assertEqual(features.loc[1, "resume_skills_missing"], 1.0)
+        self.assertEqual(features.loc[1, "resume_text_missing"], 1.0)
+        self.assertTrue(math.isfinite(features.loc[0, "tfidf_cosine"]))
+        self.assertTrue(math.isfinite(features.loc[0, "embedding_text_cosine"]))
+        self.assertTrue(math.isfinite(features.loc[0, "embedding_skills_cosine"]))
+        self.assertIn("quasarlexicon", test.loc[0, "resume_text"])
+        self.assertNotIn("quasarlexicon", builder._vectorizer.vocabulary_)
+        no_degree_requirement = builder.transform(
+            pd.DataFrame([{"resume_text": "", "jd_text": "No degree required."}])
+        )
+        self.assertEqual(no_degree_requirement.loc[0, "education_match"], 1.0)
+        empty_features = builder.transform(
+            pd.DataFrame(columns=["resume_text", "jd_text"])
+        )
+        self.assertEqual(empty_features.shape, (0, features.shape[1]))
+        non_embedding_features = PairFeatureBuilder(include_embeddings=False).fit(train).transform(test)
+        self.assertNotIn("embedding_text_cosine", non_embedding_features.columns)
+        self.assertNotIn("embedding_skills_cosine", non_embedding_features.columns)
+
+    def test_vectorizer_refuses_non_training_split(self) -> None:
+        test_rows = pd.DataFrame(
+            [{"split": "test", "resume_text": "resume words", "jd_text": "job words"}]
+        )
+        with self.assertRaisesRegex(ValueError, "training-fold"):
+            PairFeatureBuilder(include_embeddings=False).fit(test_rows)
+
+
+if __name__ == "__main__":
+    unittest.main()

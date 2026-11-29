@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Web And Frontend professional with experience in Svelte, Webpack and responsive design.
+
+TOOLS AND METHODS
+Svelte, Webpack, responsive design, server-side rendering, Zustand, browser APIs, React, Web Components, Jest, Remix, web accessibility, Tailwind CSS, Storybook, web security
+
+PROJECT HIGHLIGHTS
+Experience: 7 years across web and frontend roles.
+Selected work: delivered improvements using Webpack, responsive design and server-side rendering.
+
+EDUCATION
+Education: bachelor's degree.

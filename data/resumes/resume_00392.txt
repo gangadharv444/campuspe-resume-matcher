@@ -1,0 +1,12 @@
+PROFILE
+Web And Frontend professional with experience in browser APIs, Typescript and Svelte.
+
+CORE SKILLS
+browser APIs | Typescript | Svelte | progressive web apps | frontend performance | Nuxt | Web Components | Zustand | Redux
+
+EXPERIENCE
+Experience: 13 years across web and frontend roles.
+Selected work: delivered improvements using Typescript / Svelte and progressive web apps.
+
+EDUCATION
+Education: bachelor's degree.

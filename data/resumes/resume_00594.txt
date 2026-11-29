@@ -1,0 +1,5 @@
+SKILLS
+GitLab CI | OpenTelemetry | Docker
+
+EMPLOYMENT
+Experience: 8 years across DevOps and cloud roles.

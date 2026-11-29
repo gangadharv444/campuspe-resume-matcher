@@ -1,0 +1,11 @@
+POSITION — Lead Devops And Cloud Specialist
+
+Must have
+• Prometheus
+• Google Cloud Platform
+• Amazon Web Services
+• service mesh
+
+Nice to have: Argo CD and Bash scripting.
+Experience: 10+ years. Education: no specific degree.
+Team: DevOps and cloud; level: Lead.

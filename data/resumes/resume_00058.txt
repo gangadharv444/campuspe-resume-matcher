@@ -1,0 +1,23 @@
+CAREER OBJECTIVE
+- Software Development professional with experience in REST APIs, system design and Elixir.
+
+TOOLS AND METHODS
+- REST APIs
+- system design
+- Elixir
+- design patterns
+- C#
+- C++
+- GraphQL
+- Swift
+- Ruby
+- Python
+- concurrency
+- Scala
+- FastAPI
+
+PROJECT HIGHLIGHTS
+- Experience: 4 years across software development roles.
+
+EDUCATION
+- Education: high school.

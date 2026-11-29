@@ -1,0 +1,21 @@
+SUMMARY
+- Web And Frontend professional with experience in web accessibility; JavaScript and web security.
+
+SKILLS
+- web accessibility
+- JavaScript
+- web security
+- React
+- HTML
+- design systems
+- Web Components
+- Remix
+- Storybook
+- Vue.js
+- TS
+
+EMPLOYMENT
+- Experience: 4 years across web and frontend roles.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

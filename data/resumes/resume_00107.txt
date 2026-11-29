@@ -1,0 +1,25 @@
+SUMMARY
+- Software Development professional with experience in design patterns, FastAPI and Kotlin.
+
+SKILLS
+- design patterns
+- FastAPI
+- Kotlin
+- Ruby
+- Laravel
+- Flask
+- Scala
+- Go
+- system design
+- PHP
+- GraphQL
+- concurrency
+- API security
+- .NET
+
+EMPLOYMENT
+- Experience: 1 years across software development roles.
+Selected work: delivered improvements using FastAPI; Kotlin and Ruby.
+
+QUALIFICATIONS
+- Education: high school.

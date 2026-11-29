@@ -1,0 +1,20 @@
+PROFESSIONAL SUMMARY
+- Software Development professional with experience in PHP; C# and Java.
+
+TECHNICAL TOOLKIT
+- PHP
+- C#
+- Java
+- .NET
+- Rust
+- Express.js
+- FastAPI
+- Swift
+- Spring Boot
+- Scala
+
+CAREER HISTORY
+- Experience: 10 years across software development roles.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

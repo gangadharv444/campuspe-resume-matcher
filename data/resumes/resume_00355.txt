@@ -1,0 +1,29 @@
+PROFILE
+- Web And Frontend professional with experience in React / Zustand and Svelte.
+
+CORE SKILLS
+- React
+- Zustand
+- Svelte
+- Vite
+- Sass
+- Jest
+- Storybook
+- JavaScript
+- CSS
+- HTML
+- Cypress
+- browser APIs
+- Tailwind CSS
+- web accessibility
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+EXPERIENCE
+- Experience: 12 years across web and frontend roles.
+Selected work: delivered improvements using Zustand; Svelte and Vite.
+
+EDUCATION
+- Education: high school.

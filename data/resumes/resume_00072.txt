@@ -1,0 +1,12 @@
+ABOUT ME
+Software Development professional with experience in PHP; unit testing and design patterns.
+
+AREAS OF EXPERTISE
+PHP, unit testing, design patterns, Kotlin, system design, Flask, GraphQL, Laravel, Ruby, Swift, Express.js, integration testing
+
+SELECTED WORK
+Experience: 23 years across software development roles.
+Selected work: delivered improvements using unit testing, design patterns and Kotlin.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

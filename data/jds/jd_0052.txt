@@ -1,0 +1,11 @@
+POSITION — Associate Devops And Cloud Specialist
+
+Must have
+• Terraform
+• Pulumi
+• Google Cloud Platform
+• Helm
+
+Nice to have: OpenTelemetry and Docker.
+Experience: 3+ years. Education: no specific degree.
+Team: DevOps and cloud; level: Associate.

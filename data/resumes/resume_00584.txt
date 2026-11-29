@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+- Devops And Cloud professional with experience in Linux administration; site reliability engineering and Amazon Web Services.
+
+TOOLS AND METHODS
+- Linux administration
+- site reliability engineering
+- Amazon Web Services
+- cloud networking
+- OpenTelemetry
+- Docker
+- service mesh
+- Nginx

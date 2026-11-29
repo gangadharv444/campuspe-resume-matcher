@@ -1,0 +1,12 @@
+SUMMARY
+Software Development professional with experience in FastAPI; GraphQL and Scala.
+
+SKILLS
+FastAPI | GraphQL | Scala | Elixir | REST APIs | Rust | microservices | concurrency | Laravel | Ruby on Rails | C# | Flask | unit testing | API security | integration testing | .NET | strategic thinker | results-driven | fast learner | cross-functional
+
+EMPLOYMENT
+Experience: 9 years across software development roles.
+Selected work: delivered improvements using GraphQL / Scala and Elixir.
+
+QUALIFICATIONS
+Education: doctoral degree.

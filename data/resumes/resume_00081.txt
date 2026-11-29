@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+- Software Development professional with experience in distributed systems; GraphQL and Python.
+
+TOOLS AND METHODS
+- distributed systems
+- GraphQL
+- Python
+- Express.js
+- Swift
+- Kotlin
+- concurrency
+- .NET

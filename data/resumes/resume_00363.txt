@@ -1,0 +1,19 @@
+PROFESSIONAL SUMMARY
+- Web And Frontend professional with experience in Zustand / Vite and Jest.
+
+TECHNICAL TOOLKIT
+- Zustand
+- Vite
+- Jest
+- Angular
+- Redux
+- web security
+- Nuxt
+- Remix
+- javascript
+
+CAREER HISTORY
+- Experience: 12 years across web and frontend roles.
+
+ACADEMIC BACKGROUND
+- Education: master's degree.

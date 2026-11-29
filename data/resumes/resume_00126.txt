@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Software Development professional with experience in Scala; design patterns and unit testing.
+
+TOOLS AND METHODS
+Scala, design patterns, unit testing, microservices, Rust, FastAPI, PHP, Express.js, Go, Elixir, concurrency, REST APIs, Spring Boot, Swift, Laravel
+
+PROJECT HIGHLIGHTS
+Experience: 5 years across software development roles.
+Selected work: delivered improvements using design patterns, unit testing and microservices.
+
+EDUCATION
+Education: master's degree.

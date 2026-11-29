@@ -1,0 +1,19 @@
+SUMMARY
+- Devops And Cloud professional with experience in k8s, GitHub Actions and service mesh.
+
+SKILLS
+- k8s
+- GitHub Actions
+- service mesh
+- Docker
+- Argo CD
+- Nginx
+- Pulumi
+- Ansible
+- CloudFormation
+
+EMPLOYMENT
+- Experience: 0 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+- Education: doctoral degree.

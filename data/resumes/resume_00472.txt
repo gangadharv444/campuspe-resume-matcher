@@ -1,0 +1,21 @@
+CAREER OBJECTIVE
+- Devops And Cloud professional with experience in Helm; DNS management and Terraform.
+
+TOOLS AND METHODS
+- Helm
+- DNS management
+- Terraform
+- Kubernetes
+- Jenkins
+- GCP
+- observability
+- Amazon Web Services
+- Git
+- Linux administration
+
+PROJECT HIGHLIGHTS
+- Experience: 22 years across DevOps and cloud roles.
+Selected work: delivered improvements using DNS management; Terraform and Kubernetes.
+
+EDUCATION
+- Education: master's degree.

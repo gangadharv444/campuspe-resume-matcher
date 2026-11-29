@@ -1,0 +1,34 @@
+SUMMARY
+- Transitioning from web and frontend into software development; transferable experience includes TS
+- Redux
+- Playwright
+- Kotlin
+- Zustand
+- CSS
+- progressive web apps
+- Ruby
+- Angular
+- .
+
+SKILLS
+- TS
+- Redux
+- Playwright
+- Kotlin
+- Zustand
+- CSS
+- progressive web apps
+- Ruby
+- Angular
+- Sass
+- Svelte
+- Webpack
+- frontend performance
+- Storybook
+- browser APIs
+
+EMPLOYMENT
+- Experience: 3 years across software development roles.
+
+QUALIFICATIONS
+- Education: bootcamp certificate.

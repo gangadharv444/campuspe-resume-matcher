@@ -1,0 +1,12 @@
+SUMMARY
+Software Development professional with experience in microservices, Scala and C++.
+
+SKILLS
+microservices, Scala, C++, GraphQL, integration testing, Django, unit testing, C#, PHP, Laravel
+
+EMPLOYMENT
+Experience: 13 years across software development roles.
+Selected work: delivered improvements using Scala; C++ and GraphQL.
+
+QUALIFICATIONS
+Education: bachelor's degree.

@@ -1,0 +1,8 @@
+PROFESSIONAL SUMMARY
+Web And Frontend professional with experience in web accessibility / JS and Next.js.
+
+TECHNICAL TOOLKIT
+web accessibility, JS, Next.js, Cypress, Vue.js, CSS, Angular, Vite
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

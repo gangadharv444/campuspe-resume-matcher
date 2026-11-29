@@ -1,0 +1,3 @@
+Mid-level Devops And Cloud Specialist | Mid-level | DevOps and cloud
+Core requirements (5+ years): Ansible / Grafana / Microsoft Azure and incident response.
+Bonus background: OpenTelemetry and Git. Education requirement: no specific degree.

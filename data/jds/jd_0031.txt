@@ -1,0 +1,7 @@
+Entry Web And Frontend Specialist
+Role family: web and frontend
+Seniority: Entry
+Minimum experience: 7 years.
+Required skills: Remix / Svelte / Angular and Redux.
+Preferred skills: web security and Next.js.
+Education: no specific degree.

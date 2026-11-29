@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in Django; Express.js and Scala.
+
+TECHNICAL TOOLKIT
+Django | Express.js | Scala | distributed systems | integration testing | .NET | system design | PHP | Ruby | REST APIs
+
+CAREER HISTORY
+Experience: 2 years across software development roles.
+Selected work: delivered improvements using Express.js; Scala and distributed systems.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

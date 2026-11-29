@@ -1,0 +1,5 @@
+SUMMARY
+Data And Machine Learning professional with experience in machine-learning / Jupyter and neural networks.
+
+SKILLS
+machine-learning, Jupyter, neural networks, data quality, model evaluation, causal inference, statistics, time series, pandas, XGBoost, data visualization, experiment design, MLOps

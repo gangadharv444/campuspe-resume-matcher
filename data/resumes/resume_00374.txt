@@ -1,0 +1,11 @@
+PROFILE
+Web And Frontend professional with experience in Next.js, Cypress and Storybook.
+
+CORE SKILLS
+Next.js, Cypress, Storybook, server-side rendering, Vue.js, React, progressive web apps, Vite, frontend performance, Svelte, Tailwind CSS, Zustand, Remix, CSS
+
+EXPERIENCE
+Experience: 21 years across web and frontend roles.
+
+EDUCATION
+Education: bachelor's degree.

@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in model evaluation; embeddings and Jupyter.
+
+TECHNICAL TOOLKIT
+model evaluation, embeddings, Jupyter, data quality, generative AI, scikit-learn, XGBoost, NumPy, LightGBM, TensorFlow
+
+CAREER HISTORY
+Experience: 0 years across data and machine learning roles.
+Selected work: delivered improvements using embeddings / Jupyter and data quality.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

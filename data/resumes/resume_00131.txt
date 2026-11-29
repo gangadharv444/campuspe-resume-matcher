@@ -1,0 +1,12 @@
+PROFILE
+Software Development professional with experience in integration testing, Laravel and unit testing.
+
+CORE SKILLS
+integration testing | Laravel | unit testing | Flask | concurrency | FastAPI | Swift | distributed systems | Spring Boot | Ruby on Rails | .NET | system design | Java
+
+EXPERIENCE
+Experience: 7 years across software development roles.
+Selected work: delivered improvements using Laravel, unit testing and Flask.
+
+EDUCATION
+Education: bachelor's degree.

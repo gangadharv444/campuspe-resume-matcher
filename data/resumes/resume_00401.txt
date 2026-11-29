@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Web And Frontend professional with experience in Angular; Jest and frontend performance.
+
+TECHNICAL TOOLKIT
+Angular | Jest | frontend performance | React | Storybook | Redux | HTML | Playwright | design systems | Next.js | Zustand | server-side rendering | Vue.js | Vite | javascript
+
+CAREER HISTORY
+Experience: 10 years across web and frontend roles.
+Selected work: delivered improvements using Jest; frontend performance and React.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

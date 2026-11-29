@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in concurrency / system design and PHP.
+
+TECHNICAL TOOLKIT
+concurrency | system design | PHP | Swift | C++ | Laravel | unit testing | Rust | Ruby on Rails | microservices | API security | REST APIs | Elixir
+
+CAREER HISTORY
+Experience: 3 years across software development roles.
+
+ACADEMIC BACKGROUND
+Education: bootcamp certificate.

@@ -1,0 +1,6 @@
+AREAS OF EXPERTISE
+feature engineering, NumPy, LightGBM
+
+SELECTED WORK
+Experience: 7 years across data and machine learning roles.
+Selected work: delivered improvements using NumPy and LightGBM.

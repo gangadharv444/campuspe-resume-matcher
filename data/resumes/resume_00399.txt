@@ -1,0 +1,6 @@
+CORE SKILLS
+Cypress, Playwright, Vite
+
+EXPERIENCE
+Experience: 15 years across web and frontend roles.
+Selected work: delivered improvements using Playwright and Vite.

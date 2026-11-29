@@ -1,0 +1,23 @@
+PROFESSIONAL SUMMARY
+- Devops And Cloud professional with experience in Terraform, service mesh and Pulumi.
+
+TECHNICAL TOOLKIT
+- Terraform
+- service mesh
+- Pulumi
+- Microsoft Azure
+- Nginx
+- Helm
+- site reliability engineering
+- observability
+- DNS management
+- Bash scripting
+- incident response
+- Linux administration
+
+CAREER HISTORY
+- Experience: 10 years across DevOps and cloud roles.
+Selected work: delivered improvements using service mesh; Pulumi and Microsoft Azure.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

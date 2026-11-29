@@ -1,0 +1,12 @@
+PROFILE
+Web And Frontend professional with experience in responsive design; Tailwind CSS and web security.
+
+CORE SKILLS
+responsive design, Tailwind CSS, web security, HTML, Cypress, Jest, Next.js, Redux, browser APIs, Angular, React, CSS
+
+EXPERIENCE
+Experience: 12 years across web and frontend roles.
+Selected work: delivered improvements using Tailwind CSS / web security and HTML.
+
+EDUCATION
+Education: master's degree.

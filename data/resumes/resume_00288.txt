@@ -1,0 +1,11 @@
+PROFILE
+Data And Machine Learning professional with experience in PyTorch, ML and time series.
+
+CORE SKILLS
+PyTorch | ML | time series | generative AI | XGBoost | pandas | causal inference | embeddings
+
+EXPERIENCE
+Experience: 10 years across data and machine learning roles.
+
+EDUCATION
+Education: bachelor's degree.

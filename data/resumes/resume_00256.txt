@@ -1,0 +1,35 @@
+SUMMARY
+- Data And Machine Learning professional with experience in CV, XGBoost and data pipelines.
+
+SKILLS
+- CV
+- XGBoost
+- data pipelines
+- PyTorch
+- data quality
+- NLP
+- data visualization
+- Jupyter
+- MLOps
+- deep learning
+- data warehousing
+- neural networks
+- generative AI
+- embeddings
+- machine-learning
+- Apache Spark
+- experiment design
+- model evaluation
+- probability
+- TensorFlow
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+EMPLOYMENT
+- Experience: 1 years across data and machine learning roles.
+Selected work: delivered improvements using XGBoost / data pipelines and PyTorch.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

@@ -1,0 +1,12 @@
+SUMMARY
+Devops And Cloud professional with experience in Terraform, Pulumi and identity and access management.
+
+SKILLS
+Terraform | Pulumi | identity and access management | service mesh | Microsoft Azure | Jenkins | Helm | serverless computing
+
+EMPLOYMENT
+Experience: 8 years across DevOps and cloud roles.
+Selected work: delivered improvements using Pulumi; identity and access management and service mesh.
+
+QUALIFICATIONS
+Education: bachelor's degree.

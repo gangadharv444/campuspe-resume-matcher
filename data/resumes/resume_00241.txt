@@ -1,0 +1,29 @@
+SUMMARY
+- Transitioning from finance and accounting into data and machine learning; transferable experience includes IFRS
+- budgeting
+- SAP FI
+- TensorFlow
+- month-end close
+- treasury
+- discounted cash flow.
+
+SKILLS
+- IFRS
+- budgeting
+- SAP FI
+- TensorFlow
+- month-end close
+- treasury
+- discounted cash flow
+- internal controls
+- PyTorch
+- general ledger
+- accounts payable
+- account reconciliation
+- financial forecasting
+
+EMPLOYMENT
+- Experience: 8 years across data and machine learning roles.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

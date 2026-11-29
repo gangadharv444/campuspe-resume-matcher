@@ -1,0 +1,12 @@
+PROFILE
+Software Development professional with experience in Kotlin, Django and .NET.
+
+CORE SKILLS
+Kotlin, Django, .NET, FastAPI, Flask, REST APIs, Spring Boot, microservices, distributed systems
+
+EXPERIENCE
+Experience: 12 years across software development roles.
+Selected work: delivered improvements using Django / .NET and FastAPI.
+
+EDUCATION
+Education: bachelor's degree.

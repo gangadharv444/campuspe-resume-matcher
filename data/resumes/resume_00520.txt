@@ -1,0 +1,20 @@
+PROFILE
+- Devops And Cloud professional with experience in Pulumi, Microsoft Azure and GitLab CI.
+
+CORE SKILLS
+- Pulumi
+- Microsoft Azure
+- GitLab CI
+- Ansible
+- DNS management
+- observability
+- cloud networking
+- secrets management
+- Helm
+
+EXPERIENCE
+- Experience: 12 years across DevOps and cloud roles.
+Selected work: delivered improvements using Microsoft Azure / GitLab CI and Ansible.
+
+EDUCATION
+- Education: bachelor's degree.

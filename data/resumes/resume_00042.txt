@@ -1,0 +1,11 @@
+PROFILE
+Transitioning from DevOps and cloud into software development; transferable experience includes Kubernetes, Prometheus, OpenTelemetry, Google Cloud Platform, microservices, Helm, J.
+
+CORE SKILLS
+Kubernetes, Prometheus, OpenTelemetry, Google Cloud Platform, microservices, Helm, Jenkins, Argo CD, DNS management, Linux administration, API security, incident response, service mesh, serverless computing, Amazon Web Services, GitHub Actions
+
+EXPERIENCE
+Experience: 9 years across software development roles.
+
+EDUCATION
+Education: master's degree.

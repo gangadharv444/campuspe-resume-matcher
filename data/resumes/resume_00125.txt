@@ -1,0 +1,11 @@
+ABOUT ME
+Software Development professional with experience in Go, microservices and distributed systems.
+
+AREAS OF EXPERTISE
+Go | microservices | distributed systems | Ruby on Rails | FastAPI | C# | integration testing | Python
+
+SELECTED WORK
+Experience: 11 years across software development roles.
+
+EDUCATION & TRAINING
+Education: bootcamp certificate.

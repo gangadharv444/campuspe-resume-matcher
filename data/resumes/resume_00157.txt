@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in causal inference, Apache Spark and statistics.
+
+TECHNICAL TOOLKIT
+causal inference | Apache Spark | statistics | feature engineering | NLP | pandas | data warehousing | MLOps | XGBoost | PyTorch | neural networks | computer vision | experiment design | TensorFlow | embeddings | recommender systems | LightGBM | strategic thinker | results-driven | fast learner | cross-functional
+
+CAREER HISTORY
+Experience: 5 years across data and machine learning roles.
+Selected work: delivered improvements using Apache Spark; statistics and feature engineering.
+
+ACADEMIC BACKGROUND
+Education: high school.

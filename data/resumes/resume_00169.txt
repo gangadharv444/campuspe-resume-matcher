@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in TensorFlow; natural language processing and Jupyter.
+
+TECHNICAL TOOLKIT
+TensorFlow | natural language processing | Jupyter | statistics | time series | ML | embeddings | MLOps | Apache Spark | NumPy | probability
+
+CAREER HISTORY
+Experience: 20 years across data and machine learning roles.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

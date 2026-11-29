@@ -1,0 +1,30 @@
+CAREER OBJECTIVE
+- Transitioning from web and frontend into design; transferable experience includes Svelte
+- responsive design
+- web security
+- CSS
+- web accessibility
+- animation
+- Vue.js
+- .
+
+TOOLS AND METHODS
+- Svelte
+- responsive design
+- web security
+- CSS
+- web accessibility
+- animation
+- Vue.js
+- Cypress
+- user flows
+- Zustand
+- Redux
+- Webpack
+- Angular
+
+PROJECT HIGHLIGHTS
+- Experience: 12 years across design roles.
+
+EDUCATION
+- Education: bachelor's degree.

@@ -1,0 +1,8 @@
+AREAS OF EXPERTISE
+- OpenTelemetry
+- Helm
+- Microsoft Azure
+
+SELECTED WORK
+- Experience: 9 years across DevOps and cloud roles.
+Selected work: delivered improvements using Helm and Microsoft Azure.

@@ -1,0 +1,1 @@
+We are hiring a Entry Data And Machine Learning Specialist (data and machine learning). Candidates should bring at least 1 years of experience and demonstrate causal inference; data pipelines; embeddings and TensorFlow. Knowledge of pandas and computer vision is a plus. A no specific degree is required where specified by the role.

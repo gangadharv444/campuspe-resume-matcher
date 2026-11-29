@@ -1,0 +1,30 @@
+CAREER OBJECTIVE
+- Transitioning from DevOps and cloud into software development; transferable experience includes cloud networking
+- GitLab CI
+- CloudFormation
+- Docker
+- Git
+- Google Cloud Platform
+- sit.
+
+TOOLS AND METHODS
+- cloud networking
+- GitLab CI
+- CloudFormation
+- Docker
+- Git
+- Google Cloud Platform
+- site reliability engineering
+- OpenTelemetry
+- serverless computing
+- design patterns
+- incident response
+- secrets management
+- Python
+
+PROJECT HIGHLIGHTS
+- Experience: 9 years across software development roles.
+Selected work: delivered improvements using GitLab CI, CloudFormation and Docker.
+
+EDUCATION
+- Education: master's degree.

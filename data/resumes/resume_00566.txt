@@ -1,0 +1,22 @@
+PROFILE
+- Devops And Cloud professional with experience in service mesh / Linux administration and Bash scripting.
+
+CORE SKILLS
+- service mesh
+- Linux administration
+- Bash scripting
+- incident response
+- DNS management
+- site reliability engineering
+- serverless computing
+- Jenkins
+- Argo CD
+- GitHub Actions
+- Prometheus
+
+EXPERIENCE
+- Experience: 6 years across DevOps and cloud roles.
+Selected work: delivered improvements using Linux administration / Bash scripting and incident response.
+
+EDUCATION
+- Education: bootcamp certificate.

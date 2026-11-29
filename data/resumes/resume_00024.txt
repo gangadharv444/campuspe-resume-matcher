@@ -1,0 +1,12 @@
+PROFILE
+Software Development professional with experience in distributed systems / Laravel and Elixir.
+
+CORE SKILLS
+distributed systems | Laravel | Elixir | Flask | Ruby | Java | API security | Scala | C++ | Python | Swift | unit testing | concurrency | .NET | Spring Boot
+
+EXPERIENCE
+Experience: 2 years across software development roles.
+Selected work: delivered improvements using Laravel, Elixir and Flask.
+
+EDUCATION
+Education: master's degree.

@@ -1,0 +1,7 @@
+TOOLS AND METHODS
+- recommender systems
+- data pipelines
+- Apache Spark
+
+PROJECT HIGHLIGHTS
+- Experience: 9 years across data and machine learning roles.

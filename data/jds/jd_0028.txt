@@ -1,0 +1,7 @@
+Mid-level Data And Machine Learning Specialist
+Role family: data and machine learning
+Seniority: Mid-level
+Minimum experience: 2 years.
+Required skills: computer vision / LightGBM / model evaluation and scikit-learn.
+Preferred skills: XGBoost and data visualization.
+Education: no specific degree.

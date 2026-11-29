@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in CV; statistics and data pipelines.
+
+TECHNICAL TOOLKIT
+CV, statistics, data pipelines, probability, recommender systems, XGBoost, Apache Spark, MLOps, data quality, data visualization, LightGBM, pandas, deep learning, Jupyter, experiment design, generative AI, neural networks, causal inference, scikit-learn, strategic thinker, results-driven, fast learner, cross-functional
+
+CAREER HISTORY
+Experience: 15 years across data and machine learning roles.
+Selected work: delivered improvements using statistics / data pipelines and probability.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

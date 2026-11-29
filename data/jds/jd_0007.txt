@@ -1,0 +1,11 @@
+POSITION — Associate Software Development Specialist
+
+Must have
+• C#
+• REST APIs
+• Python
+• Scala
+
+Nice to have: Express.js and Java.
+Experience: 0+ years. Education: no specific degree.
+Team: software development; level: Associate.

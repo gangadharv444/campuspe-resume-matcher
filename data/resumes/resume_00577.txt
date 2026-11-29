@@ -1,0 +1,5 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Grafana, Helm and Microsoft Azure.
+
+TECHNICAL TOOLKIT
+Grafana | Helm | Microsoft Azure | Nginx | cloud networking | Git | Linux administration | Amazon Web Services | CloudFormation | identity and access management | service mesh | Docker | secrets management | Ansible | Kubernetes

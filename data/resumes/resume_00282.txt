@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in PyTorch / LightGBM and probability.
+
+TOOLS AND METHODS
+PyTorch, LightGBM, probability, Apache Spark, data quality, MLOps, machine learning, model evaluation, embeddings

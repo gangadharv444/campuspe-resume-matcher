@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in LightGBM; embeddings and feature engineering.
+
+TOOLS AND METHODS
+LightGBM, embeddings, feature engineering, data pipelines, hyperparameter tuning, pandas, statistics, data warehousing, causal inference

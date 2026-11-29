@@ -1,0 +1,11 @@
+ABOUT ME
+Web And Frontend professional with experience in Svelte, frontend performance and Storybook.
+
+AREAS OF EXPERTISE
+Svelte | frontend performance | Storybook | React | Angular | Playwright | browser APIs | TS | JavaScript | Vite | Webpack | Zustand | CSS | Remix
+
+SELECTED WORK
+Experience: 7 years across web and frontend roles.
+
+EDUCATION & TRAINING
+Education: master's degree.

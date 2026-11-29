@@ -1,0 +1,5 @@
+ABOUT ME
+Devops And Cloud professional with experience in Git, DNS management and OpenTelemetry.
+
+AREAS OF EXPERTISE
+Git | DNS management | OpenTelemetry | GitLab CI | Jenkins | Linux administration | cloud networking | Prometheus | Pulumi | identity and access management | Helm | k8s | Microsoft Azure | Google Cloud Platform | site reliability engineering

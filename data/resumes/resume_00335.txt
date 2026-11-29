@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Web And Frontend professional with experience in Next.js, Storybook and frontend performance.
+
+TECHNICAL TOOLKIT
+Next.js, Storybook, frontend performance, Vite, TypeScript, web accessibility, Cypress, Playwright, CSS, React, Nuxt, Remix
+
+CAREER HISTORY
+Experience: 15 years across web and frontend roles.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

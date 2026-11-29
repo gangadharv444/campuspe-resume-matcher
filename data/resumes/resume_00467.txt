@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Linux administration / Helm and DNS management.
+
+TECHNICAL TOOLKIT
+Linux administration, Helm, DNS management, serverless computing, Prometheus, Docker, Google Cloud Platform, secrets management
+
+CAREER HISTORY
+Experience: 6 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

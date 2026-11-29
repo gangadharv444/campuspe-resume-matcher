@@ -1,0 +1,23 @@
+ABOUT ME
+- Software Development professional with experience in Go; REST APIs and Ruby.
+
+AREAS OF EXPERTISE
+- Go
+- REST APIs
+- Ruby
+- Kotlin
+- Scala
+- Express.js
+- PHP
+- system design
+- integration testing
+- Laravel
+- C#
+- API security
+
+SELECTED WORK
+- Experience: 8 years across software development roles.
+Selected work: delivered improvements using REST APIs; Ruby and Kotlin.
+
+EDUCATION & TRAINING
+- Education: bachelor's degree.

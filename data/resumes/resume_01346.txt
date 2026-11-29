@@ -1,0 +1,11 @@
+SUMMARY
+Transitioning from software development into design; transferable experience includes API security, typography, usability evaluation, C#, .NET, Python, C++, Elixir, Sca.
+
+SKILLS
+API security, typography, usability evaluation, C#, .NET, Python, C++, Elixir, Scala, Spring Boot, Laravel, Swift, PHP, FastAPI, unit testing, system design
+
+EMPLOYMENT
+Experience: 12 years across design roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

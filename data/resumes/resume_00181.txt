@@ -1,0 +1,5 @@
+PROFILE
+Data And Machine Learning professional with experience in deep learning, neural networks and NLP.
+
+CORE SKILLS
+deep learning | neural networks | NLP | data quality | time series | XGBoost | pandas | MLOps | LightGBM | PyTorch | TensorFlow

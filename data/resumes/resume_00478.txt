@@ -1,0 +1,12 @@
+PROFILE
+- Devops And Cloud professional with experience in OpenTelemetry / service mesh and secrets management.
+
+CORE SKILLS
+- OpenTelemetry
+- service mesh
+- secrets management
+- Pulumi
+- observability
+- GitLab CI
+- Kubernetes
+- site reliability engineering

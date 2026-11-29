@@ -1,0 +1,7 @@
+Senior Software Development Specialist
+Role family: software development
+Seniority: Senior
+Minimum experience: 5 years.
+Required skills: Flask; .NET; C++ and FastAPI.
+Preferred skills: Swift and Laravel.
+Education: bachelor's degree.

@@ -1,0 +1,12 @@
+ABOUT ME
+Data And Machine Learning professional with experience in Jupyter; NumPy and data warehousing.
+
+AREAS OF EXPERTISE
+Jupyter | NumPy | data warehousing | XGBoost | probability | feature engineering | hyperparameter tuning | recommender systems | neural networks
+
+SELECTED WORK
+Experience: 10 years across data and machine learning roles.
+Selected work: delivered improvements using NumPy / data warehousing and XGBoost.
+
+EDUCATION & TRAINING
+Education: doctoral degree.

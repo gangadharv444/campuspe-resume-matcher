@@ -1,0 +1,11 @@
+SUMMARY
+Transitioning from data and machine learning into marketing; transferable experience includes LightGBM, hyperparameter tuning, machine learning, Apache Spark, market research, gen.
+
+SKILLS
+LightGBM, hyperparameter tuning, machine learning, Apache Spark, market research, generative AI, TensorFlow, search engine marketing, Jupyter, experiment design, deep learning, causal inference, NumPy
+
+EMPLOYMENT
+Experience: 13 years across marketing roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

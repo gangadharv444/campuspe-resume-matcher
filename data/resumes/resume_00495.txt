@@ -1,0 +1,8 @@
+TECHNICAL TOOLKIT
+- identity and access management
+- service mesh
+- AWS
+
+CAREER HISTORY
+- Experience: 4 years across DevOps and cloud roles.
+Selected work: delivered improvements using service mesh and AWS.

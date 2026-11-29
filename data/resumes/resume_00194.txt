@@ -1,0 +1,7 @@
+TOOLS AND METHODS
+- data visualization
+- Apache Spark
+- causal inference
+
+PROJECT HIGHLIGHTS
+- Experience: 9 years across data and machine learning roles.

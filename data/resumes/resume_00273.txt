@@ -1,0 +1,25 @@
+PROFILE
+- Data And Machine Learning professional with experience in probability, neural networks and time series.
+
+CORE SKILLS
+- probability
+- neural networks
+- time series
+- data visualization
+- MLOps
+- natural language processing
+- recommender systems
+- scikit-learn
+- data warehousing
+- pandas
+- TensorFlow
+- data quality
+- embeddings
+- statistics
+
+EXPERIENCE
+- Experience: 16 years across data and machine learning roles.
+Selected work: delivered improvements using neural networks / time series and data visualization.
+
+EDUCATION
+- Education: bachelor's degree.

@@ -1,0 +1,11 @@
+ABOUT ME
+Transitioning from DevOps and cloud into operations; transferable experience includes k8s | identity and access management | Grafana | Linux administration | Terraform | Helm |.
+
+AREAS OF EXPERTISE
+k8s | identity and access management | Grafana | Linux administration | Terraform | Helm | serverless computing | compliance management | cloud networking | site reliability engineering | observability | Pulumi | incident response | risk assessment | GitHub Actions
+
+SELECTED WORK
+Experience: 4 years across operations roles.
+
+EDUCATION & TRAINING
+Education: bootcamp certificate.

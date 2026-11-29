@@ -1,0 +1,11 @@
+PROFILE
+Web And Frontend professional with experience in Jest, server-side rendering and Storybook.
+
+CORE SKILLS
+Jest | server-side rendering | Storybook | Sass | web accessibility | HTML | browser APIs | Cypress | CSS | progressive web apps | responsive design
+
+EXPERIENCE
+Experience: 2 years across web and frontend roles.
+
+EDUCATION
+Education: bootcamp certificate.

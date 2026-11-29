@@ -1,0 +1,25 @@
+SUMMARY
+- Devops And Cloud professional with experience in Nginx; cloud networking and Microsoft Azure.
+
+SKILLS
+- Nginx
+- cloud networking
+- Microsoft Azure
+- serverless computing
+- AWS
+- incident response
+- identity and access management
+- CloudFormation
+- Linux administration
+- Prometheus
+- k8s
+- Git
+- Jenkins
+- Bash scripting
+- observability
+
+EMPLOYMENT
+- Experience: 12 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+- Education: high school.

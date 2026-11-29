@@ -1,0 +1,20 @@
+PROFESSIONAL SUMMARY
+- Software Development professional with experience in API security / Ruby on Rails and C#.
+
+TECHNICAL TOOLKIT
+- API security
+- Ruby on Rails
+- C#
+- microservices
+- Spring Boot
+- REST APIs
+- C++
+- Go
+- FastAPI
+
+CAREER HISTORY
+- Experience: 1 years across software development roles.
+Selected work: delivered improvements using Ruby on Rails, C# and microservices.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

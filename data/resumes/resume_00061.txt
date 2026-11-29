@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Software Development professional with experience in Django; GraphQL and integration testing.
+
+TOOLS AND METHODS
+Django | GraphQL | integration testing | unit testing | Go | Java | Swift | Python | Express.js | C++
+
+PROJECT HIGHLIGHTS
+Experience: 11 years across software development roles.
+Selected work: delivered improvements using GraphQL / integration testing and unit testing.
+
+EDUCATION
+Education: bachelor's degree.

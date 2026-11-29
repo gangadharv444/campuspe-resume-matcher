@@ -1,0 +1,12 @@
+PROFILE
+Software Development professional with experience in REST APIs, design patterns and Python.
+
+CORE SKILLS
+REST APIs, design patterns, Python, Django, microservices, API security, Scala, C++, GraphQL, integration testing
+
+EXPERIENCE
+Experience: 8 years across software development roles.
+Selected work: delivered improvements using design patterns / Python and Django.
+
+EDUCATION
+Education: bachelor's degree.

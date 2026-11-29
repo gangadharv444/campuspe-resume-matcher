@@ -1,0 +1,12 @@
+ABOUT ME
+Data And Machine Learning professional with experience in pandas, time series and Jupyter.
+
+AREAS OF EXPERTISE
+pandas | time series | Jupyter | neural networks | machine learning | MLOps | scikit-learn | LightGBM | data quality | NLP | data pipelines
+
+SELECTED WORK
+Experience: 1 years across data and machine learning roles.
+Selected work: delivered improvements using time series; Jupyter and neural networks.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

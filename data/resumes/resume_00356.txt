@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Web And Frontend professional with experience in Vue.js, responsive design and Svelte.
+
+TECHNICAL TOOLKIT
+Vue.js, responsive design, Svelte, Tailwind CSS, Webpack, Web Components, Sass, design systems, Vite, Jest, Next.js, server-side rendering, Nuxt, javascript, React, TS, Remix, CSS, strategic thinker, results-driven, fast learner, cross-functional
+
+CAREER HISTORY
+Experience: 4 years across web and frontend roles.
+Selected work: delivered improvements using responsive design; Svelte and Tailwind CSS.
+
+ACADEMIC BACKGROUND
+Education: high school.

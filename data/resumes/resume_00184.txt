@@ -1,0 +1,5 @@
+ABOUT ME
+Data And Machine Learning professional with experience in neural networks; statistics and MLOps.
+
+AREAS OF EXPERTISE
+neural networks | statistics | MLOps | Jupyter | deep learning | probability | causal inference | hyperparameter tuning | LightGBM | pandas

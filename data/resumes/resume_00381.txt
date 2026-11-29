@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Web And Frontend professional with experience in Svelte / frontend performance and Remix.
+
+TOOLS AND METHODS
+Svelte, frontend performance, Remix, javascript, responsive design, design systems, web accessibility, Playwright, Vue.js, React, Cypress, Zustand, Sass, Nuxt, browser APIs

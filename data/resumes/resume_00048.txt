@@ -1,0 +1,29 @@
+ABOUT ME
+- Software Development professional with experience in microservices / design patterns and Laravel.
+
+AREAS OF EXPERTISE
+- microservices
+- design patterns
+- Laravel
+- distributed systems
+- unit testing
+- REST APIs
+- Express.js
+- Ruby
+- API security
+- GraphQL
+- Python
+- Rust
+- concurrency
+- .NET
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+SELECTED WORK
+- Experience: 9 years across software development roles.
+Selected work: delivered improvements using design patterns / Laravel and distributed systems.
+
+EDUCATION & TRAINING
+- Education: bootcamp certificate.

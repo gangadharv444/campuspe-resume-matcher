@@ -1,0 +1,12 @@
+SUMMARY
+Devops And Cloud professional with experience in Prometheus / cloud networking and incident response.
+
+SKILLS
+Prometheus, cloud networking, incident response, Ansible, site reliability engineering, Helm, Terraform, Nginx, DNS management, Pulumi, secrets management, Microsoft Azure, Linux administration, serverless computing, Jenkins
+
+EMPLOYMENT
+Experience: 13 years across DevOps and cloud roles.
+Selected work: delivered improvements using cloud networking; incident response and Ansible.
+
+QUALIFICATIONS
+Education: bachelor's degree.

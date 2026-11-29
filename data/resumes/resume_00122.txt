@@ -1,0 +1,11 @@
+SUMMARY
+Software Development professional with experience in Java / PHP and Kotlin.
+
+SKILLS
+Java, PHP, Kotlin, Swift, Rust, Ruby, Flask, Elixir, REST APIs, Django, Go, Express.js, concurrency, API security
+
+EMPLOYMENT
+Experience: 13 years across software development roles.
+
+QUALIFICATIONS
+Education: doctoral degree.

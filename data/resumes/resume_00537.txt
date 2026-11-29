@@ -1,0 +1,12 @@
+PROFILE
+Transitioning from software development into DevOps and cloud; transferable experience includes Helm, design patterns, integration testing, Python, system design, Swift, Scala, mi.
+
+CORE SKILLS
+Helm, design patterns, integration testing, Python, system design, Swift, Scala, microservices, Java, API security, Rust, PHP, REST APIs, Spring Boot, distributed systems, identity and access management, Flask
+
+EXPERIENCE
+Experience: 14 years across DevOps and cloud roles.
+Selected work: delivered improvements using design patterns; integration testing and Python.
+
+EDUCATION
+Education: master's degree.

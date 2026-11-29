@@ -1,0 +1,12 @@
+SUMMARY
+Devops And Cloud professional with experience in Nginx, Argo CD and site reliability engineering.
+
+SKILLS
+Nginx | Argo CD | site reliability engineering | Linux administration | serverless computing | OpenTelemetry | Ansible | Helm | Bash scripting | Grafana | Docker | GitHub Actions | observability | GitLab CI
+
+EMPLOYMENT
+Experience: 14 years across DevOps and cloud roles.
+Selected work: delivered improvements using Argo CD, site reliability engineering and Linux administration.
+
+QUALIFICATIONS
+Education: bachelor's degree.

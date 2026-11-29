@@ -1,0 +1,12 @@
+PROFILE
+Devops And Cloud professional with experience in CloudFormation; Nginx and Grafana.
+
+CORE SKILLS
+CloudFormation, Nginx, Grafana, Prometheus, GCP, identity and access management, Pulumi, site reliability engineering, Helm, Argo CD, Microsoft Azure
+
+EXPERIENCE
+Experience: 24 years across DevOps and cloud roles.
+Selected work: delivered improvements using Nginx, Grafana and Prometheus.
+
+EDUCATION
+Education: master's degree.

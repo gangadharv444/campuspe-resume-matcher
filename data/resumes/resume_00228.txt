@@ -1,0 +1,25 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in data pipelines, neural networks and experiment design.
+
+AREAS OF EXPERTISE
+- data pipelines
+- neural networks
+- experiment design
+- NLP
+- hyperparameter tuning
+- MLOps
+- statistics
+- LightGBM
+- generative AI
+- Apache Spark
+- time series
+- causal inference
+- computer vision
+- data visualization
+
+SELECTED WORK
+- Experience: 8 years across data and machine learning roles.
+Selected work: delivered improvements using neural networks; experiment design and NLP.
+
+EDUCATION & TRAINING
+- Education: master's degree.

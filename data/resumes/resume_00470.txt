@@ -1,0 +1,12 @@
+PROFILE
+Devops And Cloud professional with experience in Terraform / secrets management and Grafana.
+
+CORE SKILLS
+Terraform | secrets management | Grafana | site reliability engineering | GitLab CI | Docker | Helm | Amazon Web Services
+
+EXPERIENCE
+Experience: 18 years across DevOps and cloud roles.
+Selected work: delivered improvements using secrets management, Grafana and site reliability engineering.
+
+EDUCATION
+Education: master's degree.

@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in REST APIs, Elixir and concurrency.
+
+TECHNICAL TOOLKIT
+REST APIs | Elixir | concurrency | distributed systems | Go | Scala | microservices | design patterns | C++ | Ruby on Rails | API security | .NET | FastAPI | Django
+
+CAREER HISTORY
+Experience: 5 years across software development roles.
+Selected work: delivered improvements using Elixir / concurrency and distributed systems.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

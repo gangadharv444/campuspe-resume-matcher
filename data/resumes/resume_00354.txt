@@ -1,0 +1,32 @@
+PROFESSIONAL SUMMARY
+- Web And Frontend professional with experience in Angular, JS and responsive design.
+
+TECHNICAL TOOLKIT
+- Angular
+- JS
+- responsive design
+- Next.js
+- design systems
+- web security
+- Storybook
+- Remix
+- Sass
+- Webpack
+- Cypress
+- Zustand
+- CSS
+- progressive web apps
+- Vue.js
+- frontend performance
+- server-side rendering
+- Svelte
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+CAREER HISTORY
+- Experience: 12 years across web and frontend roles.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

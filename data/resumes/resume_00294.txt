@@ -1,0 +1,5 @@
+CORE SKILLS
+LightGBM, TensorFlow
+
+EXPERIENCE
+Experience: 0 years across data and machine learning roles.

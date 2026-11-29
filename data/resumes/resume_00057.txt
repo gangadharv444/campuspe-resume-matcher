@@ -1,0 +1,12 @@
+ABOUT ME
+Software Development professional with experience in C# / REST APIs and design patterns.
+
+AREAS OF EXPERTISE
+C#, REST APIs, design patterns, Flask, Ruby on Rails, integration testing, Python, C++, Swift, concurrency, Django, Laravel, .NET, Express.js, strategic thinker, results-driven, fast learner, cross-functional
+
+SELECTED WORK
+Experience: 7 years across software development roles.
+Selected work: delivered improvements using REST APIs / design patterns and Flask.
+
+EDUCATION & TRAINING
+Education: master's degree.

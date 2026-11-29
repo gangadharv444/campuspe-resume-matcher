@@ -1,0 +1,21 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in experiment design; natural language processing and PyTorch.
+
+AREAS OF EXPERTISE
+- experiment design
+- natural language processing
+- PyTorch
+- data warehousing
+- XGBoost
+- embeddings
+- probability
+- scikit-learn
+- data visualization
+- time series
+
+SELECTED WORK
+- Experience: 7 years across data and machine learning roles.
+Selected work: delivered improvements using natural language processing / PyTorch and data warehousing.
+
+EDUCATION & TRAINING
+- Education: bootcamp certificate.

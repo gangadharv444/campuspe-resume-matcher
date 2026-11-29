@@ -1,0 +1,20 @@
+PROFESSIONAL SUMMARY
+- Devops And Cloud professional with experience in GitHub Actions / identity and access management and Helm.
+
+TECHNICAL TOOLKIT
+- GitHub Actions
+- identity and access management
+- Helm
+- Kubernetes
+- Argo CD
+- Microsoft Azure
+- Terraform
+- Ansible
+- GitLab CI
+- Linux administration
+
+CAREER HISTORY
+- Experience: 10 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+- Education: associate degree.

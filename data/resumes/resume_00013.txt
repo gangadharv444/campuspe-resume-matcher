@@ -1,0 +1,19 @@
+SUMMARY
+- Software Development professional with experience in Go; C++ and Elixir.
+
+SKILLS
+- Go
+- C++
+- Elixir
+- API security
+- Ruby
+- Laravel
+- Ruby on Rails
+- Kotlin
+- Swift
+
+EMPLOYMENT
+- Experience: 11 years across software development roles.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

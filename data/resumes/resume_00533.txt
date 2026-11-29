@@ -1,0 +1,22 @@
+PROFESSIONAL SUMMARY
+- Devops And Cloud professional with experience in Grafana; GitHub Actions and Git.
+
+TECHNICAL TOOLKIT
+- Grafana
+- GitHub Actions
+- Git
+- Helm
+- DNS management
+- service mesh
+- Linux administration
+- identity and access management
+- cloud networking
+- Kubernetes
+- Argo CD
+
+CAREER HISTORY
+- Experience: 4 years across DevOps and cloud roles.
+Selected work: delivered improvements using GitHub Actions; Git and Helm.
+
+ACADEMIC BACKGROUND
+- Education: master's degree.

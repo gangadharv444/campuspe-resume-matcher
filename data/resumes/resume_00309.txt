@@ -1,0 +1,12 @@
+SUMMARY
+Web And Frontend professional with experience in Cypress, TS and Vite.
+
+SKILLS
+Cypress | TS | Vite | Angular | Playwright | Remix | responsive design | frontend performance | server-side rendering | Vue.js | Next.js | Zustand | Redux | Jest | Web Components
+
+EMPLOYMENT
+Experience: 7 years across web and frontend roles.
+Selected work: delivered improvements using TS; Vite and Angular.
+
+QUALIFICATIONS
+Education: bootcamp certificate.

@@ -1,0 +1,394 @@
+"""Predict resume–job suitability and expose evidence without hiding unknowns."""
+
+from __future__ import annotations
+
+import logging
+import re
+from functools import lru_cache
+from io import BytesIO
+from typing import Any
+
+import joblib
+import numpy as np
+import pandas as pd
+
+from src.preprocess import (
+    clean_text,
+    extract_education_level,
+    extract_skills,
+    extract_years_of_experience,
+    parse_job_description,
+    split_resume_sections,
+)
+from src.train import LABELS, PROJECT_ROOT, SavedMatcher, _aligned_probabilities
+
+
+LOGGER = logging.getLogger(__name__)
+MODEL_PATH = PROJECT_ROOT / "models" / "best_model.joblib"
+MAX_INPUT_CHARS = 50_000
+SHORT_RESUME_CHARS = 80
+EDUCATION_RANK = {"none": 0, "diploma": 1, "bachelor": 2, "master": 3, "phd": 4}
+
+FEATURE_LABELS = {
+    "mandatory_skill_coverage": "mandatory-skill coverage",
+    "preferred_skill_coverage": "preferred-skill coverage",
+    "related_skill_coverage": "related-skill coverage",
+    "role_family_similarity": "role-family similarity",
+    "title_similarity": "job-title similarity",
+    "experience_gap": "experience relative to the minimum",
+    "experience_ratio": "experience-to-requirement ratio",
+    "education_match": "education match",
+    "tfidf_cosine": "resume/JD text similarity",
+    "keyword_stuffing_indicator": "skills lacking project/experience context",
+    "skill_density": "resume skill density",
+    "resume_skills_missing": "recognized resume skill evidence",
+    "education_missing": "education information",
+    "experience_missing": "experience information",
+}
+
+
+@lru_cache(maxsize=1)
+def _load_model() -> SavedMatcher:
+    """Load the expensive trained artifact only when inference is first requested."""
+    if not MODEL_PATH.is_file():
+        raise FileNotFoundError(
+            f"Model artifact not found at {MODEL_PATH}. Run `python -m src.train` first."
+        )
+    model = joblib.load(MODEL_PATH)
+    if not isinstance(model, SavedMatcher):
+        raise TypeError(f"Model artifact at {MODEL_PATH} is not a SavedMatcher.")
+    return model
+
+
+@lru_cache(maxsize=1)
+def _load_explainer() -> Any:
+    """Reuse one tree explainer for local explanations across predictions."""
+    try:
+        import shap
+    except ImportError as error:
+        raise RuntimeError(
+            "SHAP explanations require the declared shap dependency; install requirements.txt."
+        ) from error
+    classifier = _load_model().estimator.named_steps["classifier"]
+    return shap.TreeExplainer(classifier)
+
+
+def _input_text(value: object, label: str, warnings: list[str]) -> str:
+    """Normalize unsafe-sized or non-string inputs before feature extraction."""
+    if value is None:
+        return ""
+    if not isinstance(value, str):
+        warnings.append(f"{label} was not text; it was converted to a string.")
+        value = str(value)
+    if len(value) > MAX_INPUT_CHARS:
+        warnings.append(
+            f"{label} exceeded {MAX_INPUT_CHARS:,} characters and was truncated for analysis."
+        )
+        value = value[:MAX_INPUT_CHARS]
+    return clean_text(value)
+
+
+def _language_warning(text: str, label: str, warnings: list[str]) -> None:
+    """Flag scripts poorly represented by the English-language skill taxonomy."""
+    letters = [character for character in text if character.isalpha()]
+    if not letters:
+        return
+    non_ascii_ratio = sum(not character.isascii() for character in letters) / len(letters)
+    if non_ascii_ratio >= 0.35:
+        warnings.append(
+            f"{label} contains substantial non-ASCII text; English-focused skill and "
+            "qualification extraction may be incomplete."
+        )
+
+
+def _class_shap_values(
+    values: object,
+    class_index: int,
+    class_count: int,
+    feature_count: int,
+) -> np.ndarray:
+    """Normalize SHAP's supported multi-class array layouts to one feature vector."""
+    if isinstance(values, list):
+        array = np.asarray(values[class_index], dtype=float)
+        if array.ndim == 2:
+            return array[0]
+        raise ValueError(f"Unexpected SHAP class-value shape: {array.shape}.")
+    array = np.asarray(values, dtype=float)
+    if array.ndim == 3 and array.shape == (1, feature_count, class_count):
+        return array[0, :, class_index]
+    if array.ndim == 3 and array.shape == (class_count, 1, feature_count):
+        return array[class_index, 0, :]
+    if array.ndim == 2 and array.shape == (1, feature_count):
+        return array[0]
+    raise ValueError(f"Unexpected SHAP value shape: {array.shape}.")
+
+
+def _feature_value_text(name: str, value: float) -> str:
+    """Render a model feature as concise evidence instead of an opaque column name."""
+    if name.startswith("missingindicator_"):
+        source = name.removeprefix("missingindicator_").replace("_", " ")
+        return f"{source} was {'not stated' if value else 'available'}"
+    label = FEATURE_LABELS.get(name, name.replace("_", " "))
+    if not np.isfinite(value):
+        return f"{label} was unavailable"
+    if name.endswith("_coverage") or name in {"skill_density", "tfidf_cosine"}:
+        return f"{label} was {value:.0%}" if abs(value) <= 1 else f"{label} was {value:.2f}"
+    if name == "experience_gap":
+        if value < 0:
+            return f"stated experience was {abs(value):g} years below the minimum"
+        return f"stated experience was {value:g} years above the minimum"
+    if name == "education_match":
+        return "education met the stated level" if value >= 0.5 else "education was below the stated level"
+    if name == "role_family_similarity":
+        return f"role-family similarity was {value:.1f}"
+    return f"{label} was {value:.2f}"
+
+
+def _explanation(
+    matcher: SavedMatcher,
+    pairs: pd.DataFrame,
+    features: pd.DataFrame,
+    predicted_label: str,
+) -> str:
+    """Explain the rating with the tree classifier's largest signed SHAP values."""
+    pipeline = matcher.estimator
+    feature_transformer = pipeline.named_steps["features"]
+    imputer = pipeline.named_steps["imputer"]
+    raw_values = feature_transformer.transform(pairs)
+    classifier_values = imputer.transform(raw_values)
+    scaler = pipeline.named_steps["scaler"]
+    if scaler != "passthrough":
+        classifier_values = scaler.transform(classifier_values)
+
+    classifier = pipeline.named_steps["classifier"]
+    names = imputer.get_feature_names_out(feature_transformer.get_feature_names_out())
+    shap_result = _load_explainer()(classifier_values)
+    shap_values = _class_shap_values(
+        shap_result.values,
+        list(classifier.classes_).index(predicted_label),
+        len(classifier.classes_),
+        len(names),
+    )
+    ranked = np.argsort(np.abs(shap_values))[::-1]
+    signals = []
+    for index in ranked:
+        contribution = float(shap_values[index])
+        if abs(contribution) < 1e-8:
+            continue
+        name = str(names[index])
+        base_name = name.removeprefix("missingindicator_")
+        if name.startswith("missingindicator_"):
+            feature_value = float(classifier_values[0, index])
+        elif base_name in features.columns:
+            raw_feature = features.iloc[0][base_name]
+            feature_value = float(raw_feature) if pd.notna(raw_feature) else float("nan")
+        else:
+            feature_value = float(classifier_values[0, index])
+        direction = "supported" if contribution > 0 else "weighed against"
+        signals.append(f"{_feature_value_text(name, feature_value)} {direction} this rating")
+        if len(signals) == 3:
+            break
+    if not signals:
+        return (
+            "The model found no strong individual feature signal. Treat the result cautiously "
+            "and review the missing-information warnings."
+        )
+    return "The strongest tree-model signals were " + "; ".join(signals) + "."
+
+
+def _assess_experience(
+    resume: str,
+    required_years: float | None,
+    requirement_not_stated: bool,
+) -> tuple[dict[str, Any], bool]:
+    """Compare only stated experience and preserve unknown candidate history."""
+    candidate_years, candidate_missing = extract_years_of_experience(resume)
+    if requirement_not_stated or required_years is None or candidate_missing:
+        status = "unknown"
+    else:
+        status = "meets" if candidate_years >= required_years else "below"
+    return (
+        {
+            "required_years": required_years if not requirement_not_stated else None,
+            "candidate_years": candidate_years,
+            "status": status,
+        },
+        candidate_missing,
+    )
+
+
+def _assess_qualification(
+    resume: str,
+    required_degree: str | None,
+    requirement_not_stated: bool,
+) -> tuple[dict[str, Any], bool]:
+    """Compare normalized education levels without treating silence as a mismatch."""
+    sections = split_resume_sections(resume)
+    candidate, candidate_missing = extract_education_level(sections["education"] or resume)
+    if requirement_not_stated:
+        status = "unknown"
+        required = None
+    elif required_degree in {None, "none"}:
+        status = "meets"
+        required = "none"
+    elif candidate_missing or candidate is None:
+        status = "unknown"
+        required = required_degree
+    else:
+        status = (
+            "meets"
+            if EDUCATION_RANK[candidate] >= EDUCATION_RANK[required_degree]
+            else "below"
+        )
+        required = required_degree
+    return (
+        {"required": required, "candidate": candidate, "status": status},
+        candidate_missing,
+    )
+
+
+def _requirement_details(
+    resume: str,
+    jd: str,
+    warnings: list[str],
+) -> tuple[list[str], list[str], list[str], dict[str, Any], dict[str, Any]]:
+    """Separate confirmed skill gaps from candidate information the resume omits."""
+    requirements = parse_job_description(jd)
+    resume_skills, skills_missing = extract_skills(resume)
+    required_skills = set(requirements.mandatory_skills)
+    required_skills.update(requirements.preferred_skills)
+    matched = sorted(resume_skills & required_skills, key=str.casefold)
+    missing_mandatory = (
+        sorted(
+            set(requirements.mandatory_skills) - resume_skills,
+            key=str.casefold,
+        )
+        if not skills_missing and not requirements.mandatory_skills_not_stated
+        else []
+    )
+    unverified: list[str] = []
+    if skills_missing:
+        unverified.extend(
+            f"{skill} (no recognized skill evidence in the resume)"
+            for skill in sorted(requirements.mandatory_skills, key=str.casefold)
+        )
+    experience, experience_missing = _assess_experience(
+        resume,
+        requirements.min_experience_years,
+        requirements.min_experience_not_stated,
+    )
+    if requirements.min_experience_years is not None and experience_missing:
+        unverified.append(
+            f"Minimum experience: {requirements.min_experience_years:g} years "
+            "(candidate experience not stated)"
+        )
+    qualification, qualification_missing = _assess_qualification(
+        resume,
+        requirements.required_degree,
+        requirements.required_degree_not_stated,
+    )
+    if (
+        not requirements.required_degree_not_stated
+        and requirements.required_degree not in {None, "none"}
+        and qualification_missing
+    ):
+        unverified.append(
+            f"Education: {requirements.required_degree} required "
+            "(candidate education not stated)"
+        )
+    if skills_missing and required_skills:
+        warnings.append(
+            "No supported skills were extracted from the resume; mandatory skill gaps are "
+            "reported as unverified, not confirmed absent."
+        )
+    elif resume and skills_missing:
+        warnings.append(
+            "No supported skills were extracted from the resume; skill evidence may be incomplete."
+        )
+    if jd and not required_skills:
+        warnings.append(
+            "No supported mandatory or preferred skills were extracted from the job description; "
+            "skill matching may be incomplete."
+        )
+    if not required_skills and re.search(r"\b(?:skills?|technologies|tools?)\b", jd, re.I):
+        unverified.append("Job-description skills could not be mapped to the supported taxonomy")
+    return matched, missing_mandatory, unverified, experience, qualification
+
+
+def extract_resume_pdf(pdf_bytes: bytes) -> tuple[str | None, bool]:
+    """Extract uploaded PDF bytes in memory and report parse failure without raising."""
+    try:
+        import pdfplumber
+        from pdfplumber.utils.exceptions import PdfminerException
+        from pdfminer.pdfparser import PDFException
+    except ImportError as error:
+        LOGGER.warning("PDF parsing unavailable: %s", error)
+        return None, True
+    try:
+        with pdfplumber.open(BytesIO(pdf_bytes)) as pdf:
+            pages = [page.extract_text() or "" for page in pdf.pages]
+    except (OSError, ValueError, PDFException, PdfminerException) as error:
+        LOGGER.warning("Could not extract uploaded PDF text: %s", error)
+        return None, True
+    text = clean_text("\n\n".join(pages))
+    if not text:
+        LOGGER.warning("Uploaded PDF contains no extractable text.")
+        return None, True
+    return text, False
+
+
+def predict(resume: str, job_description: str) -> dict[str, Any]:
+    """Return a calibrated match plus transparent evidence and explicit unknowns."""
+    warnings: list[str] = []
+    resume_text = _input_text(resume, "Resume", warnings)
+    jd_text = _input_text(job_description, "Job description", warnings)
+    if not resume_text:
+        warnings.append("Resume text is empty.")
+    elif len(resume_text) < SHORT_RESUME_CHARS:
+        warnings.append("Resume text is very short; extracted evidence may be incomplete.")
+    if not jd_text:
+        warnings.append("Job description is empty.")
+    _language_warning(resume_text, "Resume", warnings)
+    _language_warning(jd_text, "Job description", warnings)
+
+    pair = pd.DataFrame([{"resume_text": resume_text, "jd_text": jd_text}])
+    matcher = _load_model()
+    probabilities = matcher.calibrator.predict_proba(
+        _aligned_probabilities(matcher.estimator, pair)
+    )[0]
+    class_index = int(np.argmax(probabilities))
+    suitability = LABELS[class_index]
+    confidence = float(probabilities[class_index])
+    score = int(np.clip(np.rint(np.dot(probabilities, matcher.class_score_means)), 0, 100))
+
+    feature_transformer = matcher.estimator.named_steps["features"]
+    feature_values = feature_transformer.transform(pair)
+    feature_frame = pd.DataFrame(
+        feature_values,
+        columns=feature_transformer.get_feature_names_out(),
+    )
+    explanation = _explanation(matcher, pair, feature_frame, suitability)
+    matched, missing_mandatory, unverified, experience, qualification = _requirement_details(
+        resume_text,
+        jd_text,
+        warnings,
+    )
+    if confidence < matcher.uncertain_threshold:
+        warnings.append(
+            f"Low model confidence ({confidence:.0%}); treat this prediction as uncertain."
+        )
+    if not resume_text or not jd_text:
+        warnings.append("A suitability score from incomplete input is not reliable.")
+
+    return {
+        "score": score,
+        "suitability": suitability,
+        "confidence": confidence,
+        "matched_skills": matched,
+        "missing_mandatory_skills": missing_mandatory,
+        "unverified_requirements": unverified,
+        "experience_assessment": experience,
+        "qualification_assessment": qualification,
+        "explanation": explanation,
+        "warnings": list(dict.fromkeys(warnings)),
+    }

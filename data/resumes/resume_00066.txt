@@ -1,0 +1,26 @@
+SUMMARY
+- Software Development professional with experience in Java / Swift and integration testing.
+
+SKILLS
+- Java
+- Swift
+- integration testing
+- API security
+- Django
+- REST APIs
+- C++
+- GraphQL
+- Rust
+- PHP
+- Spring Boot
+- design patterns
+- Laravel
+- Flask
+- distributed systems
+
+EMPLOYMENT
+- Experience: 14 years across software development roles.
+Selected work: delivered improvements using Swift, integration testing and API security.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

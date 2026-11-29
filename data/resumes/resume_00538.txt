@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Transitioning from software development into DevOps and cloud; transferable experience includes secrets management | microservices | Flask | GraphQL | distributed systems | Elixir | GitL.
+
+TECHNICAL TOOLKIT
+secrets management | microservices | Flask | GraphQL | distributed systems | Elixir | GitLab CI | concurrency | Ruby | Laravel | Spring Boot | C++ | .NET | API security
+
+CAREER HISTORY
+Experience: 7 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: bootcamp certificate.

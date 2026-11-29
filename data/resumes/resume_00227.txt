@@ -1,0 +1,20 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in NumPy, embeddings and XGBoost.
+
+AREAS OF EXPERTISE
+- NumPy
+- embeddings
+- XGBoost
+- PyTorch
+- natural language processing
+- computer vision
+- data visualization
+- time series
+- machine learning
+- Jupyter
+
+SELECTED WORK
+- Experience: 3 years across data and machine learning roles.
+
+EDUCATION & TRAINING
+- Education: master's degree.

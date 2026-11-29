@@ -1,0 +1,12 @@
+ABOUT ME
+Devops And Cloud professional with experience in site reliability engineering, service mesh and Helm.
+
+AREAS OF EXPERTISE
+site reliability engineering | service mesh | Helm | CloudFormation | DNS management | Docker | Nginx | Pulumi | cloud networking | OpenTelemetry | serverless computing | observability | Jenkins | Git | Linux administration
+
+SELECTED WORK
+Experience: 11 years across DevOps and cloud roles.
+Selected work: delivered improvements using service mesh; Helm and CloudFormation.
+
+EDUCATION & TRAINING
+Education: master's degree.

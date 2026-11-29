@@ -1,0 +1,5 @@
+ABOUT ME
+Software Development professional with experience in Python; Django and Scala.
+
+AREAS OF EXPERTISE
+Python, Django, Scala, Flask, Swift, Spring Boot, unit testing, concurrency, integration testing, Ruby

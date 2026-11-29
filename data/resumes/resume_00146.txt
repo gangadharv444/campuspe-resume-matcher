@@ -1,0 +1,12 @@
+SUMMARY
+Transitioning from DevOps and cloud into software development; transferable experience includes secrets management | service mesh | GitHub Actions | GraphQL | k8s | CloudFormation | GitL.
+
+SKILLS
+secrets management | service mesh | GitHub Actions | GraphQL | k8s | CloudFormation | GitLab CI | serverless computing | Microsoft Azure | observability | Google Cloud Platform | Grafana | Argo CD | Helm | .NET | AWS | Git
+
+EMPLOYMENT
+Experience: 7 years across software development roles.
+Selected work: delivered improvements using service mesh / GitHub Actions and GraphQL.
+
+QUALIFICATIONS
+Education: bachelor's degree.

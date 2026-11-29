@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Software Development professional with experience in Express.js, Ruby and .NET.
+
+TOOLS AND METHODS
+Express.js | Ruby | .NET | microservices | system design | REST APIs | Ruby on Rails | API security | Laravel | Go | PHP | C++ | Spring Boot | distributed systems
+
+PROJECT HIGHLIGHTS
+Experience: 2 years across software development roles.
+Selected work: delivered improvements using Ruby / .NET and microservices.
+
+EDUCATION
+Education: bachelor's degree.

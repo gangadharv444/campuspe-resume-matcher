@@ -1,0 +1,26 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in natural language processing, Jupyter and computer vision.
+
+AREAS OF EXPERTISE
+- natural language processing
+- Jupyter
+- computer vision
+- scikit-learn
+- time series
+- PyTorch
+- deep learning
+- data warehousing
+- TensorFlow
+- embeddings
+- Apache Spark
+- MLOps
+- data pipelines
+- data visualization
+- neural networks
+
+SELECTED WORK
+- Experience: 14 years across data and machine learning roles.
+Selected work: delivered improvements using Jupyter, computer vision and scikit-learn.
+
+EDUCATION & TRAINING
+- Education: master's degree.

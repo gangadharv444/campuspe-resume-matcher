@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Web And Frontend professional with experience in Remix / Nuxt and progressive web apps.
+
+TOOLS AND METHODS
+Remix, Nuxt, progressive web apps, Web Components, HTML, Sass, CSS, Zustand, Webpack, responsive design, server-side rendering, web security, Angular, design systems
+
+PROJECT HIGHLIGHTS
+Experience: 5 years across web and frontend roles.
+Selected work: delivered improvements using Nuxt; progressive web apps and Web Components.
+
+EDUCATION
+Education: associate degree.

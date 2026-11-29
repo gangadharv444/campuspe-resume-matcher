@@ -1,0 +1,31 @@
+PROFESSIONAL SUMMARY
+- Software Development professional with experience in API security; Spring Boot and unit testing.
+
+TECHNICAL TOOLKIT
+- API security
+- Spring Boot
+- unit testing
+- Kotlin
+- Elixir
+- design patterns
+- system design
+- PHP
+- Scala
+- C#
+- Rust
+- Swift
+- Ruby on Rails
+- C++
+- concurrency
+- REST APIs
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+CAREER HISTORY
+- Experience: 4 years across software development roles.
+Selected work: delivered improvements using Spring Boot / unit testing and Kotlin.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

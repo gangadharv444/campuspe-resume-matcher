@@ -1,0 +1,24 @@
+PROFESSIONAL SUMMARY
+- Software Development professional with experience in C# / integration testing and PHP.
+
+TECHNICAL TOOLKIT
+- C#
+- integration testing
+- PHP
+- Swift
+- unit testing
+- C++
+- Java
+- Spring Boot
+- .NET
+- Python
+- REST APIs
+- GraphQL
+- Rust
+
+CAREER HISTORY
+- Experience: 6 years across software development roles.
+Selected work: delivered improvements using integration testing, PHP and Swift.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

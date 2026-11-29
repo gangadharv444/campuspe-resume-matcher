@@ -1,0 +1,11 @@
+ABOUT ME
+Software Development professional with experience in .NET / Ruby on Rails and GraphQL.
+
+AREAS OF EXPERTISE
+.NET, Ruby on Rails, GraphQL, Scala, Elixir, concurrency, C#, C++, PHP, design patterns, Express.js
+
+SELECTED WORK
+Experience: 9 years across software development roles.
+
+EDUCATION & TRAINING
+Education: master's degree.

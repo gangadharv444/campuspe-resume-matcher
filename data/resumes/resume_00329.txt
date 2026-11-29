@@ -1,0 +1,21 @@
+PROFESSIONAL SUMMARY
+- Web And Frontend professional with experience in CSS, Vite and Playwright.
+
+TECHNICAL TOOLKIT
+- CSS
+- Vite
+- Playwright
+- Angular
+- Vue.js
+- Sass
+- Web Components
+- server-side rendering
+- responsive design
+- React
+
+CAREER HISTORY
+- Experience: 5 years across web and frontend roles.
+Selected work: delivered improvements using Vite / Playwright and Angular.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

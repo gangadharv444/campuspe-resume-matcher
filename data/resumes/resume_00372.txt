@@ -1,0 +1,11 @@
+PROFILE
+Web And Frontend professional with experience in Web Components, Cypress and javascript.
+
+CORE SKILLS
+Web Components | Cypress | javascript | Playwright | Storybook | CSS | browser APIs | web accessibility | Nuxt | web security | design systems | Jest | HTML | Tailwind CSS
+
+EXPERIENCE
+Experience: 23 years across web and frontend roles.
+
+EDUCATION
+Education: bachelor's degree.

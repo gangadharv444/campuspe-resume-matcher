@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Software Development professional with experience in .NET / Laravel and integration testing.
+
+TECHNICAL TOOLKIT
+.NET, Laravel, integration testing, Go, C++, FastAPI, concurrency, C#, GraphQL, Swift, unit testing, REST APIs, Kotlin, design patterns, Ruby
+
+CAREER HISTORY
+Experience: 4 years across software development roles.
+Selected work: delivered improvements using Laravel, integration testing and Go.
+
+ACADEMIC BACKGROUND
+Education: associate degree.

@@ -1,0 +1,11 @@
+SUMMARY
+Devops And Cloud professional with experience in Nginx / serverless computing and service mesh.
+
+SKILLS
+Nginx | serverless computing | service mesh | Docker | Helm | observability | Grafana | DNS management | OpenTelemetry | identity and access management | cloud networking
+
+EMPLOYMENT
+Experience: 7 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

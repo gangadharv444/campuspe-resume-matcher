@@ -1,0 +1,11 @@
+SUMMARY
+Data And Machine Learning professional with experience in PyTorch / causal inference and neural networks.
+
+SKILLS
+PyTorch, causal inference, neural networks, Apache Spark, pandas, LightGBM, data visualization, model evaluation, ML, statistics, experiment design, scikit-learn
+
+EMPLOYMENT
+Experience: 17 years across data and machine learning roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

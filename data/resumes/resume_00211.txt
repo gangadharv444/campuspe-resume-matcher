@@ -1,0 +1,11 @@
+ABOUT ME
+Data And Machine Learning professional with experience in neural networks / time series and MLOps.
+
+AREAS OF EXPERTISE
+neural networks | time series | MLOps | PyTorch | NumPy | Jupyter | probability | Apache Spark | LightGBM | deep learning | data warehousing | ML | XGBoost
+
+SELECTED WORK
+Experience: 6 years across data and machine learning roles.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

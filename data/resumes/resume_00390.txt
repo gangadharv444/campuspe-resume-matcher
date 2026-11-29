@@ -1,0 +1,20 @@
+ABOUT ME
+- Web And Frontend professional with experience in Remix, Angular and web security.
+
+AREAS OF EXPERTISE
+- Remix
+- Angular
+- web security
+- Next.js
+- Redux
+- Nuxt
+- Tailwind CSS
+- responsive design
+- frontend performance
+- Zustand
+
+SELECTED WORK
+- Experience: 1 years across web and frontend roles.
+
+EDUCATION & TRAINING
+- Education: bachelor's degree.

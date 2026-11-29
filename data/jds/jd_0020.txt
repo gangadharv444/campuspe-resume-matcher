@@ -1,0 +1,7 @@
+Lead Data And Machine Learning Specialist
+Role family: data and machine learning
+Seniority: Lead
+Minimum experience: 7 years.
+Required skills: NumPy; TensorFlow; LightGBM and time series.
+Preferred skills: MLOps and data warehousing.
+Education: bachelor's degree.

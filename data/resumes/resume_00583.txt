@@ -1,0 +1,8 @@
+PROFILE
+Devops And Cloud professional with experience in observability, DNS management and identity and access management.
+
+CORE SKILLS
+observability, DNS management, identity and access management, Amazon Web Services, incident response, site reliability engineering, Argo CD, Microsoft Azure
+
+EDUCATION
+Education: doctoral degree.

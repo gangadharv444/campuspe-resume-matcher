@@ -1,0 +1,12 @@
+PROFILE
+Data And Machine Learning professional with experience in causal inference; model evaluation and hyperparameter tuning.
+
+CORE SKILLS
+causal inference | model evaluation | hyperparameter tuning | data quality | feature engineering | experiment design | XGBoost | pandas | data visualization | LightGBM | natural language processing | data pipelines | Apache Spark | data warehousing | machine learning
+
+EXPERIENCE
+Experience: 1 years across data and machine learning roles.
+Selected work: delivered improvements using model evaluation; hyperparameter tuning and data quality.
+
+EDUCATION
+Education: bachelor's degree.

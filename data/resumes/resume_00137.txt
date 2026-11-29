@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Transitioning from DevOps and cloud into software development; transferable experience includes AWS | Bash scripting | GitLab CI | OpenTelemetry | design patterns | secrets management | .
+
+TOOLS AND METHODS
+AWS | Bash scripting | GitLab CI | OpenTelemetry | design patterns | secrets management | Argo CD | CloudFormation | Kubernetes | GitHub Actions | Ansible | GraphQL | Pulumi | cloud networking | Grafana
+
+PROJECT HIGHLIGHTS
+Experience: 11 years across software development roles.
+
+EDUCATION
+Education: bachelor's degree.

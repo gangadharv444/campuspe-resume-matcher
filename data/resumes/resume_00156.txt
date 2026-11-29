@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in MLOps / data quality and data warehousing.
+
+TECHNICAL TOOLKIT
+MLOps | data quality | data warehousing | TensorFlow | natural language processing | deep learning | probability | scikit-learn | experiment design | XGBoost | Apache Spark | Jupyter | machine learning | data pipelines | causal inference | embeddings | feature engineering | strategic thinker | results-driven | fast learner | cross-functional
+
+CAREER HISTORY
+Experience: 4 years across data and machine learning roles.
+Selected work: delivered improvements using data quality / data warehousing and TensorFlow.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

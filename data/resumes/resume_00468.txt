@@ -1,0 +1,11 @@
+SUMMARY
+Devops And Cloud professional with experience in observability, cloud networking and GitHub Actions.
+
+SKILLS
+observability, cloud networking, GitHub Actions, secrets management, Microsoft Azure, site reliability engineering, Ansible, Bash scripting
+
+EMPLOYMENT
+Experience: 22 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+Education: bachelor's degree.

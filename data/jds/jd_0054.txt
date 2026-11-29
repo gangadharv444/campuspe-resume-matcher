@@ -1,0 +1,7 @@
+Senior Devops And Cloud Specialist
+Role family: DevOps and cloud
+Seniority: Senior
+Minimum experience: 10 years.
+Required skills: CloudFormation; Argo CD; secrets management and GitLab CI.
+Preferred skills: Ansible and GitHub Actions.
+Education: master's degree.

@@ -1,0 +1,12 @@
+ABOUT ME
+Web And Frontend professional with experience in frontend performance, Redux and Vue.js.
+
+AREAS OF EXPERTISE
+frontend performance | Redux | Vue.js | Vite | Tailwind CSS | web accessibility | TS | Playwright | Jest | Web Components | Zustand | Next.js | responsive design | Angular | strategic thinker | results-driven | fast learner | cross-functional
+
+SELECTED WORK
+Experience: 5 years across web and frontend roles.
+Selected work: delivered improvements using Redux, Vue.js and Vite.
+
+EDUCATION & TRAINING
+Education: master's degree.

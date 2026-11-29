@@ -1,0 +1,11 @@
+CAREER OBJECTIVE
+Web And Frontend professional with experience in Svelte / Redux and browser APIs.
+
+TOOLS AND METHODS
+Svelte, Redux, browser APIs, Webpack, Vite, frontend performance, Vue.js, responsive design, web security, Web Components, Jest, design systems, Nuxt, server-side rendering
+
+PROJECT HIGHLIGHTS
+Experience: 12 years across web and frontend roles.
+
+EDUCATION
+Education: bachelor's degree.

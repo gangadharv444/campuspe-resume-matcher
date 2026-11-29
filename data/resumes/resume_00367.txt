@@ -1,0 +1,12 @@
+SUMMARY
+Web And Frontend professional with experience in Zustand, Vue.js and CSS.
+
+SKILLS
+Zustand, Vue.js, CSS, server-side rendering, Storybook, responsive design, React, Nuxt
+
+EMPLOYMENT
+Experience: 2 years across web and frontend roles.
+Selected work: delivered improvements using Vue.js; CSS and server-side rendering.
+
+QUALIFICATIONS
+Education: bachelor's degree.

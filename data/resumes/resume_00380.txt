@@ -1,0 +1,15 @@
+CAREER OBJECTIVE
+- Web And Frontend professional with experience in Sass / Remix and Angular.
+
+TOOLS AND METHODS
+- Sass
+- Remix
+- Angular
+- responsive design
+- Webpack
+- Svelte
+- Nuxt
+- web accessibility
+- Storybook
+- HTML
+- Zustand

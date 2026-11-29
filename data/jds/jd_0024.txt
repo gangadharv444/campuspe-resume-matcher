@@ -1,0 +1,7 @@
+Senior Data And Machine Learning Specialist
+Role family: data and machine learning
+Seniority: Senior
+Minimum experience: 3 years.
+Required skills: recommender systems, model evaluation, NumPy and hyperparameter tuning.
+Preferred skills: data pipelines and Apache Spark.
+Education: no specific degree.

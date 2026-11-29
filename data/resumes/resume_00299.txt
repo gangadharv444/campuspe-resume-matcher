@@ -1,0 +1,8 @@
+SKILLS
+- PyTorch
+- scikit-learn
+- feature engineering
+
+EMPLOYMENT
+- Experience: 7 years across data and machine learning roles.
+Selected work: delivered improvements using scikit-learn and feature engineering.

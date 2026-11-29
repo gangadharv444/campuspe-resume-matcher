@@ -1,0 +1,11 @@
+PROFILE
+Devops And Cloud professional with experience in Docker; Ansible and Bash scripting.
+
+CORE SKILLS
+Docker | Ansible | Bash scripting | DNS management | Linux administration | incident response | Google Cloud Platform | CloudFormation | identity and access management | Jenkins | Microsoft Azure | GitHub Actions
+
+EXPERIENCE
+Experience: 7 years across DevOps and cloud roles.
+
+EDUCATION
+Education: bachelor's degree.

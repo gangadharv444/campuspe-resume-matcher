@@ -1,0 +1,18 @@
+PROFESSIONAL SUMMARY
+- Data And Machine Learning professional with experience in recommender systems, data quality and Apache Spark.
+
+TECHNICAL TOOLKIT
+- recommender systems
+- data quality
+- Apache Spark
+- data visualization
+- CV
+- generative AI
+- probability
+- data warehousing
+
+CAREER HISTORY
+- Experience: 14 years across data and machine learning roles.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

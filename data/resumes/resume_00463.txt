@@ -1,0 +1,11 @@
+SUMMARY
+Devops And Cloud professional with experience in CloudFormation; Kubernetes and Linux administration.
+
+SKILLS
+CloudFormation, Kubernetes, Linux administration, Pulumi, secrets management, Microsoft Azure, observability, Docker, GCP, Jenkins, Prometheus, serverless computing, GitHub Actions, service mesh
+
+EMPLOYMENT
+Experience: 10 years across DevOps and cloud roles.
+
+QUALIFICATIONS
+Education: bootcamp certificate.

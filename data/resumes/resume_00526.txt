@@ -1,0 +1,19 @@
+SUMMARY
+- Devops And Cloud professional with experience in Bash scripting, Ansible and secrets management.
+
+SKILLS
+- Bash scripting
+- Ansible
+- secrets management
+- Terraform
+- Jenkins
+- serverless computing
+- incident response
+- cloud networking
+
+EMPLOYMENT
+- Experience: 10 years across DevOps and cloud roles.
+Selected work: delivered improvements using Ansible; secrets management and Terraform.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

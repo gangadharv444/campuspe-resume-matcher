@@ -1,0 +1,35 @@
+CAREER OBJECTIVE
+- Transitioning from software development into design; transferable experience includes Kotlin
+- design patterns
+- API security
+- Laravel
+- PHP
+- GraphQL
+- Elixir
+- user journey .
+
+TOOLS AND METHODS
+- Kotlin
+- design patterns
+- API security
+- Laravel
+- PHP
+- GraphQL
+- Elixir
+- user journey mapping
+- unit testing
+- concurrency
+- Ruby
+- Flask
+- motion design
+- FastAPI
+- C++
+- integration testing
+- .NET
+
+PROJECT HIGHLIGHTS
+- Experience: 7 years across design roles.
+Selected work: delivered improvements using design patterns, API security and Laravel.
+
+EDUCATION
+- Education: master's degree.

@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Grafana; observability and Microsoft Azure.
+
+TOOLS AND METHODS
+Grafana, observability, Microsoft Azure, Jenkins, OpenTelemetry, DNS management, serverless computing, Nginx, identity and access management, Docker, GCP, GitLab CI
+
+PROJECT HIGHLIGHTS
+Experience: 4 years across DevOps and cloud roles.
+Selected work: delivered improvements using observability / Microsoft Azure and Jenkins.
+
+EDUCATION
+Education: bachelor's degree.

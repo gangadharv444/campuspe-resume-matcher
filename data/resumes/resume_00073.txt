@@ -1,0 +1,22 @@
+CAREER OBJECTIVE
+- Software Development professional with experience in Laravel, Flask and Go.
+
+TOOLS AND METHODS
+- Laravel
+- Flask
+- Go
+- microservices
+- Kotlin
+- distributed systems
+- Ruby
+- concurrency
+- C#
+- unit testing
+- system design
+- FastAPI
+
+PROJECT HIGHLIGHTS
+- Experience: 19 years across software development roles.
+
+EDUCATION
+- Education: associate degree.

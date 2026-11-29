@@ -1,0 +1,11 @@
+ABOUT ME
+Software Development professional with experience in Django; Ruby and .NET.
+
+AREAS OF EXPERTISE
+Django, Ruby, .NET, microservices, FastAPI, Rust, distributed systems, Scala, Python, unit testing, concurrency
+
+SELECTED WORK
+Experience: 4 years across software development roles.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

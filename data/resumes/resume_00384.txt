@@ -1,0 +1,5 @@
+ABOUT ME
+Web And Frontend professional with experience in Redux, Zustand and Svelte.
+
+AREAS OF EXPERTISE
+Redux, Zustand, Svelte, Sass, Playwright, browser APIs, Jest, web security, CSS, Nuxt, Vite, design systems, React

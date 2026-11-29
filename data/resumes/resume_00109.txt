@@ -1,0 +1,19 @@
+CAREER OBJECTIVE
+- Software Development professional with experience in Spring Boot, PHP and REST APIs.
+
+TOOLS AND METHODS
+- Spring Boot
+- PHP
+- REST APIs
+- GraphQL
+- concurrency
+- Scala
+- Go
+- Elixir
+- C#
+
+PROJECT HIGHLIGHTS
+- Experience: 4 years across software development roles.
+
+EDUCATION
+- Education: associate degree.

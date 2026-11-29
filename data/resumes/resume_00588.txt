@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in Bash scripting, Pulumi and Terraform.
+
+TECHNICAL TOOLKIT
+Bash scripting, Pulumi, Terraform, secrets management, GCP, identity and access management, OpenTelemetry, Docker, observability, GitLab CI, Argo CD
+
+CAREER HISTORY
+Experience: 9 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Devops And Cloud professional with experience in observability, Jenkins and Grafana.
+
+TECHNICAL TOOLKIT
+observability | Jenkins | Grafana | Amazon Web Services | secrets management | Linux administration | cloud networking | Terraform | GitHub Actions | GCP | site reliability engineering | Docker | OpenTelemetry | serverless computing | Argo CD
+
+CAREER HISTORY
+Experience: 9 years across DevOps and cloud roles.
+Selected work: delivered improvements using Jenkins; Grafana and Amazon Web Services.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

@@ -1,0 +1,12 @@
+PROFILE
+Devops And Cloud professional with experience in serverless computing / k8s and incident response.
+
+CORE SKILLS
+serverless computing | k8s | incident response | Jenkins | GitLab CI | Pulumi | Argo CD | Google Cloud Platform | DNS management | CloudFormation | GitHub Actions
+
+EXPERIENCE
+Experience: 0 years across DevOps and cloud roles.
+Selected work: delivered improvements using k8s; incident response and Jenkins.
+
+EDUCATION
+Education: master's degree.

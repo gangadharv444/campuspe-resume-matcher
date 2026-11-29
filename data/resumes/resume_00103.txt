@@ -1,0 +1,26 @@
+PROFILE
+- Software Development professional with experience in unit testing; Go and Flask.
+
+CORE SKILLS
+- unit testing
+- Go
+- Flask
+- Java
+- distributed systems
+- Elixir
+- Kotlin
+- REST APIs
+- Python
+- Spring Boot
+- FastAPI
+- Express.js
+- Ruby on Rails
+- .NET
+- Laravel
+
+EXPERIENCE
+- Experience: 14 years across software development roles.
+Selected work: delivered improvements using Go; Flask and Java.
+
+EDUCATION
+- Education: bachelor's degree.

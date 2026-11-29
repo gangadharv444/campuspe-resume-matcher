@@ -1,0 +1,15 @@
+pandas
+numpy
+scikit-learn
+lightgbm
+sentence-transformers
+spacy
+rapidfuzz
+pdfplumber
+streamlit
+matplotlib
+seaborn
+scipy
+joblib
+pytest
+shap

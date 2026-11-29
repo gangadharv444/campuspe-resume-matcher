@@ -1,0 +1,11 @@
+SUMMARY
+Software Development professional with experience in distributed systems; Rust and C++.
+
+SKILLS
+distributed systems | Rust | C++ | Laravel | concurrency | C# | Elixir | unit testing | Kotlin | FastAPI | Scala | microservices
+
+EMPLOYMENT
+Experience: 14 years across software development roles.
+
+QUALIFICATIONS
+Education: associate degree.

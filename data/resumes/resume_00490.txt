@@ -1,0 +1,11 @@
+PROFILE
+Devops And Cloud professional with experience in OpenTelemetry, Ansible and Jenkins.
+
+CORE SKILLS
+OpenTelemetry | Ansible | Jenkins | Kubernets | observability | GitHub Actions | serverless computing | Nginx | Docker | Prometheus
+
+EXPERIENCE
+Experience: 12 years across DevOps and cloud roles.
+
+EDUCATION
+Education: master's degree.

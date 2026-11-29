@@ -1,0 +1,23 @@
+PROFILE
+- Software Development professional with experience in Ruby, Spring Boot and Django.
+
+CORE SKILLS
+- Ruby
+- Spring Boot
+- Django
+- design patterns
+- C++
+- distributed systems
+- C#
+- API security
+- GraphQL
+- Java
+- Laravel
+- Scala
+
+EXPERIENCE
+- Experience: 12 years across software development roles.
+Selected work: delivered improvements using Spring Boot, Django and design patterns.
+
+EDUCATION
+- Education: doctoral degree.

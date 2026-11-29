@@ -1,0 +1,24 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in data pipelines, neural networks and natural language processing.
+
+AREAS OF EXPERTISE
+- data pipelines
+- neural networks
+- natural language processing
+- hyperparameter tuning
+- PyTorch
+- LightGBM
+- machine learning
+- causal inference
+- data warehousing
+- data visualization
+- pandas
+- statistics
+- recommender systems
+
+SELECTED WORK
+- Experience: 25 years across data and machine learning roles.
+Selected work: delivered improvements using neural networks / natural language processing and hyperparameter tuning.
+
+EDUCATION & TRAINING
+- Education: bootcamp certificate.

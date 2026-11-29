@@ -1,0 +1,12 @@
+SUMMARY
+Web And Frontend professional with experience in responsive design; HTML and Web Components.
+
+SKILLS
+responsive design, HTML, Web Components, CSS, Zustand, Nuxt, browser APIs, design systems, Tailwind CSS, Next.js, Angular, Jest, Vue.js, TypeScript
+
+EMPLOYMENT
+Experience: 11 years across web and frontend roles.
+Selected work: delivered improvements using HTML, Web Components and CSS.
+
+QUALIFICATIONS
+Education: bachelor's degree.

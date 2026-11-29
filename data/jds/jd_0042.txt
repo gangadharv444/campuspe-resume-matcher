@@ -1,0 +1,3 @@
+Associate Web And Frontend Specialist | Associate | web and frontend
+Core requirements (2+ years): Remix, web accessibility, Nuxt and frontend performance.
+Bonus background: HTML and server-side rendering. Education requirement: no specific degree.

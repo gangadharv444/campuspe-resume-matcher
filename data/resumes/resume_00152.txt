@@ -1,0 +1,33 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in data visualization; computer vision and time series.
+
+AREAS OF EXPERTISE
+- data visualization
+- computer vision
+- time series
+- NumPy
+- natural language processing
+- hyperparameter tuning
+- feature engineering
+- generative AI
+- recommender systems
+- MLOps
+- scikit-learn
+- Jupyter
+- experiment design
+- data quality
+- XGBoost
+- deep learning
+- probability
+- LightGBM
+- causal inference
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+SELECTED WORK
+- Experience: 5 years across data and machine learning roles.
+
+EDUCATION & TRAINING
+- Education: bachelor's degree.

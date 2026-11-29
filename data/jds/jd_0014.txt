@@ -1,0 +1,1 @@
+We are hiring a Senior Software Development Specialist (software development). Candidates should bring at least 2 years of experience and demonstrate Kotlin, Laravel, integration testing and REST APIs. Knowledge of Ruby on Rails and Ruby is a plus. A master's degree is required where specified by the role.

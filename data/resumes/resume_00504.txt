@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in observability / Git and Amazon Web Services.
+
+TOOLS AND METHODS
+observability | Git | Amazon Web Services | GitHub Actions | Terraform | identity and access management | Ansible | Bash scripting | GitLab CI | Argo CD
+
+PROJECT HIGHLIGHTS
+Experience: 5 years across DevOps and cloud roles.
+Selected work: delivered improvements using Git / Amazon Web Services and GitHub Actions.
+
+EDUCATION
+Education: bachelor's degree.

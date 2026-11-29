@@ -1,0 +1,11 @@
+SUMMARY
+Transitioning from web and frontend into software development; transferable experience includes unit testing | Web Components | Remix | Zustand | Next.js | Storybook | Scala | Playwright.
+
+SKILLS
+unit testing | Web Components | Remix | Zustand | Next.js | Storybook | Scala | Playwright | HTML | browser APIs | web accessibility
+
+EMPLOYMENT
+Experience: 12 years across software development roles.
+
+QUALIFICATIONS
+Education: bootcamp certificate.

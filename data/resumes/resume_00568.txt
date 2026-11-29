@@ -1,0 +1,20 @@
+ABOUT ME
+- Devops And Cloud professional with experience in serverless computing / GCP and site reliability engineering.
+
+AREAS OF EXPERTISE
+- serverless computing
+- GCP
+- site reliability engineering
+- CloudFormation
+- Jenkins
+- Pulumi
+- Nginx
+- Git
+- GitLab CI
+- Linux administration
+
+SELECTED WORK
+- Experience: 22 years across DevOps and cloud roles.
+
+EDUCATION & TRAINING
+- Education: high school.

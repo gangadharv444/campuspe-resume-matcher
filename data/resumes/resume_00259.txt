@@ -1,0 +1,22 @@
+ABOUT ME
+- Data And Machine Learning professional with experience in Jupyter / MLOps and XGBoost.
+
+AREAS OF EXPERTISE
+- Jupyter
+- MLOps
+- XGBoost
+- recommender systems
+- data pipelines
+- model evaluation
+- machine learning
+- pandas
+- LightGBM
+- CV
+- feature engineering
+
+SELECTED WORK
+- Experience: 1 years across data and machine learning roles.
+Selected work: delivered improvements using MLOps; XGBoost and recommender systems.
+
+EDUCATION & TRAINING
+- Education: bachelor's degree.

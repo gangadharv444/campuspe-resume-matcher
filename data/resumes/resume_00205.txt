@@ -1,0 +1,21 @@
+SUMMARY
+- Data And Machine Learning professional with experience in deep learning / generative AI and XGBoost.
+
+SKILLS
+- deep learning
+- generative AI
+- XGBoost
+- time series
+- Apache Spark
+- PyTorch
+- recommender systems
+- data quality
+- data visualization
+- experiment design
+
+EMPLOYMENT
+- Experience: 9 years across data and machine learning roles.
+Selected work: delivered improvements using generative AI / XGBoost and time series.
+
+QUALIFICATIONS
+- Education: bachelor's degree.

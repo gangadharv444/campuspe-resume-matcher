@@ -1,0 +1,19 @@
+PROFILE
+- Data And Machine Learning professional with experience in model evaluation, data warehousing and machine learning.
+
+CORE SKILLS
+- model evaluation
+- data warehousing
+- machine learning
+- feature engineering
+- data pipelines
+- natural language processing
+- statistics
+- TensorFlow
+
+EXPERIENCE
+- Experience: 15 years across data and machine learning roles.
+Selected work: delivered improvements using data warehousing; machine learning and feature engineering.
+
+EDUCATION
+- Education: bootcamp certificate.

@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in data quality, deep learning and Jupyter.
+
+TECHNICAL TOOLKIT
+data quality | deep learning | Jupyter | pandas | data pipelines | ML | data warehousing | embeddings | TensorFlow | statistics | generative AI | experiment design | PyTorch | hyperparameter tuning | Apache Spark
+
+CAREER HISTORY
+Experience: 19 years across data and machine learning roles.
+Selected work: delivered improvements using deep learning; Jupyter and pandas.
+
+ACADEMIC BACKGROUND
+Education: master's degree.

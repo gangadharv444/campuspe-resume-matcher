@@ -1,0 +1,12 @@
+ABOUT ME
+Devops And Cloud professional with experience in observability; Pulumi and Linux administration.
+
+AREAS OF EXPERTISE
+observability | Pulumi | Linux administration | GitLab CI | AWS | CloudFormation | k8s | Git | site reliability engineering | Docker | GitHub Actions | Google Cloud Platform | Jenkins | Terraform
+
+SELECTED WORK
+Experience: 19 years across DevOps and cloud roles.
+Selected work: delivered improvements using Pulumi, Linux administration and GitLab CI.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

@@ -1,0 +1,35 @@
+PROFILE
+- Devops And Cloud professional with experience in Docker / OpenTelemetry and cloud networking.
+
+CORE SKILLS
+- Docker
+- OpenTelemetry
+- cloud networking
+- Google Cloud Platform
+- Bash scripting
+- secrets management
+- Linux administration
+- GitHub Actions
+- Jenkins
+- site reliability engineering
+- CloudFormation
+- GitLab CI
+- observability
+- Ansible
+- Git
+- Grafana
+- service mesh
+- Microsoft Azure
+- Nginx
+- Terraform
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+EXPERIENCE
+- Experience: 11 years across DevOps and cloud roles.
+Selected work: delivered improvements using OpenTelemetry / cloud networking and Google Cloud Platform.
+
+EDUCATION
+- Education: master's degree.

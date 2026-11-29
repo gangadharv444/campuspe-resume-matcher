@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in Google Cloud Platform / Bash scripting and Microsoft Azure.
+
+TOOLS AND METHODS
+Google Cloud Platform | Bash scripting | Microsoft Azure | observability | identity and access management | Nginx | Pulumi | site reliability engineering | OpenTelemetry | Docker | Linux administration
+
+PROJECT HIGHLIGHTS
+Experience: 3 years across DevOps and cloud roles.
+Selected work: delivered improvements using Bash scripting, Microsoft Azure and observability.
+
+EDUCATION
+Education: doctoral degree.

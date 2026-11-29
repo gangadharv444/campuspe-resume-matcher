@@ -1,0 +1,22 @@
+CAREER OBJECTIVE
+- Data And Machine Learning professional with experience in PyTorch, XGBoost and neural networks.
+
+TOOLS AND METHODS
+- PyTorch
+- XGBoost
+- neural networks
+- causal inference
+- natural language processing
+- data visualization
+- statistics
+- experiment design
+- CV
+- data warehousing
+- Apache Spark
+- TensorFlow
+
+PROJECT HIGHLIGHTS
+- Experience: 6 years across data and machine learning roles.
+
+EDUCATION
+- Education: bachelor's degree.

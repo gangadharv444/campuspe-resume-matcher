@@ -1,0 +1,23 @@
+PROFILE
+- Data And Machine Learning professional with experience in generative AI / NLP and feature engineering.
+
+CORE SKILLS
+- generative AI
+- NLP
+- feature engineering
+- experiment design
+- data quality
+- data pipelines
+- PyTorch
+- neural networks
+- LightGBM
+- MLOps
+- XGBoost
+- model evaluation
+
+EXPERIENCE
+- Experience: 1 years across data and machine learning roles.
+Selected work: delivered improvements using NLP; feature engineering and experiment design.
+
+EDUCATION
+- Education: bachelor's degree.

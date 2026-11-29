@@ -1,0 +1,6 @@
+TECHNICAL TOOLKIT
+- Apache Spark
+- recommender systems
+
+CAREER HISTORY
+- Experience: 8 years across data and machine learning roles.

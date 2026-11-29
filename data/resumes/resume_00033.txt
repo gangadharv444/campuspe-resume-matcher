@@ -1,0 +1,12 @@
+SUMMARY
+Software Development professional with experience in unit testing, C++ and Ruby.
+
+SKILLS
+unit testing, C++, Ruby, Java, Swift, system design, GraphQL, Express.js, Python, microservices, Rust, FastAPI, integration testing
+
+EMPLOYMENT
+Experience: 15 years across software development roles.
+Selected work: delivered improvements using C++ / Ruby and Java.
+
+QUALIFICATIONS
+Education: bachelor's degree.

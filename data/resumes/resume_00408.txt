@@ -1,0 +1,12 @@
+ABOUT ME
+Web And Frontend professional with experience in Storybook, TypeScript and Jest.
+
+AREAS OF EXPERTISE
+Storybook, TypeScript, Jest, HTML, server-side rendering, Svelte, JavaScript, Cypress
+
+SELECTED WORK
+Experience: 4 years across web and frontend roles.
+Selected work: delivered improvements using TypeScript; Jest and HTML.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

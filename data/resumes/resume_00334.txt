@@ -1,0 +1,12 @@
+SUMMARY
+Web And Frontend professional with experience in server-side rendering / React and Cypress.
+
+SKILLS
+server-side rendering | React | Cypress | TypeScript | Remix | responsive design | CSS | Nuxt | JS | Zustand | Redux
+
+EMPLOYMENT
+Experience: 6 years across web and frontend roles.
+Selected work: delivered improvements using React; Cypress and TypeScript.
+
+QUALIFICATIONS
+Education: master's degree.

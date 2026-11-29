@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Transitioning from web and frontend into design; transferable experience includes browser APIs, Jest, Playwright, Redux, Remix, Tailwind CSS, user journey mapping, C.
+
+TOOLS AND METHODS
+browser APIs, Jest, Playwright, Redux, Remix, Tailwind CSS, user journey mapping, Cypress, Webpack, responsive design, layout design
+
+PROJECT HIGHLIGHTS
+Experience: 8 years across design roles.
+Selected work: delivered improvements using Jest / Playwright and Redux.
+
+EDUCATION
+Education: bachelor's degree.

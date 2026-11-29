@@ -1,0 +1,20 @@
+PROFESSIONAL SUMMARY
+- Devops And Cloud professional with experience in Docker; Bash scripting and Argo CD.
+
+TECHNICAL TOOLKIT
+- Docker
+- Bash scripting
+- Argo CD
+- cloud networking
+- identity and access management
+- Pulumi
+- Nginx
+- Kubernetes
+- Helm
+- Google Cloud Platform
+
+CAREER HISTORY
+- Experience: 19 years across DevOps and cloud roles.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

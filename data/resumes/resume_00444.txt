@@ -1,0 +1,12 @@
+CAREER OBJECTIVE
+Transitioning from software development into web and frontend; transferable experience includes API security, integration testing, PHP, Rust, design patterns, Cypress, Swift, unit.
+
+TOOLS AND METHODS
+API security, integration testing, PHP, Rust, design patterns, Cypress, Swift, unit testing, C++, Kotlin, .NET, HTML
+
+PROJECT HIGHLIGHTS
+Experience: 7 years across web and frontend roles.
+Selected work: delivered improvements using integration testing; PHP and Rust.
+
+EDUCATION
+Education: bachelor's degree.

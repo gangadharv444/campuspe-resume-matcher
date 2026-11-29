@@ -1,0 +1,25 @@
+PROFESSIONAL SUMMARY
+- Web And Frontend professional with experience in Redux / web accessibility and Webpack.
+
+TECHNICAL TOOLKIT
+- Redux
+- web accessibility
+- Webpack
+- Vite
+- design systems
+- responsive design
+- Zustand
+- Angular
+- HTML
+- Sass
+- Web Components
+- Cypress
+- React
+- Tailwind CSS
+- web security
+
+CAREER HISTORY
+- Experience: 2 years across web and frontend roles.
+
+ACADEMIC BACKGROUND
+- Education: bachelor's degree.

@@ -1,0 +1,12 @@
+PROFILE
+Devops And Cloud professional with experience in Git; Helm and site reliability engineering.
+
+CORE SKILLS
+Git, Helm, site reliability engineering, Grafana, incident response, Prometheus, identity and access management, Jenkins
+
+EXPERIENCE
+Experience: 1 years across DevOps and cloud roles.
+Selected work: delivered improvements using Helm; site reliability engineering and Grafana.
+
+EDUCATION
+Education: bachelor's degree.

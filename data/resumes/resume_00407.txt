@@ -1,0 +1,12 @@
+SUMMARY
+Web And Frontend professional with experience in Vite; progressive web apps and Svelte.
+
+SKILLS
+Vite | progressive web apps | Svelte | TS | Nuxt | Angular | JS | browser APIs | Webpack | Tailwind CSS | Web Components | Zustand | Redux | frontend performance | web accessibility
+
+EMPLOYMENT
+Experience: 15 years across web and frontend roles.
+Selected work: delivered improvements using progressive web apps, Svelte and TS.
+
+QUALIFICATIONS
+Education: associate degree.

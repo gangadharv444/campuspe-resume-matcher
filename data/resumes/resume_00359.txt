@@ -1,0 +1,24 @@
+PROFILE
+- Web And Frontend professional with experience in Storybook, progressive web apps and Jest.
+
+CORE SKILLS
+- Storybook
+- progressive web apps
+- Jest
+- React
+- Sass
+- Svelte
+- web accessibility
+- Tailwind CSS
+- Angular
+- server-side rendering
+- Nuxt
+- Webpack
+- web security
+
+EXPERIENCE
+- Experience: 1 years across web and frontend roles.
+Selected work: delivered improvements using progressive web apps, Jest and React.
+
+EDUCATION
+- Education: master's degree.

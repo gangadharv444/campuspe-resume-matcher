@@ -1,0 +1,25 @@
+PROFILE
+- Web And Frontend professional with experience in Storybook; CSS and progressive web apps.
+
+CORE SKILLS
+- Storybook
+- CSS
+- progressive web apps
+- Tailwind CSS
+- Sass
+- React
+- Nuxt
+- HTML
+- web security
+- Vite
+- Next.js
+- Cypress
+- Web Components
+- Playwright
+
+EXPERIENCE
+- Experience: 4 years across web and frontend roles.
+Selected work: delivered improvements using CSS; progressive web apps and Tailwind CSS.
+
+EDUCATION
+- Education: bootcamp certificate.

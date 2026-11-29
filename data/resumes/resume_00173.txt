@@ -1,0 +1,12 @@
+PROFESSIONAL SUMMARY
+Data And Machine Learning professional with experience in data warehousing / neural networks and TensorFlow.
+
+TECHNICAL TOOLKIT
+data warehousing | neural networks | TensorFlow | model evaluation | hyperparameter tuning | Jupyter | generative AI | probability | PyTorch
+
+CAREER HISTORY
+Experience: 25 years across data and machine learning roles.
+Selected work: delivered improvements using neural networks, TensorFlow and model evaluation.
+
+ACADEMIC BACKGROUND
+Education: bachelor's degree.

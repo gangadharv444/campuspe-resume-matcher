@@ -1,0 +1,11 @@
+PROFILE
+Devops And Cloud professional with experience in Argo CD / Nginx and Docker.
+
+CORE SKILLS
+Argo CD | Nginx | Docker | CloudFormation | serverless computing | GitLab CI | Bash scripting | Ansible | site reliability engineering | service mesh | DNS management | identity and access management | incident response | observability | Grafana
+
+EXPERIENCE
+Experience: 13 years across DevOps and cloud roles.
+
+EDUCATION
+Education: master's degree.

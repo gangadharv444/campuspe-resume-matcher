@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in secrets management, Prometheus and Linux administration.
+
+TOOLS AND METHODS
+secrets management, Prometheus, Linux administration, Terraform, Grafana, cloud networking, identity and access management, CloudFormation, Git, GitHub Actions, AWS

@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Data And Machine Learning professional with experience in data quality / NumPy and Jupyter.
+
+TOOLS AND METHODS
+data quality | NumPy | Jupyter | causal inference | natural language processing | embeddings | MLOps | experiment design | feature engineering | PyTorch

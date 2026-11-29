@@ -1,0 +1,12 @@
+SUMMARY
+Web And Frontend professional with experience in Tailwind CSS, Redux and Vue.js.
+
+SKILLS
+Tailwind CSS, Redux, Vue.js, javascript, Remix, design systems, Vite, Zustand
+
+EMPLOYMENT
+Experience: 3 years across web and frontend roles.
+Selected work: delivered improvements using Redux; Vue.js and javascript.
+
+QUALIFICATIONS
+Education: associate degree.

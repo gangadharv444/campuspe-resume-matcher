@@ -1,0 +1,23 @@
+PROFILE
+- Web And Frontend professional with experience in Playwright, Web Components and React.
+
+CORE SKILLS
+- Playwright
+- Web Components
+- React
+- CSS
+- Zustand
+- frontend performance
+- Angular
+- Vite
+- Cypress
+- responsive design
+- Tailwind CSS
+- web accessibility
+- Nuxt
+
+EXPERIENCE
+- Experience: 1 years across web and frontend roles.
+
+EDUCATION
+- Education: associate degree.

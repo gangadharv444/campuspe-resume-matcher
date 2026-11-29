@@ -1,0 +1,23 @@
+CAREER OBJECTIVE
+- Software Development professional with experience in microservices; Laravel and FastAPI.
+
+TOOLS AND METHODS
+- microservices
+- Laravel
+- FastAPI
+- Express.js
+- Go
+- Rust
+- PHP
+- C++
+- Ruby on Rails
+- API security
+- REST APIs
+- integration testing
+
+PROJECT HIGHLIGHTS
+- Experience: 5 years across software development roles.
+Selected work: delivered improvements using Laravel / FastAPI and Express.js.
+
+EDUCATION
+- Education: master's degree.

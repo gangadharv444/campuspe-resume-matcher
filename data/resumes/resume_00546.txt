@@ -1,0 +1,30 @@
+PROFILE
+- Transitioning from data and machine learning into DevOps and cloud; transferable experience includes data quality
+- Apache Spark
+- NLP
+- OpenTelemetry
+- generative AI
+- time series
+- feature .
+
+CORE SKILLS
+- data quality
+- Apache Spark
+- NLP
+- OpenTelemetry
+- generative AI
+- time series
+- feature engineering
+- machine learning
+- neural networks
+- scikit-learn
+- Jupyter
+- data warehousing
+- cloud networking
+
+EXPERIENCE
+- Experience: 8 years across DevOps and cloud roles.
+Selected work: delivered improvements using Apache Spark / NLP and OpenTelemetry.
+
+EDUCATION
+- Education: master's degree.

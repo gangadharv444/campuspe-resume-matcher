@@ -1,0 +1,5 @@
+CAREER OBJECTIVE
+Devops And Cloud professional with experience in identity and access management, Nginx and GitLab CI.
+
+TOOLS AND METHODS
+identity and access management, Nginx, GitLab CI, Terraform, Helm, observability, Prometheus, Linux administration

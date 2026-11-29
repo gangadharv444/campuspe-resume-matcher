@@ -1,0 +1,5 @@
+SUMMARY
+Devops And Cloud professional with experience in Helm; Google Cloud Platform and Kubernetes.
+
+SKILLS
+Helm, Google Cloud Platform, Kubernetes, cloud networking, Prometheus, Bash scripting, Pulumi, OpenTelemetry, DNS management, serverless computing, Nginx, service mesh, Jenkins

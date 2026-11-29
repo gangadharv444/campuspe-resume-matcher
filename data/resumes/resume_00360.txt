@@ -1,0 +1,12 @@
+ABOUT ME
+Web And Frontend professional with experience in Jest; Vite and javascript.
+
+AREAS OF EXPERTISE
+Jest, Vite, javascript, responsive design, React, Vue.js, Web Components, HTML, Nuxt, design systems, Tailwind CSS
+
+SELECTED WORK
+Experience: 15 years across web and frontend roles.
+Selected work: delivered improvements using Vite / javascript and responsive design.
+
+EDUCATION & TRAINING
+Education: bachelor's degree.

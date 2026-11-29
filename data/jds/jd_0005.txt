@@ -1,0 +1,7 @@
+Lead Software Development Specialist
+Role family: software development
+Seniority: Lead
+Minimum experience: 0 years.
+Required skills: Elixir / system design / GraphQL and Java.
+Preferred skills: FastAPI and Express.js.
+Education: master's degree.

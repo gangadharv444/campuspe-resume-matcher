@@ -1,0 +1,11 @@
+PROFESSIONAL SUMMARY
+Web And Frontend professional with experience in Webpack, Sass and Storybook.
+
+TECHNICAL TOOLKIT
+Webpack | Sass | Storybook | Web Components | Playwright | Nuxt | Cypress | design systems | Redux | progressive web apps | Svelte
+
+CAREER HISTORY
+Experience: 9 years across web and frontend roles.
+
+ACADEMIC BACKGROUND
+Education: doctoral degree.

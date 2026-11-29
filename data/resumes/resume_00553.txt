@@ -1,0 +1,28 @@
+CAREER OBJECTIVE
+- Devops And Cloud professional with experience in Bash scripting; serverless computing and GitHub Actions.
+
+TOOLS AND METHODS
+- Bash scripting
+- serverless computing
+- GitHub Actions
+- service mesh
+- observability
+- GitLab CI
+- incident response
+- AWS
+- Linux administration
+- secrets management
+- Nginx
+- Ansible
+- OpenTelemetry
+- strategic thinker
+- results-driven
+- fast learner
+- cross-functional
+
+PROJECT HIGHLIGHTS
+- Experience: 9 years across DevOps and cloud roles.
+Selected work: delivered improvements using serverless computing; GitHub Actions and service mesh.
+
+EDUCATION
+- Education: bachelor's degree.
