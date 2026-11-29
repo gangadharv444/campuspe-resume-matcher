@@ -583,7 +583,7 @@ def _read_baseline_metrics(
     path: Path | None,
     model_name: str,
 ) -> tuple[str, dict[str, dict[str, float]]] | None:
-    """Read the pre-fix held-out metrics captured before retraining."""
+    """Read archived v1 held-out metrics for a version comparison."""
     if path is None:
         return None
     if not path.is_file():
@@ -816,10 +816,10 @@ def run_evaluation(
                 f"- Displayed-score Spearman after clipping: "
                 f"**{result['clipped_score_spearman']:.3f}**",
                 f"- Score-band disagreement before clipping: "
-                f"**{result['score_band_disagreement_count']} / {len(split_pairs)} "
+                f"**{result['score_band_disagreement_count']} / {len(result['predicted'])} "
                 f"({result['score_band_disagreement_rate']:.1%})**",
                 f"- Score-band disagreement after clipping: "
-                f"**{result['clipped_score_band_disagreement_count']} / {len(split_pairs)} "
+                f"**{result['clipped_score_band_disagreement_count']} / {len(result['predicted'])} "
                 f"({result['clipped_score_band_disagreement_rate']:.1%})**",
                 f"- Multiclass ROC-AUC (OvR macro): **{result['roc_auc_ovr']:.3f}**",
                 f"- Top-label expected calibration error: **{result['calibration_error']:.3f}**",
@@ -986,7 +986,7 @@ def run_evaluation(
             "The synthetic test set therefore supports neither an unqualified 98% accuracy statement "
             "nor random pair-level splitting as an estimate for unseen-JD performance.",
             "",
-            "## Implemented fixes and before/after measurements",
+            "## Fix diagnostics and archived v1 versus v2",
             "",
             "1. Role-family extraction now prefers the destination in explicit transition text "
             "(`from A into B`) instead of the first family mention.",
@@ -1006,8 +1006,10 @@ def run_evaluation(
     if fix_impact is not None:
         lines.extend(
             [
-                "Held-out model metrics before the fixes use the preserved v1 training log; "
-                "after metrics use the retrained model on the same pair IDs.",
+                "The archived v1 metrics are from `reports/archive_v1/experiment_log.csv`; "
+                "current metrics are from the retrained v2 model. The regular test split changed "
+                "with seniority balancing, so these versions are not directly comparable; "
+                "the unseen-family hold-out remains family-disjoint.",
                 "",
                 _markdown_table(
                     fix_impact.assign(
@@ -1035,13 +1037,13 @@ def run_evaluation(
                     ).rename(
                         columns={
                             "split": "Split",
-                            "before_macro_f1": "Before macro-F1",
-                            "after_macro_f1": "After macro-F1",
-                            "delta_macro_f1": "Delta macro-F1",
-                            "before_balanced_accuracy": "Before balanced accuracy",
-                            "after_balanced_accuracy": "After balanced accuracy",
-                            "before_score_mae": "Before score MAE",
-                            "after_score_mae": "After score MAE",
+                            "before_macro_f1": "v1 macro-F1",
+                            "after_macro_f1": "v2 macro-F1",
+                            "delta_macro_f1": "v2 minus v1 macro-F1",
+                            "before_balanced_accuracy": "v1 balanced accuracy",
+                            "after_balanced_accuracy": "v2 balanced accuracy",
+                            "before_score_mae": "v1 score MAE",
+                            "after_score_mae": "v2 score MAE",
                         }
                     ),
                     floatfmt=".3f",
@@ -1052,8 +1054,8 @@ def run_evaluation(
     else:
         lines.extend(
             [
-                "No baseline experiment log was supplied; rerun with `--baseline-log PATH` to add "
-                "pre-fix model metrics.",
+                "No archived v1 experiment log was supplied; rerun with `--baseline-log PATH` to add "
+                "the v1/v2 comparison table.",
                 "",
             ]
         )
@@ -1083,7 +1085,7 @@ def main() -> None:
     parser.add_argument(
         "--baseline-log",
         type=Path,
-        help="Pre-fix experiment_log.csv to include before/after hold-out metrics.",
+        help="Archived v1 experiment_log.csv for a v1/v2 hold-out comparison.",
     )
     arguments = parser.parse_args()
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")

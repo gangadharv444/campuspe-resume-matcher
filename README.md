@@ -12,12 +12,13 @@ the train and regular test splits. Design and operations are held out as
 unseen job families. See [data/README.md](data/README.md) for generation,
 labeling, data-quality checks, and limitations.
 
-The selected Random Forest achieved grouped-CV macro-F1 of 0.899, regular-test
-macro-F1 of 0.881, and unseen-family macro-F1 of 0.880. Its measured regular
-test accuracy was 0.880, not 98%; the evaluation details and sanity checks are
-in [reports/evaluation.md](reports/evaluation.md) and
-[reports/sanity_checks.md](reports/sanity_checks.md). These numbers measure
-agreement with synthetic labels only.
+The selected LightGBM achieved grouped-CV macro-F1 of 0.899, regular-test
+macro-F1 of 0.911, and unseen-family macro-F1 of 0.884. Its measured regular
+test accuracy was 0.910, not 98%. The regular test split changed with the
+seniority-balancing fix, so comparison with the archived v1 test result is not
+direct. These metrics measure agreement with synthetic labels only; see
+[reports/evaluation.md](reports/evaluation.md) and
+[reports/sanity_checks.md](reports/sanity_checks.md).
 
 ## Setup and run
 
@@ -72,10 +73,10 @@ included in-progress Data Analyst example and the local trained model:
 
 ```json
 {
-  "score": 76,
-  "raw_score": 76.06553871847349,
+  "score": 78,
+  "raw_score": 78.41710712675707,
   "suitability": "Suitable",
-  "confidence": 0.9031157824379936,
+  "confidence": 0.9897893736758989,
   "matched_skills": [
     "Python",
     "SQL",
@@ -95,7 +96,7 @@ included in-progress Data Analyst example and the local trained model:
     "status": "meets",
     "note": "The job description accepts candidates currently pursuing the degree."
   },
-  "explanation": "The strongest tree-model signals were mandatory-skill coverage was 100% (supports this rating); related-skill coverage was 100% (supports this rating); Matched 3 of 3 recognised mandatory skills (supports this rating).",
+  "explanation": "The strongest tree-model signals were Matched 3 of 3 recognised mandatory skills; mandatory-skill coverage was 100% (supports this rating); resume/JD text similarity was 39% (supports this rating); weighted skill overlap was 1.00 (supports this rating).",
   "warnings": [],
   "reliable": true,
   "reliability_notes": []
@@ -180,6 +181,7 @@ mitigations, is in [reports/critical_thinking.md](reports/critical_thinking.md).
 | Tests | [Data generation](tests/test_data_generation.py), [EDA](tests/test_eda.py), [preprocessing and features](tests/test_preprocess_features.py), [training](tests/test_train.py), [sanity checks](tests/test_sanity_checks.py), [evaluation](tests/test_evaluate.py), [prediction](tests/test_predict.py) |
 | Reports | [EDA findings](reports/eda_findings.md), [feature reference](reports/feature_list.md), [experiment log](reports/experiment_log.csv), [model comparison](reports/model_comparison.md), [sanity checks](reports/sanity_checks.md), [evaluation](reports/evaluation.md), [critical thinking](reports/critical_thinking.md) |
 | Archived v1 reports | [v1 experiment log](reports/archive_v1/experiment_log.csv), [v1 model comparison](reports/archive_v1/model_comparison.md), [v1 evaluation](reports/archive_v1/evaluation.md) |
+| Archived v2 pre-retrain log | [v2 experiment log](reports/archive_v2/experiment_log.csv) |
 | EDA figures | [Class balance](reports/figures/class_balance.png), [Score by family](reports/figures/score_by_job_family.png), [Feature-label correlations](reports/figures/feature_label_correlations.png), [Mandatory coverage](reports/figures/mandatory_coverage_by_label.png), [TF-IDF and stuffing](reports/figures/tfidf_keyword_stuffing.png), [Missing experience](reports/figures/missing_experience_by_label.png), [Anomalies and outliers](reports/figures/anomalies_outliers.png), [Family composition](reports/figures/family_class_composition.png) |
 | Evaluation figures | [Calibration](reports/figures/evaluation_calibration.png), [Learning curve](reports/figures/evaluation_learning_curve.png) |
 

@@ -11,7 +11,6 @@ import joblib
 import numpy as np
 import pandas as pd
 from sklearn.base import clone
-from sklearn.ensemble import RandomForestClassifier
 from sklearn.inspection import permutation_importance
 from sklearn.metrics import (
     confusion_matrix,
@@ -30,6 +29,7 @@ from src.train import (
     SavedMatcher,
     _aligned_probabilities,
     _markdown_table,
+    _model_specs,
     _pipeline,
 )
 
@@ -210,6 +210,12 @@ def _label_shuffle_check(
     return scores
 
 
+def _random_forest_estimator() -> Pipeline:
+    """Keep the label-shuffle diagnostic tied to Random Forest, not model selection."""
+    classifier, _, scale = _model_specs()["Random Forest"]
+    return _pipeline(classifier, scale=scale)
+
+
 def _final_test_metrics(
     matcher: SavedMatcher,
     test: pd.DataFrame,
@@ -302,12 +308,11 @@ def run_sanity_checks(
         random_splits,
     )
 
-    if not isinstance(final_estimator.named_steps["classifier"], RandomForestClassifier):
-        raise ValueError(
-            "The saved final model is not Random Forest; retrain with the current model-selection "
-            "results before running the Random Forest label-shuffle check."
-        )
-    shuffled_scores = _label_shuffle_check(final_estimator, enriched_train, group_splits)
+    shuffled_scores = _label_shuffle_check(
+        _random_forest_estimator(),
+        enriched_train,
+        group_splits,
+    )
 
     per_class, confusion, confused_pair = _final_test_metrics(matcher, enriched_test)
     top_features = (

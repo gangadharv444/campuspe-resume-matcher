@@ -1,6 +1,8 @@
 import numpy as np
 
-from src.sanity_checks import _top_confused_pair
+from sklearn.ensemble import RandomForestClassifier
+
+from src.sanity_checks import _random_forest_estimator, _top_confused_pair
 
 
 def test_top_confused_pair_combines_both_directions():
@@ -19,3 +21,9 @@ def test_top_confused_pair_combines_both_directions():
         2,
         12,
     )
+
+
+def test_label_shuffle_estimator_remains_random_forest():
+    estimator = _random_forest_estimator()
+
+    assert isinstance(estimator.named_steps["classifier"], RandomForestClassifier)
