@@ -79,9 +79,26 @@ _MIN_YEARS = re.compile(
 )
 _DEGREE_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
     ("phd", re.compile(r"\b(?:ph\.?\s*d\.?|doctor(?:al|ate)(?:\s+degree)?)\b", re.IGNORECASE)),
-    ("master", re.compile(r"\b(?:master(?:'s)?|M\.?\s*S\.?|M\.?\s*A\.?|MBA|MSc|MEng)(?:\s+degree)?\b", re.IGNORECASE)),
-    ("bachelor", re.compile(r"\b(?:bachelor(?:'s)?|B\.?\s*S\.?|B\.?\s*A\.?|BSc|BEng)(?:\s+degree)?\b", re.IGNORECASE)),
-    ("diploma", re.compile(r"\b(?:diploma|associate(?:'s)?\s+degree|bootcamp certificate|certificate program)\b", re.IGNORECASE)),
+    ("master", re.compile(
+        r"\b(?:master(?:'s)?|M\.?\s*S\.?|M\.?\s*A\.?|M\.?\s*Tech\.?|M\.?\s*E\.?|"
+        r"MCA|M\.?\s*Sc\.?|MBA|M\.?\s*Com\.?|MEng)(?:\s+degree)?\b",
+        re.IGNORECASE,
+    )),
+    ("bachelor", re.compile(
+        r"\b(?:bachelor(?:'s)?|B\.?\s*S\.?|B\.?\s*A\.?|B\.?\s*Tech\.?|B\.?\s*E\.?|"
+        r"BCA|B\.?\s*Sc\.?|B\.?\s*Com\.?|BBA|BEng)(?:\s+degree)?\b",
+        re.IGNORECASE,
+    )),
+    ("diploma", re.compile(
+        r"\b(?:diploma|polytechnic|associate(?:'s)?\s+degree|"
+        r"bootcamp certificate|certificate program)\b",
+        re.IGNORECASE,
+    )),
+)
+_IN_PROGRESS_EDUCATION = re.compile(
+    r"\b(?:pursuing|final[- ]year|currently studying|currently enrolled|"
+    r"in progress|expected(?:\s+to graduate|\s+graduation)?|graduating)\b",
+    re.IGNORECASE,
 )
 _NO_DEGREE = re.compile(
     r"\b(?:no degree(?: required)?|no formal (?:education|degree)|"
@@ -341,15 +358,31 @@ def extract_years_of_experience(text: str | None) -> tuple[float | None, bool]:
 
 def extract_education_level(text: str | None) -> tuple[str | None, bool]:
     """Return the highest stated education level without treating silence as none."""
+    level, not_stated, _ = extract_education_details(text)
+    return level, not_stated
+
+
+def extract_education_details(text: str | None) -> tuple[str | None, bool, bool]:
+    """Keep degree level and study progress separate for fair qualification checks."""
     cleaned = clean_text(text)
     if not cleaned:
-        return None, True
-    if _NO_DEGREE.search(cleaned):
-        return "none", False
-    for level, pattern in _DEGREE_PATTERNS:
-        if pattern.search(cleaned):
-            return level, False
-    return None, True
+        return None, True, False
+
+    education_text = split_resume_sections(cleaned)["education"] or cleaned
+    if _NO_DEGREE.search(education_text):
+        return "none", False, False
+    level = next(
+        (name for name, pattern in _DEGREE_PATTERNS if pattern.search(education_text)),
+        None,
+    )
+    if level is None:
+        return None, True, False
+
+    in_progress = bool(_IN_PROGRESS_EDUCATION.search(education_text))
+    if not in_progress:
+        years = [int(year) for year in re.findall(r"\b20\d{2}\b", education_text)]
+        in_progress = any(year >= date.today().year for year in years)
+    return level, False, in_progress
 
 
 def extract_role_family(text: str | None) -> tuple[str | None, bool]:
@@ -465,16 +498,34 @@ def _minimum_experience(text: str) -> tuple[float | None, bool]:
 
 def _required_degree(text: str) -> tuple[str | None, bool]:
     """Ignore preferred degrees and retain explicit no-degree requirements."""
-    fragments = re.split(r"[\n.!?;]+", clean_text(text))
+    fragments = re.split(
+        r"[\n!?;]+|(?<=[a-z0-9])\.(?=\s+[A-Z])",
+        clean_text(text),
+    )
+    requirements_heading = False
     found_required_context = False
-    for fragment in fragments:
-        if not re.search(r"\b(?:degree|education|academic)\b", fragment, re.IGNORECASE):
+    for raw_fragment in fragments:
+        fragment = _BULLET.sub("", raw_fragment).strip()
+        if not fragment:
             continue
+        normalized = re.sub(r"[^a-z0-9]+", " ", fragment.casefold()).strip()
+        if re.fullmatch(r"(?:minimum )?(?:requirements?|qualifications?)", normalized):
+            requirements_heading = True
+            continue
+        if re.match(r"(?:preferred|nice to have|bonus)\b", fragment, re.IGNORECASE):
+            requirements_heading = False
+            continue
+
+        degree_mentioned = any(pattern.search(fragment) for _, pattern in _DEGREE_PATTERNS)
         if _PREFERRED_MARKER.search(fragment):
             continue
+        has_bullet = bool(_BULLET.match(raw_fragment))
         has_requirement = bool(
             re.search(r"\b(?:required|must|minimum|requirement)\b", fragment, re.IGNORECASE)
-            or re.match(r"\s*education\s*:", fragment, re.IGNORECASE)
+            or re.match(r"education\s*:", fragment, re.IGNORECASE)
+            or (has_bullet and degree_mentioned)
+            or (requirements_heading and degree_mentioned)
+            or (_IN_PROGRESS_EDUCATION.search(fragment) and degree_mentioned)
         )
         if not has_requirement:
             continue

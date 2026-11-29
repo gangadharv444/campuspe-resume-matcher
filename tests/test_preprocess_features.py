@@ -11,6 +11,7 @@ import pandas as pd
 from src.features import PairFeatureBuilder
 from src.preprocess import (
     clean_text,
+    extract_education_details,
     extract_education_level,
     extract_pdf_text,
     extract_role_family,
@@ -54,6 +55,59 @@ class PreprocessingTests(unittest.TestCase):
         self.assertEqual(extract_education_level("Master's degree"), ("master", False))
         self.assertEqual(extract_education_level("No formal education"), ("none", False))
         self.assertEqual(extract_education_level(""), (None, True))
+
+    def test_degree_abbreviations_map_to_their_education_levels(self) -> None:
+        degree_cases = (
+            ("B.Tech in Computer Science", "bachelor"),
+            ("B.E. in Engineering", "bachelor"),
+            ("BE in Engineering", "bachelor"),
+            ("B.Sc in Statistics", "bachelor"),
+            ("BCA", "bachelor"),
+            ("B.Com", "bachelor"),
+            ("BBA", "bachelor"),
+            ("M.Tech in Engineering", "master"),
+            ("M.E. in Engineering", "master"),
+            ("MCA", "master"),
+            ("M.Sc in Statistics", "master"),
+            ("MBA", "master"),
+            ("M.Com", "master"),
+            ("PhD in Computer Science", "phd"),
+            ("Diploma in Design", "diploma"),
+            ("Polytechnic diploma", "diploma"),
+        )
+        for statement, expected in degree_cases:
+            with self.subTest(statement=statement):
+                self.assertEqual(extract_education_level(statement), (expected, False))
+
+    def test_degree_progress_and_jd_pursuit_requirement(self) -> None:
+        self.assertEqual(
+            extract_education_details("B.Tech in Computer Science, 2027"),
+            ("bachelor", False, True),
+        )
+        self.assertEqual(
+            extract_education_details(
+                "EDUCATION\nCurrently pursuing a Bachelor's degree in Computer Science"
+            ),
+            ("bachelor", False, True),
+        )
+        self.assertEqual(
+            parse_job_description(
+                "Currently pursuing a Bachelor's degree in Computer Science or related field"
+            ).required_degree,
+            "bachelor",
+        )
+
+    def test_required_degree_accepts_bullets_and_qualification_headings(self) -> None:
+        self.assertEqual(
+            parse_job_description("- Bachelor's degree in Computer Science").required_degree,
+            "bachelor",
+        )
+        self.assertEqual(
+            parse_job_description(
+                "Qualifications:\n- B.Tech in Computer Science"
+            ).required_degree,
+            "bachelor",
+        )
 
     def test_role_family_uses_transition_destination(self) -> None:
         self.assertEqual(
