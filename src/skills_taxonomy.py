@@ -170,6 +170,102 @@ SKILL_TAXONOMY: dict[str, dict[str, tuple[str, ...]]] = {
 }
 
 
+# Extractor-only additions keep generated example vocabularies stable.
+EXTENDED_SKILLS: dict[str, tuple[str, ...]] = {
+    "data and machine learning": (
+        "SQL", "MySQL", "PostgreSQL", "SQLite", "Microsoft SQL Server",
+        "Oracle Database", "MongoDB", "Redis", "Tableau", "Power BI", "Excel",
+        "Matplotlib", "Seaborn", "SciPy", "statsmodels", "A/B testing", "ETL",
+        "ELT", "Hadoop", "Apache Kafka", "Databricks", "dbt", "Looker",
+        "data modeling", "data cleaning", "exploratory data analysis",
+        "business intelligence", "data validation", "data storytelling",
+        "data engineering", "data governance", "data cataloging",
+        "data integration", "data wrangling", "data mining", "data analysis",
+        "predictive analytics", "descriptive analytics", "dashboard development",
+        "Excel pivot tables", "Power Query", "DAX", "spreadsheet modeling",
+        "forecasting", "time series analysis", "statistical analysis",
+        "cohort analysis", "customer analytics", "database querying",
+        "business analytics",
+    ),
+    "software development": (
+        "object-oriented programming", "data structures", "algorithms",
+        "data structures and algorithms", "debugging", "code review",
+        "software testing", "backend development", "API development",
+        "authentication", "authorization", "OAuth", "JWT", "message queues",
+        "event-driven architecture", "code quality", "refactoring",
+        "package management", "software architecture", "distributed computing",
+        "multithreading", "memory management", "compilers", "scripting",
+        "application development", "secure coding", "continuous integration",
+        "continuous delivery", "build automation", "release management",
+    ),
+    "web and frontend": (
+        "Node.js", "web development", "frontend development",
+        "backend web development", "DOM", "Web APIs", "accessibility",
+        "HTML5", "CSS3", "Bootstrap", "jQuery", "Astro", "Gatsby", "npm",
+        "pnpm", "Yarn", "WebSockets", "UI development", "responsive UI",
+        "browser compatibility", "web performance", "web application testing",
+    ),
+    "DevOps and cloud": (
+        "CI/CD", "Azure DevOps", "AWS Lambda", "Amazon EC2", "Amazon S3",
+        "IAM", "cloud architecture", "cloud security", "cloud migration",
+        "containerization", "configuration management", "infrastructure as code",
+        "load balancing", "virtualization", "networking", "network security",
+        "Linux", "Windows Server", "GitOps", "Kubernetes deployment",
+        "Helm charts", "feature flags", "log management", "backup and recovery",
+        "disaster recovery", "cloud cost optimization", "platform operations",
+    ),
+    "marketing": (
+        "Google Tag Manager", "PPC", "paid search", "brand marketing",
+        "content strategy", "social advertising", "email campaigns",
+        "marketing strategy", "market segmentation", "lead nurturing",
+        "campaign analytics", "influencer relations", "conversion tracking",
+        "customer journey", "CRM marketing", "public relations",
+        "product marketing", "competitive analysis", "marketing research",
+        "web analytics",
+    ),
+    "finance and accounting": (
+        "bookkeeping", "payroll", "bank reconciliation", "financial statements",
+        "financial planning", "corporate finance", "investment analysis",
+        "audit planning", "taxation", "tax compliance",
+        "budgeting and forecasting", "financial controls", "cost analysis",
+        "cash management", "financial risk analysis", "accounting software",
+        "SAP", "Oracle Financials", "financial operations", "internal audit",
+    ),
+    "human resources": (
+        "HR management", "HR analytics", "talent management",
+        "employee training", "training and development", "employee retention",
+        "labor relations", "compensation and benefits", "HR data analysis",
+        "workforce analytics", "diversity and inclusion",
+        "employee performance", "HR administration", "people management",
+        "recruiting coordination", "employee records management",
+    ),
+    "sales": (
+        "business development", "inside sales", "field sales", "sales strategy",
+        "sales analysis", "sales pipeline", "customer relationship management",
+        "sales presentations", "negotiation", "account executive",
+        "customer onboarding", "customer service", "Salesforce",
+        "sales performance", "cold calling", "sales outreach",
+        "sales account planning", "customer acquisition",
+    ),
+    "design": (
+        "visual design", "graphic design", "user experience design", "UX design",
+        "user interface design", "usability research", "design thinking",
+        "Adobe Creative Cloud", "animation software", "information design",
+        "illustration", "visual communication", "design research",
+        "creative direction", "digital design", "visual hierarchy",
+    ),
+    "operations": (
+        "operations management", "operations research", "business analysis",
+        "business process optimization", "project coordination",
+        "vendor relations", "warehouse management", "demand forecasting",
+        "quality control", "health and safety", "compliance auditing",
+        "resource planning", "service operations", "procurement planning",
+        "process automation", "business continuity planning",
+        "operational excellence", "work instructions",
+    ),
+}
+
+
 ALIASES: dict[str, str] = {
     "js": "JavaScript",
     "javascript": "JavaScript",
@@ -206,6 +302,32 @@ ALIASES: dict[str, str] = {
     "ux": "UX research",
     "ui": "UI design",
     "terraform": "Terraform",
+}
+
+EXTENDED_ALIASES: dict[str, str] = {
+    "postgres": "PostgreSQL",
+    "postgresql": "PostgreSQL",
+    "mssql": "Microsoft SQL Server",
+    "sql server": "Microsoft SQL Server",
+    "powerbi": "Power BI",
+    "power-bi": "Power BI",
+    "nodejs": "Node.js",
+    "node js": "Node.js",
+    "oop": "object-oriented programming",
+    "dsa": "data structures and algorithms",
+    "ab testing": "A/B testing",
+    "a b testing": "A/B testing",
+    "eda": "exploratory data analysis",
+    "bi": "business intelligence",
+    "ci cd": "CI/CD",
+    "cicd": "CI/CD",
+    "iac": "infrastructure as code",
+    "ec2": "Amazon EC2",
+    "s3": "Amazon S3",
+    "gtm": "Google Tag Manager",
+    "ppc advertising": "PPC",
+    "ux design": "user experience design",
+    "ui design": "user interface design",
 }
 
 

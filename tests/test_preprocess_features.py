@@ -43,6 +43,21 @@ class PreprocessingTests(unittest.TestCase):
             {"market research", "supply chain management"},
         )
 
+    def test_extractor_only_vocabulary_and_aliases(self) -> None:
+        cases = (
+            ("SQL", {"SQL"}),
+            ("Power BI", {"Power BI"}),
+            ("Node.js", {"Node.js"}),
+            ("C++", {"C++"}),
+            ("scikit-learn", {"scikit-learn"}),
+            ("postgres", {"PostgreSQL"}),
+            ("PowerBI", {"Power BI"}),
+            ("NodeJS", {"Node.js"}),
+        )
+        for text, expected in cases:
+            with self.subTest(text=text):
+                self.assertEqual(extract_skills(text)[0], expected)
+
     def test_years_and_education_keep_missing_distinct_from_none(self) -> None:
         self.assertEqual(extract_years_of_experience("5 years of experience"), (5.0, False))
         self.assertEqual(

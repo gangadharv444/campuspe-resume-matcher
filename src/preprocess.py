@@ -15,6 +15,8 @@ from typing import TypeAlias
 
 from src.skills_taxonomy import (
     ALIASES,
+    EXTENDED_ALIASES,
+    EXTENDED_SKILLS,
     SKILL_TAXONOMY,
 )
 
@@ -178,7 +180,20 @@ def _skill_variants() -> dict[str, str]:
         for skill in skills
     }
     variants.update(
+        {
+            _normalize_match_text(skill): skill
+            for skills in EXTENDED_SKILLS.values()
+            for skill in skills
+        }
+    )
+    variants.update(
         {_normalize_match_text(alias): canonical for alias, canonical in ALIASES.items()}
+    )
+    variants.update(
+        {
+            _normalize_match_text(alias): canonical
+            for alias, canonical in EXTENDED_ALIASES.items()
+        }
     )
     return variants
 
@@ -189,7 +204,8 @@ _SKILL_VARIANTS = _skill_variants()
 def _compile_skill_pattern(variant: str, canonical: str) -> tuple[str, str, re.Pattern[str]]:
     """Prevent short aliases from matching dotted suffixes such as Express.js."""
     left_boundary = r"(?<![a-z0-9.])" if variant in {"js", "ts"} else r"(?<![a-z0-9])"
-    pattern = re.compile(rf"{left_boundary}{re.escape(variant)}(?![a-z0-9])", re.IGNORECASE)
+    pattern_text = r"[\s./_-]+".join(re.escape(part) for part in variant.split())
+    pattern = re.compile(rf"{left_boundary}{pattern_text}(?![a-z0-9])", re.IGNORECASE)
     return variant, canonical, pattern
 
 
