@@ -4,6 +4,7 @@ import numpy as np
 import pandas as pd
 
 from src.train import (
+    FEATURE_GROUPS,
     LABELS,
     MulticlassPlattCalibrator,
     PairFeatureTransformer,
@@ -51,6 +52,26 @@ def test_pair_feature_transformer_fits_tfidf_on_training_rows_only():
     assert "unseenframework" not in transformer.builder_._vectorizer.vocabulary_
     assert transformed.shape[0] == 1
     assert transformed.shape[1] > 0
+
+
+def test_open_vocabulary_features_have_a_dedicated_ablation_group():
+    training = pd.DataFrame(
+        {
+            "resume_text": ["Built dashboards in Looker Studio."],
+            "jd_text": ["Requirements: Looker Studio experience."],
+            "split": ["train"],
+        }
+    )
+    complete = PairFeatureTransformer().fit(training)
+    ablated = PairFeatureTransformer(drop_groups=("open_vocab_skills",)).fit(training)
+
+    assert {
+        "open_mandatory_coverage",
+        "open_preferred_coverage",
+        "open_term_count",
+        "open_terms_missing",
+    }.issubset(FEATURE_GROUPS["open_vocab_skills"])
+    assert ablated.transform(training).shape[1] < complete.transform(training).shape[1]
 
 
 def test_outer_group_folds_never_split_a_job_description():

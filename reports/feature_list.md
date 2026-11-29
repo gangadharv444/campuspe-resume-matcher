@@ -31,6 +31,9 @@ produce a zero match.
 | Skill overlap | `skill_jaccard` | Jaccard similarity between resume skills and the union of stated mandatory and preferred skills. |
 | Skill overlap | `weighted_skill_overlap` | Required-skill coverage weighted by the inverse square root of the skill's taxonomy-category size. |
 | Skill overlap | `related_skill_coverage` | Mandatory coverage where an exact match scores 1 and a skill in a curated related group scores 0.5. |
+| Open-vocabulary skills | `open_mandatory_coverage`, `open_preferred_coverage` | Coverage of stated requirement terms outside the skill vocabulary, matched by normalized literal text or high-confidence fuzzy matching. |
+| Open-vocabulary skills | `open_term_count`, `open_terms_missing` | Number of distinct outside-vocabulary requirements and the number not found in the resume; these are unverified evidence, not confirmed skill mismatches. |
+| Open-vocabulary skills | `open_terms_not_stated`, `open_mandatory_not_stated`, `open_preferred_not_stated` | Flags for missing open-vocabulary criteria; associated coverage/count features remain NaN when the corresponding open terms are absent. |
 | Text similarity | `tfidf_cosine` | Cosine similarity for resume and JD TF-IDF vectors. Vectorizer vocabulary and IDF are fitted on training-fold documents only. |
 | Text similarity | `embedding_text_cosine` | Cosine similarity of cached all-MiniLM-L6-v2 embeddings for full resume and JD text. |
 | Text similarity | `embedding_skills_cosine` | Embedding cosine between the resume skills section (or extracted skills when no section exists) and parsed requirements. |

@@ -67,6 +67,15 @@ FEATURE_GROUPS: dict[str, tuple[str, ...]] = {
         "weighted_skill_overlap",
         "related_skill_coverage",
     ),
+    "open_vocab_skills": (
+        "open_mandatory_coverage",
+        "open_preferred_coverage",
+        "open_term_count",
+        "open_terms_missing",
+        "open_terms_not_stated",
+        "open_mandatory_not_stated",
+        "open_preferred_not_stated",
+    ),
     "text_similarity": ("tfidf_cosine",),
     "experience": (
         "experience_gap",
@@ -138,6 +147,15 @@ class PairFeatureTransformer(BaseEstimator, TransformerMixin):
             for column in FEATURE_GROUPS[group]
         }
         features = features.drop(columns=[column for column in removed if column in features], errors="ignore")
+        expected_columns = self.get_feature_names_out()
+        if expected_columns is not None:
+            missing_columns = set(expected_columns) - set(features.columns)
+            if missing_columns:
+                raise ValueError(
+                    "Pair features are missing fitted columns: "
+                    f"{sorted(missing_columns)}."
+                )
+            features = features.reindex(columns=expected_columns)
         if features.empty or features.shape[1] == 0:
             raise ValueError("At least one feature must remain after ablation.")
         transformed = features.to_numpy(dtype=float)

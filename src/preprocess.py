@@ -113,7 +113,7 @@ _PREFERRED_MARKER = re.compile(
     re.IGNORECASE,
 )
 _MANDATORY_MARKER = re.compile(
-    r"\b(?:required|must(?:[- ]have)?|mandatory|core requirements?|"
+    r"\b(?:require(?:s|d|ment|ments)?|must(?:[- ]have)?|mandatory|core requirements?|"
     r"minimum requirements?|minimum qualifications?|requirements?|demonstrate)\b",
     re.IGNORECASE,
 )
@@ -554,6 +554,21 @@ def _required_degree(text: str) -> tuple[str | None, bool]:
     return None, not found_required_context
 
 
+def _exclude_skills_inside_open_terms(skills: SkillSet, fragment: str) -> SkillSet:
+    """Avoid treating a known word inside an unknown compound requirement as its match."""
+    open_terms = _open_terms_from_fragment(fragment)
+    return {
+        skill
+        for skill in skills
+        if not any(
+            _normalize_match_text(skill) != _normalize_match_text(term)
+            and f" {_normalize_match_text(skill)} "
+            in f" {_normalize_match_text(term)} "
+            for term in open_terms
+        )
+    }
+
+
 def _jd_skill_sets(text: str) -> tuple[SkillSet, bool, SkillSet, bool]:
     """Separate skill evidence by requirement language instead of position alone."""
     mandatory: SkillSet = set()
@@ -586,19 +601,178 @@ def _jd_skill_sets(text: str) -> tuple[SkillSet, bool, SkillSet, bool]:
             preferred_marked = True
             context = None
             skills, _ = extract_skills(fragment)
-            preferred.update(skills)
+            preferred.update(_exclude_skills_inside_open_terms(skills, fragment))
         elif explicit_mandatory or _NO_SKILLS.search(fragment):
             mandatory_marked = True
             context = None
             skills, _ = extract_skills(fragment)
-            mandatory.update(skills)
+            mandatory.update(_exclude_skills_inside_open_terms(skills, fragment))
         elif context:
             skills, _ = extract_skills(fragment)
+            skills = _exclude_skills_inside_open_terms(skills, fragment)
             if context == "mandatory":
                 mandatory.update(skills)
             else:
                 preferred.update(skills)
     return mandatory, not mandatory_marked, preferred, not preferred_marked
+
+
+_OPEN_TERM_STOPWORDS = {
+    "a", "an", "and", "are", "as", "at", "be", "been", "bachelor", "bachelors",
+    "by", "candidate", "communication", "degree", "education", "excellent",
+    "experience", "familiarity", "for", "good", "have", "in", "is", "it",
+    "knowledge", "management", "master", "masters", "must", "of",
+    "on", "or", "phd", "plus", "preferred", "proficiency", "qualification",
+    "qualifications", "requirement", "requirements", "required", "skills",
+    "strong", "team", "the", "to", "with", "work", "year", "years", "ability",
+}
+_OPEN_TERM_FILLERS = (
+    r"proficiency\s+in",
+    r"experience\s+(?:with|in)",
+    r"knowledge\s+of",
+    r"familiarity\s+with",
+    r"hands?[- ]on(?:\s+experience)?(?:\s+with)?",
+    r"currently\s+pursuing",
+    r"we\s+require",
+    r"must\s+have",
+    r"proficient\s+in",
+    r"requirements?(?:\s+include)?",
+    r"required(?:\s+skills?)?",
+    r"preferred(?:\s+skills?)?",
+    r"strong",
+    r"currently\s+studying",
+)
+
+
+def _open_terms_from_fragment(fragment: str) -> set[str]:
+    """Keep unknown requirement phrases concise enough for literal and fuzzy matching."""
+    terms: set[str] = set()
+    pieces = re.split(r",|;|&|/|\b(?:and/or|and|or)\b", fragment, flags=re.IGNORECASE)
+    for piece in pieces:
+        candidate = piece.strip(" :.-")
+        for filler in _OPEN_TERM_FILLERS:
+            candidate = re.sub(
+                rf"^\s*{filler}\b\s*",
+                "",
+                candidate,
+                flags=re.IGNORECASE,
+            )
+        candidate = re.sub(
+            r"\s+(?:is\s+)?(?:required|mandatory|preferred|desired|"
+            r"must(?:\s+be)?(?:\s+used)?|should(?:\s+be)?(?:\s+used)?)\b.*$",
+            "",
+            candidate,
+            flags=re.IGNORECASE,
+        )
+        words = [
+            word.casefold()
+            for word in re.findall(r"[a-z0-9+#]+", candidate, re.IGNORECASE)
+            if word.casefold() not in _OPEN_TERM_STOPWORDS
+        ]
+        if not 1 <= len(words) <= 3:
+            continue
+        normalized_term = " ".join(words)
+        if normalized_term in _SKILL_VARIANTS:
+            continue
+        terms.add(" ".join(word.capitalize() for word in words))
+    return terms
+
+
+def _jd_open_terms(text: str) -> tuple[SkillSet, SkillSet]:
+    """Extract unknown terms only from stated mandatory or preferred criteria."""
+    mandatory: SkillSet = set()
+    preferred: SkillSet = set()
+    context: str | None = None
+    heading_types = {
+        "must have": "mandatory",
+        "must haves": "mandatory",
+        "required": "mandatory",
+        "requirements": "mandatory",
+        "requirement": "mandatory",
+        "required skills": "mandatory",
+        "required qualifications": "mandatory",
+        "qualifications": "mandatory",
+        "minimum qualifications": "mandatory",
+        "mandatory skills": "mandatory",
+        "preferred": "preferred",
+        "preferred skills": "preferred",
+        "nice to have": "preferred",
+        "bonus skills": "preferred",
+    }
+    fragments = re.split(r"\n+|(?<=[.!?])\s+", clean_text(text))
+    for raw_fragment in fragments:
+        is_bullet = bool(_BULLET.match(raw_fragment))
+        fragment = _BULLET.sub("", raw_fragment).strip()
+        if not fragment:
+            continue
+        label, separator, remainder = fragment.partition(":")
+        normalized_label = re.sub(r"[^a-z0-9]+", " ", label.casefold()).strip()
+        if normalized_label in heading_types:
+            context = heading_types[normalized_label]
+            fragment = remainder.strip() if separator else ""
+            if not fragment:
+                continue
+        normalized = re.sub(r"[^a-z0-9]+", " ", fragment.casefold()).strip()
+        if normalized in heading_types:
+            context = heading_types[normalized]
+            continue
+
+        if _PREFERRED_MARKER.search(fragment):
+            requirement_type = "preferred"
+            context = None
+        elif _MANDATORY_MARKER.search(fragment):
+            requirement_type = "mandatory"
+            context = None
+        elif is_bullet and context:
+            requirement_type = context
+        elif context:
+            requirement_type = context
+        else:
+            continue
+        terms = _open_terms_from_fragment(fragment)
+        if requirement_type == "mandatory":
+            mandatory.update(terms)
+        else:
+            preferred.update(terms)
+    return mandatory, preferred
+
+
+def match_open_terms(resume_text: str | None, terms: set[str] | frozenset[str]) -> SkillSet:
+    """Match open-vocabulary terms without converting an unstated skill into a hard mismatch."""
+    if not resume_text or not terms:
+        return set()
+    normalized_resume = _normalize_match_text(clean_text(resume_text))
+    resume_words = normalized_resume.split()
+    resume_phrases = {
+        " ".join(resume_words[start : start + size])
+        for size in range(1, min(3, len(resume_words)) + 1)
+        for start in range(len(resume_words) - size + 1)
+    }
+    matched: SkillSet = set()
+    fuzzy_terms: list[tuple[str, str]] = []
+    for term in terms:
+        normalized_term = _normalize_match_text(term)
+        if re.search(
+            rf"(?<![a-z0-9]){re.escape(normalized_term)}(?![a-z0-9])",
+            normalized_resume,
+        ):
+            matched.add(term)
+        elif len(normalized_term) >= 5:
+            fuzzy_terms.append((term, normalized_term))
+    if fuzzy_terms and resume_phrases:
+        try:
+            from rapidfuzz import fuzz
+        except ImportError as error:
+            raise RuntimeError(
+                "Open-vocabulary matching requires rapidfuzz; install requirements.txt."
+            ) from error
+        for term, normalized_term in fuzzy_terms:
+            if any(
+                fuzz.ratio(normalized_term, phrase) >= 92
+                for phrase in resume_phrases
+            ):
+                matched.add(term)
+    return matched
 
 
 @dataclass(frozen=True)
@@ -609,6 +783,8 @@ class JobRequirements:
     mandatory_skills_not_stated: bool
     preferred_skills: frozenset[str]
     preferred_skills_not_stated: bool
+    open_terms_mandatory: frozenset[str]
+    open_terms_preferred: frozenset[str]
     min_experience_years: float | None
     min_experience_not_stated: bool
     required_degree: str | None
@@ -623,6 +799,7 @@ def parse_job_description(text: str | None) -> JobRequirements:
     """Parse requirements independently so absent criteria are not mismatches."""
     cleaned = clean_text(text)
     mandatory, mandatory_missing, preferred, preferred_missing = _jd_skill_sets(cleaned)
+    open_mandatory, open_preferred = _jd_open_terms(cleaned)
     min_years, min_years_missing = _minimum_experience(cleaned)
     degree, degree_missing = _required_degree(cleaned)
     family, family_missing = extract_role_family(cleaned)
@@ -632,6 +809,8 @@ def parse_job_description(text: str | None) -> JobRequirements:
         mandatory_skills_not_stated=mandatory_missing,
         preferred_skills=frozenset(preferred),
         preferred_skills_not_stated=preferred_missing,
+        open_terms_mandatory=frozenset(open_mandatory),
+        open_terms_preferred=frozenset(open_preferred),
         min_experience_years=min_years,
         min_experience_not_stated=min_years_missing,
         required_degree=degree,

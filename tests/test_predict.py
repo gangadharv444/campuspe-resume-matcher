@@ -141,6 +141,29 @@ class PredictionTests(unittest.TestCase):
         )
         self.assertTrue(any("skill matching may be incomplete" in item for item in result["warnings"]))
 
+    def test_open_vocabulary_requirements_are_matched_or_unverified(self) -> None:
+        description = "Required skills: Looker Studio and Apache Airflow."
+        matched = predict(
+            RESUME + "\nEXPERIENCE\nCreated dashboards with Looker Studio and Apache Airflow.",
+            description,
+        )
+        self.assertIn("Looker Studio", matched["matched_skills"])
+        self.assertIn("Apache Airflow", matched["matched_skills"])
+        self.assertEqual(matched["missing_mandatory_skills"], [])
+        self.assertEqual(matched["unverified_requirements"], [])
+
+        absent = predict(RESUME, description)
+        self.assertEqual(absent["missing_mandatory_skills"], [])
+        self.assertTrue(
+            any("Looker Studio (not in the skill vocabulary" in item
+                for item in absent["unverified_requirements"])
+        )
+        self.assertTrue(
+            any("Apache Airflow (not in the skill vocabulary" in item
+                for item in absent["unverified_requirements"])
+        )
+        self.assertTrue(any("More than 30%" in item for item in absent["warnings"]))
+
     def test_non_english_and_overlong_text_are_flagged(self) -> None:
         non_english = predict("\u7ecf\u9a8c\u4e30\u5bcc\u7684\u6570\u636e\u5de5\u7a0b\u5e08", JOB_DESCRIPTION)
         self.assertTrue(any("non-ASCII" in item for item in non_english["warnings"]))

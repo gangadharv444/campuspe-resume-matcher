@@ -17,6 +17,7 @@ from src.preprocess import (
     extract_role_family,
     extract_skills,
     extract_years_of_experience,
+    match_open_terms,
     parse_job_description,
     split_resume_sections,
 )
@@ -172,6 +173,44 @@ class PreprocessingTests(unittest.TestCase):
         self.assertTrue(missing.required_degree_not_stated)
         self.assertTrue(parse_job_description("Required skills: Python.").title_not_stated)
 
+    def test_open_vocabulary_terms_parse_by_requirement_type(self) -> None:
+        parsed = parse_job_description(
+            "Requirements:\n"
+            "- Proficiency in Looker Studio and SQL\n"
+            "- Knowledge of Apache Airflow\n"
+            "Preferred skills:\n"
+            "- Familiarity with Miro"
+        )
+        self.assertEqual(parsed.open_terms_mandatory, {"Looker Studio", "Apache Airflow"})
+        self.assertEqual(parsed.open_terms_preferred, {"Miro"})
+        self.assertEqual(parsed.mandatory_skills, {"SQL"})
+        self.assertEqual(
+            parse_job_description(
+                "Looker Studio is required; Apache Airflow must be used."
+            ).open_terms_mandatory,
+            {"Looker Studio", "Apache Airflow"},
+        )
+        self.assertEqual(
+            parse_job_description(
+                "We require proficiency in Looker Studio."
+            ).open_terms_mandatory,
+            {"Looker Studio"},
+        )
+
+    def test_open_terms_match_normalized_text_and_high_confidence_typos(self) -> None:
+        terms = {"Looker Studio", "Apache Airflow"}
+        self.assertEqual(
+            match_open_terms(
+                "Built dashboards in LOOKER-STUDIO and workflows in Apache Airflow.",
+                terms,
+            ),
+            terms,
+        )
+        self.assertEqual(
+            match_open_terms("Built dashboards in Looker Studo.", {"Looker Studio"}),
+            {"Looker Studio"},
+        )
+
     def test_pdf_failure_is_reported_without_raising(self) -> None:
         with tempfile.TemporaryDirectory() as temporary_directory:
             missing_pdf = Path(temporary_directory) / "missing.pdf"
@@ -206,6 +245,39 @@ class _FakeEncoder:
 
 
 class PairFeatureTests(unittest.TestCase):
+    def test_open_vocabulary_pair_features_and_unstated_values(self) -> None:
+        train = pd.DataFrame(
+            [
+                {
+                    "resume_text": "Built dashboards in Looker Studio and workflows in Apache Airflow.",
+                    "jd_text": (
+                        "Requirements:\n- Looker Studio\n- Apache Airflow"
+                    ),
+                }
+            ]
+        )
+        builder = PairFeatureBuilder(include_embeddings=False).fit(train)
+        matched = builder.transform(train)
+        self.assertEqual(matched.loc[0, "open_mandatory_coverage"], 1.0)
+        self.assertEqual(matched.loc[0, "open_term_count"], 2.0)
+        self.assertEqual(matched.loc[0, "open_terms_missing"], 0.0)
+        self.assertEqual(matched.loc[0, "open_terms_not_stated"], 0.0)
+
+        known_terms_only = builder.transform(
+            pd.DataFrame(
+                [
+                    {
+                        "resume_text": "SQL experience",
+                        "jd_text": "Required skills: SQL.",
+                    }
+                ]
+            )
+        )
+        self.assertTrue(math.isnan(known_terms_only.loc[0, "open_mandatory_coverage"]))
+        self.assertTrue(math.isnan(known_terms_only.loc[0, "open_term_count"]))
+        self.assertTrue(math.isnan(known_terms_only.loc[0, "open_terms_missing"]))
+        self.assertEqual(known_terms_only.loc[0, "open_terms_not_stated"], 1.0)
+
     def test_keyword_stuffing_counts_project_context(self) -> None:
         pairs = pd.DataFrame(
             [

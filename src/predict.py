@@ -17,6 +17,7 @@ from src.preprocess import (
     extract_education_level,
     extract_skills,
     extract_years_of_experience,
+    match_open_terms,
     parse_job_description,
     split_resume_sections,
 )
@@ -317,7 +318,13 @@ def _requirement_details(
     requirements = parse_job_description(jd)
     required_skills = set(requirements.mandatory_skills)
     required_skills.update(requirements.preferred_skills)
-    matched = sorted(resume_skills & required_skills, key=str.casefold)
+    open_terms = set(requirements.open_terms_mandatory)
+    open_terms.update(requirements.open_terms_preferred)
+    matched_open_terms = match_open_terms(resume, open_terms)
+    matched = sorted(
+        (resume_skills & required_skills) | matched_open_terms,
+        key=str.casefold,
+    )
     missing_mandatory = (
         sorted(
             set(requirements.mandatory_skills) - resume_skills,
@@ -327,6 +334,10 @@ def _requirement_details(
         else []
     )
     unverified: list[str] = []
+    unverified.extend(
+        f"{term} (not in the skill vocabulary and not found in the resume)"
+        for term in sorted(open_terms - matched_open_terms, key=str.casefold)
+    )
     if skills_missing:
         unverified.extend(
             f"{skill} (no recognized skill evidence in the resume)"
@@ -365,12 +376,25 @@ def _requirement_details(
         warnings.append(
             "No supported skills were extracted from the resume; skill evidence may be incomplete."
         )
-    if jd and not required_skills:
+    if jd and not required_skills and not open_terms:
         warnings.append(
             "No supported mandatory or preferred skills were extracted from the job description; "
             "skill matching may be incomplete."
         )
-    if not required_skills and re.search(r"\b(?:skills?|technologies|tools?)\b", jd, re.I):
+    elif jd and not required_skills and open_terms and len(matched_open_terms) < len(open_terms):
+        warnings.append(
+            "No recognized taxonomy skills were extracted; open-vocabulary skill matching may be incomplete."
+        )
+    requirement_term_count = len(required_skills | open_terms)
+    if requirement_term_count and len(open_terms) / requirement_term_count > 0.3:
+        warnings.append(
+            "More than 30% of job-description requirement terms are outside the skill vocabulary."
+        )
+    if (
+        not required_skills
+        and (not open_terms or len(matched_open_terms) < len(open_terms))
+        and re.search(r"\b(?:skills?|technologies|tools?)\b", jd, re.I)
+    ):
         unverified.append("Job-description skills could not be mapped to the supported taxonomy")
     return (
         matched,

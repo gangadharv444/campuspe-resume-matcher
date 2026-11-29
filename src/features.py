@@ -20,6 +20,7 @@ from src.preprocess import (
     extract_skills,
     extract_title,
     extract_years_of_experience,
+    match_open_terms,
     parse_job_description,
     split_resume_sections,
 )
@@ -152,6 +153,8 @@ def _requirement_text(requirements: JobRequirements) -> str:
     pieces = [
         *sorted(requirements.mandatory_skills, key=str.casefold),
         *sorted(requirements.preferred_skills, key=str.casefold),
+        *sorted(requirements.open_terms_mandatory, key=str.casefold),
+        *sorted(requirements.open_terms_preferred, key=str.casefold),
     ]
     if requirements.min_experience_years is not None:
         pieces.append(f"{requirements.min_experience_years:g} years experience")
@@ -161,6 +164,7 @@ def _requirement_text(requirements: JobRequirements) -> str:
 
 
 def _skill_features(
+    resume_text: str,
     resume_skills: set[str],
     resume_skills_missing: bool,
     requirements: JobRequirements,
@@ -168,6 +172,10 @@ def _skill_features(
     """Keep hard requirements, preferences, and missing evidence separately measurable."""
     mandatory = set(requirements.mandatory_skills)
     preferred = set(requirements.preferred_skills)
+    open_mandatory = set(requirements.open_terms_mandatory)
+    open_preferred = set(requirements.open_terms_preferred)
+    open_terms = open_mandatory | open_preferred
+    open_matches = match_open_terms(resume_text, open_terms)
     all_requirements = mandatory | preferred
     mandatory_unavailable = resume_skills_missing or requirements.mandatory_skills_not_stated
     preferred_unavailable = resume_skills_missing or requirements.preferred_skills_not_stated
@@ -198,6 +206,23 @@ def _skill_features(
             resume_skills,
             mandatory_unavailable,
         ),
+        "open_mandatory_coverage": (
+            len(open_matches & open_mandatory) / len(open_mandatory)
+            if open_mandatory
+            else _MISSING
+        ),
+        "open_preferred_coverage": (
+            len(open_matches & open_preferred) / len(open_preferred)
+            if open_preferred
+            else _MISSING
+        ),
+        "open_term_count": float(len(open_terms)) if open_terms else _MISSING,
+        "open_terms_missing": (
+            float(len(open_terms - open_matches)) if open_terms else _MISSING
+        ),
+        "open_terms_not_stated": float(not bool(open_terms)),
+        "open_mandatory_not_stated": float(not bool(open_mandatory)),
+        "open_preferred_not_stated": float(not bool(open_preferred)),
     }
 
 
@@ -311,7 +336,7 @@ def _pair_features(resume_text: str, jd_text: str, job_family_hint: str | None) 
     features = {
         "resume_text_missing": float(not bool(resume_text)),
         "jd_text_missing": float(not bool(jd_text)),
-        **_skill_features(resume_skills, resume_skills_missing, requirements),
+        **_skill_features(resume_text, resume_skills, resume_skills_missing, requirements),
         **_experience_education_features(resume_text, sections["education"], requirements),
         **_role_title_features(resume_text, requirements, job_family_hint),
     }
