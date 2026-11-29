@@ -188,12 +188,15 @@ mitigations, is in [reports/critical_thinking.md](reports/critical_thinking.md).
 ## AI Usage Disclosure
 
 GitHub Copilot agent mode was used to draft code and documentation. Claude was
-used for planning and review. I designed [DESCRIBE THE PROJECT COMPONENTS AND
-DECISIONS YOU PERSONALLY DESIGNED]. I independently validated the reported
-results by running the dataset, training, evaluation, sanity-check, test, and
-prediction-benchmark commands in this repository; the displayed JSON was
+used for planning and review. The supplied assignment defined the project
+scope. I guided development through step-by-step prompts, reviewed each stage
+before accepting it, and added verification measures as results were
+generated. I also manually checked degree extraction, noticed that many
+explicitly stated degrees were being returned as unknown, and directed a
+correction, along with other output checks. Automated validation was run
+locally using the data-generation, training, evaluation, sanity-check, test,
+and prediction commands documented in this repository; the displayed JSON was
 captured from an actual prediction run. Issues found and fixed included
 transition resumes being assigned the source rather than destination role
 family, project evidence not being counted by the contextual-skill feature,
-and explanation failures needing a visible fallback. I also validated
-[ADD ANY MANUAL REVIEW OR OTHER PERSONAL VALIDATION YOU PERFORMED].
+and explanation failures needing a visible fallback.
