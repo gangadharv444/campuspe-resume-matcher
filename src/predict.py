@@ -20,13 +20,14 @@ from src.preprocess import (
     parse_job_description,
     split_resume_sections,
 )
-from src.train import LABELS, PROJECT_ROOT, SavedMatcher, _aligned_probabilities
+from src.train import LABELS, PROJECT_ROOT, SavedMatcher
 
 
 LOGGER = logging.getLogger(__name__)
 MODEL_PATH = PROJECT_ROOT / "models" / "best_model.joblib"
 MAX_INPUT_CHARS = 50_000
 SHORT_RESUME_CHARS = 80
+SHORT_JOB_DESCRIPTION_CHARS = 40
 EDUCATION_RANK = {"none": 0, "diploma": 1, "bachelor": 2, "master": 3, "phd": 4}
 
 FEATURE_LABELS = {
@@ -73,19 +74,25 @@ def _load_explainer() -> Any:
     return shap.TreeExplainer(classifier)
 
 
-def _input_text(value: object, label: str, warnings: list[str]) -> str:
+def _input_text(value: object, label: str, warnings: list[str]) -> tuple[str, bool]:
     """Normalize unsafe-sized or non-string inputs before feature extraction."""
     if value is None:
-        return ""
-    if not isinstance(value, str):
+        return "", False
+    if isinstance(value, bytes):
+        value = value.decode("utf-8", errors="replace")
+    elif not isinstance(value, str):
         warnings.append(f"{label} was not text; it was converted to a string.")
-        value = str(value)
-    if len(value) > MAX_INPUT_CHARS:
+        try:
+            value = str(value)
+        except Exception:
+            return "", False
+    truncated = len(value) > MAX_INPUT_CHARS
+    if truncated:
         warnings.append(
             f"{label} exceeded {MAX_INPUT_CHARS:,} characters and was truncated for analysis."
         )
         value = value[:MAX_INPUT_CHARS]
-    return clean_text(value)
+    return clean_text(value), truncated
 
 
 def _language_warning(text: str, label: str, warnings: list[str]) -> None:
@@ -145,23 +152,13 @@ def _feature_value_text(name: str, value: float) -> str:
 
 
 def _explanation(
-    matcher: SavedMatcher,
-    pairs: pd.DataFrame,
+    classifier_values: np.ndarray,
+    names: np.ndarray,
     features: pd.DataFrame,
+    classifier: Any,
     predicted_label: str,
 ) -> str:
     """Explain the rating with the tree classifier's largest signed SHAP values."""
-    pipeline = matcher.estimator
-    feature_transformer = pipeline.named_steps["features"]
-    imputer = pipeline.named_steps["imputer"]
-    raw_values = feature_transformer.transform(pairs)
-    classifier_values = imputer.transform(raw_values)
-    scaler = pipeline.named_steps["scaler"]
-    if scaler != "passthrough":
-        classifier_values = scaler.transform(classifier_values)
-
-    classifier = pipeline.named_steps["classifier"]
-    names = imputer.get_feature_names_out(feature_transformer.get_feature_names_out())
     shap_result = _load_explainer()(classifier_values)
     shap_values = _class_shap_values(
         shap_result.values,
@@ -194,6 +191,68 @@ def _explanation(
             "and review the missing-information warnings."
         )
     return "The strongest tree-model signals were " + "; ".join(signals) + "."
+
+
+def _importance_explanation(
+    classifier: Any,
+    names: np.ndarray,
+    features: pd.DataFrame,
+) -> str:
+    """Keep useful model context available when optional SHAP computation fails."""
+    importances = np.asarray(classifier.feature_importances_, dtype=float)
+    if importances.size != len(names):
+        raise ValueError("Random Forest importance count does not match feature names.")
+    signals = []
+    for index in np.argsort(importances)[::-1]:
+        if importances[index] <= 0:
+            continue
+        name = str(names[index])
+        base_name = name.removeprefix("missingindicator_")
+        if name.startswith("missingindicator_"):
+            evidence = "missing information was relevant"
+        elif base_name in features.columns:
+            value = features.iloc[0][base_name]
+            evidence = _feature_value_text(
+                name,
+                float(value) if pd.notna(value) else float("nan"),
+            )
+        else:
+            evidence = name.replace("_", " ")
+        signals.append(f"{evidence} (global importance {importances[index]:.3f})")
+        if len(signals) == 3:
+            break
+    if not signals:
+        return "SHAP was unavailable and the model has no usable feature importances."
+    return "SHAP was unavailable; the model globally relies most on " + "; ".join(signals) + "."
+
+
+def _classifier_inputs(
+    matcher: SavedMatcher,
+    feature_values: np.ndarray,
+) -> tuple[np.ndarray, np.ndarray]:
+    """Transform precomputed features through the fitted imputer and scaler."""
+    pipeline = matcher.estimator
+    feature_transformer = pipeline.named_steps["features"]
+    imputer = pipeline.named_steps["imputer"]
+    values = imputer.transform(feature_values)
+    scaler = pipeline.named_steps["scaler"]
+    if scaler != "passthrough":
+        values = scaler.transform(values)
+    names = imputer.get_feature_names_out(feature_transformer.get_feature_names_out())
+    return values, names
+
+
+def _calibrated_probabilities(
+    matcher: SavedMatcher,
+    classifier_values: np.ndarray,
+) -> np.ndarray:
+    """Align the classifier output before applying its saved calibration."""
+    classifier = matcher.estimator.named_steps["classifier"]
+    raw = classifier.predict_proba(classifier_values)
+    aligned = np.zeros((len(raw), len(LABELS)), dtype=float)
+    for source_index, label in enumerate(classifier.classes_):
+        aligned[:, LABELS.index(str(label))] = raw[:, source_index]
+    return matcher.calibrator.predict_proba(aligned)
 
 
 def _assess_experience(
@@ -251,10 +310,11 @@ def _requirement_details(
     resume: str,
     jd: str,
     warnings: list[str],
-) -> tuple[list[str], list[str], list[str], dict[str, Any], dict[str, Any]]:
+    resume_skills: set[str],
+    skills_missing: bool,
+) -> tuple[list[str], list[str], list[str], dict[str, Any], dict[str, Any], bool]:
     """Separate confirmed skill gaps from candidate information the resume omits."""
     requirements = parse_job_description(jd)
-    resume_skills, skills_missing = extract_skills(resume)
     required_skills = set(requirements.mandatory_skills)
     required_skills.update(requirements.preferred_skills)
     matched = sorted(resume_skills & required_skills, key=str.casefold)
@@ -312,7 +372,14 @@ def _requirement_details(
         )
     if not required_skills and re.search(r"\b(?:skills?|technologies|tools?)\b", jd, re.I):
         unverified.append("Job-description skills could not be mapped to the supported taxonomy")
-    return matched, missing_mandatory, unverified, experience, qualification
+    return (
+        matched,
+        missing_mandatory,
+        unverified,
+        experience,
+        qualification,
+        not bool(required_skills),
+    )
 
 
 def extract_resume_pdf(pdf_bytes: bytes) -> tuple[str | None, bool]:
@@ -337,42 +404,82 @@ def extract_resume_pdf(pdf_bytes: bytes) -> tuple[str | None, bool]:
     return text, False
 
 
-def predict(resume: str, job_description: str) -> dict[str, Any]:
+def _predict(resume: object, job_description: object) -> dict[str, Any]:
     """Return a calibrated match plus transparent evidence and explicit unknowns."""
     warnings: list[str] = []
-    resume_text = _input_text(resume, "Resume", warnings)
-    jd_text = _input_text(job_description, "Job description", warnings)
+    resume_text, resume_truncated = _input_text(resume, "Resume", warnings)
+    jd_text, jd_truncated = _input_text(job_description, "Job description", warnings)
     if not resume_text:
         warnings.append("Resume text is empty.")
     elif len(resume_text) < SHORT_RESUME_CHARS:
         warnings.append("Resume text is very short; extracted evidence may be incomplete.")
     if not jd_text:
         warnings.append("Job description is empty.")
+    elif len(jd_text) < SHORT_JOB_DESCRIPTION_CHARS:
+        warnings.append("Job description is very short; extracted requirements may be incomplete.")
     _language_warning(resume_text, "Resume", warnings)
     _language_warning(jd_text, "Job description", warnings)
 
     pair = pd.DataFrame([{"resume_text": resume_text, "jd_text": jd_text}])
     matcher = _load_model()
-    probabilities = matcher.calibrator.predict_proba(
-        _aligned_probabilities(matcher.estimator, pair)
-    )[0]
-    class_index = int(np.argmax(probabilities))
-    suitability = LABELS[class_index]
-    confidence = float(probabilities[class_index])
-    score = int(np.clip(np.rint(np.dot(probabilities, matcher.class_score_means)), 0, 100))
-
     feature_transformer = matcher.estimator.named_steps["features"]
     feature_values = feature_transformer.transform(pair)
     feature_frame = pd.DataFrame(
         feature_values,
         columns=feature_transformer.get_feature_names_out(),
     )
-    explanation = _explanation(matcher, pair, feature_frame, suitability)
-    matched, missing_mandatory, unverified, experience, qualification = _requirement_details(
+    classifier_values, feature_names = _classifier_inputs(matcher, feature_values)
+    probabilities = _calibrated_probabilities(matcher, classifier_values)[0]
+    class_index = int(np.argmax(probabilities))
+    suitability = LABELS[class_index]
+    confidence = float(probabilities[class_index])
+    score = int(np.clip(np.rint(np.dot(probabilities, matcher.class_score_means)), 0, 100))
+
+    classifier = matcher.estimator.named_steps["classifier"]
+    try:
+        explanation = _explanation(
+            classifier_values,
+            feature_names,
+            feature_frame,
+            classifier,
+            suitability,
+        )
+    except Exception as error:
+        LOGGER.exception("SHAP explanation failed; using Random Forest feature importances.")
+        explanation = _importance_explanation(classifier, feature_names, feature_frame)
+        warnings.append(
+            "SHAP explanation failed; a global Random Forest feature-importance explanation "
+            f"was used ({type(error).__name__})."
+        )
+
+    resume_skills, resume_skills_missing = extract_skills(resume_text)
+    (
+        matched,
+        missing_mandatory,
+        unverified,
+        experience,
+        qualification,
+        job_skills_missing,
+    ) = _requirement_details(
         resume_text,
         jd_text,
         warnings,
+        resume_skills,
+        resume_skills_missing,
     )
+    reliability_notes = []
+    if not resume_text:
+        reliability_notes.append("Resume text is empty.")
+    elif len(resume_text) < SHORT_RESUME_CHARS:
+        reliability_notes.append("Resume text is very short.")
+    if not jd_text:
+        reliability_notes.append("Job description is empty.")
+    elif len(jd_text) < SHORT_JOB_DESCRIPTION_CHARS:
+        reliability_notes.append("Job description is very short.")
+    if resume_skills_missing and job_skills_missing:
+        reliability_notes.append("No supported skills were extracted from either input.")
+    if resume_truncated or jd_truncated:
+        reliability_notes.append("At least one input was truncated to the analysis limit.")
     if confidence < matcher.uncertain_threshold:
         warnings.append(
             f"Low model confidence ({confidence:.0%}); treat this prediction as uncertain."
@@ -391,4 +498,45 @@ def predict(resume: str, job_description: str) -> dict[str, Any]:
         "qualification_assessment": qualification,
         "explanation": explanation,
         "warnings": list(dict.fromkeys(warnings)),
+        "reliable": not reliability_notes,
+        "reliability_notes": reliability_notes,
     }
+
+
+def _failed_prediction(error: Exception) -> dict[str, Any]:
+    """Return a visible non-reliable result when inference cannot complete."""
+    LOGGER.exception("Prediction failed.")
+    detail = f"{type(error).__name__}: {error}"
+    return {
+        "score": 50,
+        "suitability": "Partially Suitable",
+        "confidence": 0.0,
+        "matched_skills": [],
+        "missing_mandatory_skills": [],
+        "unverified_requirements": [],
+        "experience_assessment": {
+            "required_years": None,
+            "candidate_years": None,
+            "status": "unknown",
+        },
+        "qualification_assessment": {
+            "required": None,
+            "candidate": None,
+            "status": "unknown",
+        },
+        "explanation": "No prediction was available because inference failed.",
+        "warnings": [
+            "Prediction failed; the neutral score is a placeholder, not a result "
+            f"({detail})."
+        ],
+        "reliable": False,
+        "reliability_notes": ["Prediction could not be completed."],
+    }
+
+
+def predict(resume: object, job_description: object) -> dict[str, Any]:
+    """Always return the documented JSON shape and surface inference failures."""
+    try:
+        return _predict(resume, job_description)
+    except Exception as error:
+        return _failed_prediction(error)

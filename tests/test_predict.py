@@ -2,8 +2,10 @@ from __future__ import annotations
 
 import json
 import unittest
+from unittest.mock import patch
 
-from src.predict import extract_resume_pdf, predict
+from src.features import PairFeatureBuilder
+from src.predict import _load_model, extract_resume_pdf, predict
 
 
 RESUME = (
@@ -41,6 +43,81 @@ class PredictionTests(unittest.TestCase):
         self.assertIn("Resume text is empty.", result["warnings"])
         self.assertIn("Job description is empty.", result["warnings"])
         self.assertNotIn("missing mandatory skill count was 4.00", result["explanation"])
+        self.assertFalse(result["reliable"])
+
+    def test_none_whitespace_bytes_and_other_values_are_safe(self) -> None:
+        for result in (
+            predict(None, None),
+            predict("   ", "\t\n"),
+            predict(b"Python SQL", JOB_DESCRIPTION.encode("utf-8")),
+            predict(object(), JOB_DESCRIPTION),
+        ):
+            json.dumps(result, allow_nan=False)
+            self.assertIn("reliable", result)
+
+    def test_very_long_input_is_truncated_and_unreliable(self) -> None:
+        result = predict("Python " * 15_000, JOB_DESCRIPTION)
+        self.assertFalse(result["reliable"])
+        self.assertTrue(any("truncated" in note for note in result["reliability_notes"]))
+        self.assertTrue(any("truncated" in warning for warning in result["warnings"]))
+
+    def test_emoji_non_english_and_html_inputs_are_safe(self) -> None:
+        for text in (
+            "👩‍💻🚀",
+            "\u7ecf\u9a8c\u4e30\u5bcc\u7684\u6570\u636e\u5de5\u7a0b\u5e08",
+            "<html><body><h1>Python developer</h1></body></html>",
+        ):
+            result = predict(text, JOB_DESCRIPTION)
+            json.dumps(result, allow_nan=False)
+        non_english = predict("\u7ecf\u9a8c\u4e30\u5bcc\u7684\u6570\u636e\u5de5\u7a0b\u5e08", JOB_DESCRIPTION)
+        self.assertTrue(any("non-ASCII" in warning for warning in non_english["warnings"]))
+
+    def test_identical_resume_and_job_description_is_safe(self) -> None:
+        result = predict(RESUME, RESUME)
+        self.assertIn(result["suitability"], {"Suitable", "Partially Suitable", "Unsuitable"})
+
+    def test_resume_only_and_job_description_only_are_unreliable(self) -> None:
+        resume_only = predict(RESUME, "")
+        job_only = predict("", JOB_DESCRIPTION)
+        self.assertFalse(resume_only["reliable"])
+        self.assertFalse(job_only["reliable"])
+        self.assertEqual(resume_only["experience_assessment"]["status"], "unknown")
+        self.assertEqual(job_only["qualification_assessment"]["status"], "unknown")
+
+    def test_predictions_are_deterministic_and_whitespace_normalized(self) -> None:
+        first = predict(RESUME, JOB_DESCRIPTION)
+        repeated = predict(RESUME, JOB_DESCRIPTION)
+        whitespace_variant = predict(
+            "  " + RESUME.replace("\n", "   \n  ") + "  ",
+            "  " + JOB_DESCRIPTION.replace("\n", "  \n ") + "  ",
+        )
+        self.assertEqual(first, repeated)
+        self.assertEqual(first, whitespace_variant)
+
+    def test_feature_transformer_runs_once_per_prediction(self) -> None:
+        matcher = _load_model()
+        transformer_type = type(matcher.estimator.named_steps["features"])
+        original_transform = transformer_type.transform
+        with patch.object(
+            transformer_type,
+            "transform",
+            autospec=True,
+            wraps=original_transform,
+        ) as transform:
+            predict(RESUME, JOB_DESCRIPTION)
+        self.assertEqual(transform.call_count, 1)
+
+    def test_shap_failure_uses_feature_importances_and_adds_warning(self) -> None:
+        with patch("src.predict._explanation", side_effect=RuntimeError("test failure")):
+            result = predict(RESUME, JOB_DESCRIPTION)
+        self.assertIn("global importance", result["explanation"])
+        self.assertTrue(any("SHAP explanation failed" in item for item in result["warnings"]))
+
+    def test_model_failure_returns_explicit_non_reliable_result(self) -> None:
+        with patch("src.predict._load_model", side_effect=OSError("missing model")):
+            result = predict(RESUME, JOB_DESCRIPTION)
+        self.assertFalse(result["reliable"])
+        self.assertTrue(any("placeholder, not a result" in item for item in result["warnings"]))
 
     def test_explicit_no_degree_requirement_is_met(self) -> None:
         result = predict(RESUME, "Required skills: Python. No degree required.")
