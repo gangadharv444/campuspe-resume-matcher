@@ -188,15 +188,19 @@ mitigations, is in [reports/critical_thinking.md](reports/critical_thinking.md).
 ## AI Usage Disclosure
 
 GitHub Copilot agent mode was used to draft code and documentation. Claude was
-used for planning and review. The supplied assignment defined the project
-scope. I guided development through step-by-step prompts, reviewed each stage
-before accepting it, and added verification measures as results were
-generated. I also manually checked degree extraction, noticed that many
-explicitly stated degrees were being returned as unknown, and directed a
-correction, along with other output checks. Automated validation was run
-locally using the data-generation, training, evaluation, sanity-check, test,
-and prediction commands documented in this repository; the displayed JSON was
-captured from an actual prediction run. Issues found and fixed included
-transition resumes being assigned the source rather than destination role
-family, project evidence not being counted by the contextual-skill feature,
-and explanation failures needing a visible fallback.
+used for planning and review. I specified the project scope and acceptance
+criteria in detail, including synthetic-data generation, job-description-
+grouped validation, leakage prevention, the distinction between missing
+information and confirmed mismatches, model evaluation, and robust prediction.
+I guided development through step-by-step prompts, reviewed outputs between
+stages, and requested additional checks and fixes as results exposed issues.
+In manual checks, I noticed that explicitly stated degrees were often returned
+as unknown and directed a correction; I also checked prediction outputs and
+requested further verification of skills, score/label consistency, and split
+behavior. Automated validation was run locally using the data-generation,
+training, evaluation, sanity-check, test, and prediction commands documented
+in this repository; the displayed JSON was captured from an actual prediction
+run. Issues found and fixed included degree extraction, transition resumes
+being assigned the source rather than destination role family, project
+evidence not being counted by the contextual-skill feature, and explanation
+failures needing a visible fallback.
