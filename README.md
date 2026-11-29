@@ -21,19 +21,36 @@ agreement with synthetic labels only.
 
 ## Setup and run
 
-Use Python 3.10 or newer. From the repository root, install the declared
-dependencies and run the complete workflow:
+The environment used to validate this project is Python 3.13.5. Python 3.10+
+is the intended minimum. From the repository root, install the pinned core
+dependencies, generate the dataset, train the model, and write the evaluation
+report:
 
 ```shell
 python -m pip install -r requirements.txt
-make data train evaluate app
+python -m src.generate_data
+python -m src.train
+python -m src.evaluate
 ```
 
-The targets run in order: `data` generates the corpus, `train` fits and saves
-the selected model, `evaluate` writes evaluation reports, and `app` starts the
-Streamlit interface. `make eda` generates the exploratory analysis and
-`make test` runs the test suite. For an existing generated dataset and model,
-the app can be started directly with `make app`.
+`python -m src.eda` generates the EDA report and figures, and
+`python -m pytest -q` runs the tests. Equivalent shortcuts are available as
+`make data`, `make train`, `make evaluate`, `make eda`, and `make test`.
+
+## Run the UI
+
+After installing dependencies and ensuring that `models/best_model.joblib`
+exists, start Streamlit without Make:
+
+```shell
+python -m streamlit run app/streamlit_app.py
+```
+
+The UI accepts pasted resume text or a PDF, supports good-match and
+clear-mismatch examples, and displays reliability notes and the raw prediction
+JSON.
+
+## Prediction API
 
 The public prediction function is:
 
@@ -43,21 +60,66 @@ from src.predict import predict
 result = predict(resume_text, job_description)
 ```
 
-It returns a JSON-serializable dictionary containing the score, suitability,
+It returns a JSON-serializable dictionary containing score, suitability,
 confidence, skill evidence, experience and education assessments, explanation,
-and warnings. PDF uploads are parsed locally. Missing candidate information is
-reported as unverified, not as a confirmed mismatch. Unsupported skill terms
-and non-English text can reduce extraction coverage; overlong input is
-truncated and flagged.
+warnings, and reliability. Missing candidate information is reported as
+unverified, not as a confirmed mismatch. Unsupported skill terms and
+non-English text can reduce extraction coverage; overlong input is truncated
+and flagged.
+
+This is a captured result from running `python scripts/try_predict.py` with the
+included good-match example and the local trained model:
+
+```json
+{
+  "score": 75,
+  "suitability": "Suitable",
+  "confidence": 0.8648241513645024,
+  "matched_skills": [
+    "Amazon Web Services",
+    "pandas",
+    "Python"
+  ],
+  "missing_mandatory_skills": [],
+  "unverified_requirements": [],
+  "experience_assessment": {
+    "required_years": 4.0,
+    "candidate_years": 5.0,
+    "status": "meets"
+  },
+  "qualification_assessment": {
+    "required": "bachelor",
+    "candidate": "bachelor",
+    "status": "meets"
+  },
+  "explanation": "The strongest tree-model signals were matched mandatory skill count was 2.00 supported this rating; missing mandatory skill count was 0.00 supported this rating; skill jaccard was 1.00 supported this rating.",
+  "warnings": [],
+  "reliable": true,
+  "reliability_notes": []
+}
+```
 
 ## Dependencies
 
-Dependencies are listed in [requirements.txt](requirements.txt): pandas,
-NumPy, scikit-learn, LightGBM, sentence-transformers, spaCy, RapidFuzz,
-pdfplumber, Streamlit, Matplotlib, seaborn, SciPy, joblib, pytest, and SHAP.
-There are no paid APIs or external model calls in prediction. The current
-trained classifier excludes sentence-embedding features; enabling those
-features requires the sentence-transformer model to be available locally.
+Core package versions are pinned in [requirements.txt](requirements.txt):
+joblib, LightGBM, NumPy, pandas, pdfplumber, RapidFuzz, scikit-learn, SciPy,
+SHAP, Streamlit, Matplotlib, seaborn, and pytest. spaCy is not used by the
+Python source.
+
+Sentence embeddings are optional and off by default. To install the optional
+package, run `python -m pip install -r requirements-optional.txt`. Pair
+features can compute cached all-MiniLM-L6-v2 embeddings when explicitly
+enabled, but the committed training configuration and selected classifier
+exclude them. Use of embedding features requires the model to be available
+locally; inference with the default selected classifier makes no paid API or
+external model calls.
+
+The tested environment and measured prediction timing were:
+
+- Python version: **3.13.5** (`.venv` interpreter).
+- `python scripts/benchmark_predict.py`: mean **31.76 ms** and p95 **32.43 ms**
+  over its warm-up followed by **20** calls. These timings depend on the
+  machine and local model artifact.
 
 ## Score meaning
 
@@ -103,11 +165,14 @@ mitigations, is in [reports/critical_thinking.md](reports/critical_thinking.md).
 | Area | Deliverables |
 | --- | --- |
 | Setup | [Makefile](Makefile), [requirements.txt](requirements.txt) |
+| Optional dependencies | [requirements-optional.txt](requirements-optional.txt) |
 | Project guidance | [Copilot instructions](.github/copilot-instructions.md) |
 | Generated data | [Dataset documentation](data/README.md), [pair labels](data/pairs.csv), [resume texts](data/resumes/), [job descriptions](data/jds/) |
 | Taxonomy and preprocessing | [skills taxonomy](src/skills_taxonomy.py), [data generator](src/generate_data.py), [preprocessing](src/preprocess.py), [pair features](src/features.py) |
 | Modeling and analysis code | [EDA](src/eda.py), [training](src/train.py), [sanity checks](src/sanity_checks.py), [evaluation](src/evaluate.py), [prediction API](src/predict.py) |
 | User interface | [Streamlit app](app/streamlit_app.py) |
+| Example inputs | [Good-match resume](app/examples/good_match_resume.txt), [good-match JD](app/examples/good_match_jd.txt), [clear-mismatch resume](app/examples/clear_mismatch_resume.txt), [clear-mismatch JD](app/examples/clear_mismatch_jd.txt) |
+| Runnable scripts | [Prediction example](scripts/try_predict.py), [latency benchmark](scripts/benchmark_predict.py) |
 | Trained artifact | [Selected model](models/best_model.joblib) |
 | Notebook | [EDA notebook](notebooks/eda.ipynb) |
 | Tests | [Data generation](tests/test_data_generation.py), [EDA](tests/test_eda.py), [preprocessing and features](tests/test_preprocess_features.py), [training](tests/test_train.py), [sanity checks](tests/test_sanity_checks.py), [evaluation](tests/test_evaluate.py), [prediction](tests/test_predict.py) |
@@ -117,5 +182,13 @@ mitigations, is in [reports/critical_thinking.md](reports/critical_thinking.md).
 
 ## AI Usage Disclosure
 
-GitHub Copilot and Claude were used for code and documentation drafting; all
-results were independently run and validated by me.
+GitHub Copilot agent mode was used to draft code and documentation. Claude was
+used for planning and review. I designed [DESCRIBE THE PROJECT COMPONENTS AND
+DECISIONS YOU PERSONALLY DESIGNED]. I independently validated the reported
+results by running the dataset, training, evaluation, sanity-check, test, and
+prediction-benchmark commands in this repository; the displayed JSON was
+captured from an actual prediction run. Issues found and fixed included
+transition resumes being assigned the source rather than destination role
+family, project evidence not being counted by the contextual-skill feature,
+and explanation failures needing a visible fallback. I also validated
+[ADD ANY MANUAL REVIEW OR OTHER PERSONAL VALIDATION YOU PERFORMED].
