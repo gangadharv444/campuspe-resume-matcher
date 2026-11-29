@@ -162,6 +162,52 @@ class PredictionTests(unittest.TestCase):
         self.assertEqual(result["qualification_assessment"]["required"], "none")
         self.assertEqual(result["qualification_assessment"]["status"], "meets")
 
+    def test_in_progress_degree_requires_jd_to_accept_current_students(self) -> None:
+        resume = (
+            "PROFILE\nData Analyst Intern\nSKILLS\nPython; SQL; Tableau\n"
+            "EDUCATION\nB.Tech in Computer Science, 2027"
+        )
+        pursuing_jd = (
+            "Data Analyst Intern\nRequirements:\n- Python and SQL\n"
+            "- Currently pursuing a Bachelor's degree in Computer Science or related field"
+        )
+        accepted = predict(resume, pursuing_jd)["qualification_assessment"]
+        self.assertEqual(accepted["required"], "bachelor")
+        self.assertEqual(accepted["candidate"], "bachelor")
+        self.assertTrue(accepted["in_progress"])
+        self.assertEqual(accepted["status"], "meets")
+
+        completed_degree_required = (
+            "Data Analyst Intern\nRequirements:\n- Bachelor's degree in Computer Science"
+        )
+        unverified = predict(resume, completed_degree_required)["qualification_assessment"]
+        self.assertEqual(unverified["status"], "unknown")
+        self.assertTrue(unverified["in_progress"])
+        self.assertIn("does not state", unverified["note"])
+
+    def test_analyst_example_matches_one_skill_from_an_or_requirement(self) -> None:
+        resume = (
+            "PROFILE\nData Analyst Intern with academic projects in reporting and data analysis.\n"
+            "SKILLS\nPython; SQL; Pandas; NumPy; scikit-learn; Tableau; Git\n"
+            "EDUCATION\nB.Tech in Computer Science, 2027"
+        )
+        jd = (
+            "Data Analyst Intern\nRequirements:\n- Python and SQL\n"
+            "- Tableau or Power BI\n"
+            "- Currently pursuing a Bachelor's degree in Computer Science or related field"
+        )
+        result = predict(resume, jd)
+        self.assertIn("SQL", result["matched_skills"])
+        self.assertIn("Tableau", result["matched_skills"])
+        self.assertNotIn("Power BI", result["missing_mandatory_skills"])
+        self.assertNotIn("Related Field", result["unverified_requirements"])
+        self.assertIn("mandatory-skill coverage was 100%", result["explanation"])
+        self.assertIn("Matched 3 of 3 recognised mandatory skills", result["explanation"])
+        assessment = result["qualification_assessment"]
+        self.assertEqual(assessment["candidate"], "bachelor")
+        self.assertTrue(assessment["in_progress"])
+        self.assertEqual(assessment["status"], "meets")
+
     def test_pdf_failure_is_reported_without_raising(self) -> None:
         with self.assertLogs("src.predict", level="WARNING"):
             text, failed = extract_resume_pdf(b"not a PDF")

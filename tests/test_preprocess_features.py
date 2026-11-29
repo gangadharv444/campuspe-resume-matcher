@@ -305,6 +305,23 @@ class PairFeatureTests(unittest.TestCase):
         self.assertTrue(math.isnan(known_terms_only.loc[0, "open_terms_missing"]))
         self.assertEqual(known_terms_only.loc[0, "open_terms_not_stated"], 1.0)
 
+    def test_or_skill_requirement_counts_as_one_mandatory_choice(self) -> None:
+        pairs = pd.DataFrame(
+            [
+                {
+                    "resume_text": "SKILLS\nPython; SQL; Tableau",
+                    "jd_text": (
+                        "Requirements:\n- Python and SQL\n- Tableau or Power BI"
+                    ),
+                }
+            ]
+        )
+        features = PairFeatureBuilder(include_embeddings=False).fit(pairs).transform(pairs)
+
+        self.assertEqual(features.loc[0, "mandatory_skill_coverage"], 1.0)
+        self.assertEqual(features.loc[0, "matched_mandatory_skill_count"], 3.0)
+        self.assertEqual(features.loc[0, "missing_mandatory_skill_count"], 0.0)
+
     def test_pair_table_job_family_hint_does_not_change_features(self) -> None:
         pairs = pd.DataFrame(
             [

@@ -712,12 +712,13 @@ def _jd_skill_sets(text: str) -> tuple[SkillSet, bool, SkillSet, bool]:
 
 _OPEN_TERM_STOPWORDS = {
     "a", "an", "and", "are", "as", "at", "be", "been", "bachelor", "bachelors",
-    "by", "candidate", "communication", "degree", "education", "excellent",
+    "by", "candidate", "communication", "degree", "education", "excellent", "field",
     "experience", "familiarity", "for", "good", "have", "in", "is", "it",
     "knowledge", "management", "master", "masters", "must", "of",
     "on", "or", "phd", "plus", "preferred", "proficiency", "qualification",
     "qualifications", "requirement", "requirements", "required", "skills",
-    "strong", "team", "the", "to", "with", "work", "year", "years", "ability",
+    "related", "s", "strong", "team", "the", "to", "with", "work", "year",
+    "years", "ability",
 }
 _OPEN_TERM_FILLERS = (
     r"proficiency\s+in",
@@ -822,6 +823,17 @@ def _jd_open_terms(text: str) -> tuple[SkillSet, SkillSet]:
             requirement_type = context
         else:
             continue
+        education_context = re.search(
+            r"\b(?:degree|education|bachelor|master|phd|diploma|pursuing|enrolled|"
+            r"B\.?\s*(?:Tech|Sc)|BCA|BBA|B\.?\s*Com|M\.?\s*(?:Tech|Sc)|"
+            r"MCA|MBA|M\.?\s*Com|B\.?\s*E\.?\s+(?:in|degree|of))\b",
+            fragment,
+            re.IGNORECASE,
+        )
+        if education_context and any(
+            pattern.search(fragment) for _, pattern in _DEGREE_PATTERNS
+        ):
+            continue
         terms = _open_terms_from_fragment(fragment)
         if requirement_type == "mandatory":
             mandatory.update(terms)
@@ -874,6 +886,7 @@ class JobRequirements:
 
     mandatory_skills: frozenset[str]
     mandatory_skills_not_stated: bool
+    mandatory_skill_alternatives: tuple[frozenset[str], ...]
     preferred_skills: frozenset[str]
     preferred_skills_not_stated: bool
     open_terms_mandatory: frozenset[str]
@@ -888,6 +901,59 @@ class JobRequirements:
     title_not_stated: bool
 
 
+def _mandatory_skill_alternatives(
+    text: str,
+    mandatory_skills: set[str],
+) -> tuple[frozenset[str], ...]:
+    """Keep explicit “A or B” requirements as one choice rather than two gaps."""
+    groups = []
+    context: str | None = None
+    heading_types = {
+        "must have": "mandatory",
+        "must haves": "mandatory",
+        "required": "mandatory",
+        "requirements": "mandatory",
+        "required skills": "mandatory",
+        "required qualifications": "mandatory",
+        "qualifications": "mandatory",
+        "minimum qualifications": "mandatory",
+        "mandatory skills": "mandatory",
+        "preferred": "preferred",
+        "preferred skills": "preferred",
+        "nice to have": "preferred",
+        "bonus skills": "preferred",
+    }
+    fragments = re.split(r"\n+|(?<=[.!?])\s+", clean_text(text))
+    for raw_fragment in fragments:
+        is_bullet = bool(_BULLET.match(raw_fragment))
+        fragment = _BULLET.sub("", raw_fragment).strip()
+        label, separator, remainder = fragment.partition(":")
+        normalized_label = re.sub(r"[^a-z0-9]+", " ", label.casefold()).strip()
+        if normalized_label in heading_types:
+            context = heading_types[normalized_label]
+            fragment = remainder.strip() if separator else ""
+        if not fragment:
+            continue
+        if _PREFERRED_MARKER.search(fragment):
+            context = None
+            continue
+        mandatory_context = bool(_MANDATORY_MARKER.search(fragment)) or (
+            is_bullet and context == "mandatory"
+        ) or context == "mandatory"
+        if not mandatory_context:
+            continue
+        alternatives = re.split(r"\bor\b", fragment, maxsplit=1, flags=re.IGNORECASE)
+        if len(alternatives) != 2:
+            continue
+        left, _ = extract_skills(alternatives[0])
+        right, _ = extract_skills(alternatives[1])
+        left.intersection_update(mandatory_skills)
+        right.intersection_update(mandatory_skills)
+        if left and right:
+            groups.append(frozenset(left | right))
+    return tuple(groups)
+
+
 def parse_job_description(text: str | None) -> JobRequirements:
     """Parse requirements independently so absent criteria are not mismatches."""
     cleaned = clean_text(text)
@@ -900,6 +966,7 @@ def parse_job_description(text: str | None) -> JobRequirements:
     return JobRequirements(
         mandatory_skills=frozenset(mandatory),
         mandatory_skills_not_stated=mandatory_missing,
+        mandatory_skill_alternatives=_mandatory_skill_alternatives(cleaned, mandatory),
         preferred_skills=frozenset(preferred),
         preferred_skills_not_stated=preferred_missing,
         open_terms_mandatory=frozenset(open_mandatory),

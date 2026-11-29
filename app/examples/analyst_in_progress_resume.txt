@@ -1,0 +1,8 @@
+PROFILE
+Data Analyst Intern with academic projects in reporting and data analysis.
+
+SKILLS
+Python; SQL; Pandas; NumPy; scikit-learn; Tableau; Git
+
+EDUCATION
+B.Tech in Computer Science, 2027

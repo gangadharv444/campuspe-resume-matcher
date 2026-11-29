@@ -12,9 +12,9 @@ the train and regular test splits. Design and operations are held out as
 unseen job families. See [data/README.md](data/README.md) for generation,
 labeling, data-quality checks, and limitations.
 
-The selected Random Forest achieved grouped-CV macro-F1 of 0.912, regular-test
-macro-F1 of 0.902, and unseen-family macro-F1 of 0.894. Its measured regular
-test accuracy was 0.901, not 98%; the evaluation details and sanity checks are
+The selected Random Forest achieved grouped-CV macro-F1 of 0.899, regular-test
+macro-F1 of 0.881, and unseen-family macro-F1 of 0.880. Its measured regular
+test accuracy was 0.880, not 98%; the evaluation details and sanity checks are
 in [reports/evaluation.md](reports/evaluation.md) and
 [reports/sanity_checks.md](reports/sanity_checks.md). These numbers measure
 agreement with synthetic labels only.
@@ -68,31 +68,34 @@ non-English text can reduce extraction coverage; overlong input is truncated
 and flagged.
 
 This is a captured result from running `python scripts/try_predict.py` with the
-included good-match example and the local trained model:
+included in-progress Data Analyst example and the local trained model:
 
 ```json
 {
-  "score": 75,
+  "score": 76,
+  "raw_score": 76.06553871847349,
   "suitability": "Suitable",
-  "confidence": 0.8648241513645024,
+  "confidence": 0.9031157824379936,
   "matched_skills": [
-    "Amazon Web Services",
-    "pandas",
-    "Python"
+    "Python",
+    "SQL",
+    "Tableau"
   ],
   "missing_mandatory_skills": [],
   "unverified_requirements": [],
   "experience_assessment": {
-    "required_years": 4.0,
-    "candidate_years": 5.0,
-    "status": "meets"
+    "required_years": null,
+    "candidate_years": null,
+    "status": "unknown"
   },
   "qualification_assessment": {
     "required": "bachelor",
     "candidate": "bachelor",
-    "status": "meets"
+    "in_progress": true,
+    "status": "meets",
+    "note": "The job description accepts candidates currently pursuing the degree."
   },
-  "explanation": "The strongest tree-model signals were matched mandatory skill count was 2.00 supported this rating; missing mandatory skill count was 0.00 supported this rating; skill jaccard was 1.00 supported this rating.",
+  "explanation": "The strongest tree-model signals were mandatory-skill coverage was 100% (supports this rating); related-skill coverage was 100% (supports this rating); Matched 3 of 3 recognised mandatory skills (supports this rating).",
   "warnings": [],
   "reliable": true,
   "reliability_notes": []
@@ -117,7 +120,7 @@ external model calls.
 The tested environment and measured prediction timing were:
 
 - Python version: **3.13.5** (`.venv` interpreter).
-- `python scripts/benchmark_predict.py`: mean **31.76 ms** and p95 **32.43 ms**
+- `python scripts/benchmark_predict.py`: mean **32.66 ms** and p95 **33.22 ms**
   over its warm-up followed by **20** calls. These timings depend on the
   machine and local model artifact.
 
@@ -170,12 +173,13 @@ mitigations, is in [reports/critical_thinking.md](reports/critical_thinking.md).
 | Taxonomy and preprocessing | [skills taxonomy](src/skills_taxonomy.py), [data generator](src/generate_data.py), [preprocessing](src/preprocess.py), [pair features](src/features.py) |
 | Modeling and analysis code | [EDA](src/eda.py), [training](src/train.py), [sanity checks](src/sanity_checks.py), [evaluation](src/evaluate.py), [prediction API](src/predict.py) |
 | User interface | [Streamlit app](app/streamlit_app.py) |
-| Example inputs | [Good-match resume](app/examples/good_match_resume.txt), [good-match JD](app/examples/good_match_jd.txt), [clear-mismatch resume](app/examples/clear_mismatch_resume.txt), [clear-mismatch JD](app/examples/clear_mismatch_jd.txt) |
+| Example inputs | [Good-match resume](app/examples/good_match_resume.txt), [good-match JD](app/examples/good_match_jd.txt), [in-progress analyst resume](app/examples/analyst_in_progress_resume.txt), [analyst internship JD](app/examples/analyst_intern_jd.txt), [clear-mismatch resume](app/examples/clear_mismatch_resume.txt), [clear-mismatch JD](app/examples/clear_mismatch_jd.txt) |
 | Runnable scripts | [Prediction example](scripts/try_predict.py), [latency benchmark](scripts/benchmark_predict.py) |
 | Trained artifact | [Selected model](models/best_model.joblib) |
 | Notebook | [EDA notebook](notebooks/eda.ipynb) |
 | Tests | [Data generation](tests/test_data_generation.py), [EDA](tests/test_eda.py), [preprocessing and features](tests/test_preprocess_features.py), [training](tests/test_train.py), [sanity checks](tests/test_sanity_checks.py), [evaluation](tests/test_evaluate.py), [prediction](tests/test_predict.py) |
 | Reports | [EDA findings](reports/eda_findings.md), [feature reference](reports/feature_list.md), [experiment log](reports/experiment_log.csv), [model comparison](reports/model_comparison.md), [sanity checks](reports/sanity_checks.md), [evaluation](reports/evaluation.md), [critical thinking](reports/critical_thinking.md) |
+| Archived v1 reports | [v1 experiment log](reports/archive_v1/experiment_log.csv), [v1 model comparison](reports/archive_v1/model_comparison.md), [v1 evaluation](reports/archive_v1/evaluation.md) |
 | EDA figures | [Class balance](reports/figures/class_balance.png), [Score by family](reports/figures/score_by_job_family.png), [Feature-label correlations](reports/figures/feature_label_correlations.png), [Mandatory coverage](reports/figures/mandatory_coverage_by_label.png), [TF-IDF and stuffing](reports/figures/tfidf_keyword_stuffing.png), [Missing experience](reports/figures/missing_experience_by_label.png), [Anomalies and outliers](reports/figures/anomalies_outliers.png), [Family composition](reports/figures/family_class_composition.png) |
 | Evaluation figures | [Calibration](reports/figures/evaluation_calibration.png), [Learning curve](reports/figures/evaluation_learning_curve.png) |
 

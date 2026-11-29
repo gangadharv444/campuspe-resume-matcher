@@ -1,0 +1,5 @@
+Data Analyst Intern
+Requirements:
+- Python and SQL
+- Tableau or Power BI
+- Currently pursuing a Bachelor's degree in Computer Science or related field

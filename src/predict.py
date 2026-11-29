@@ -14,7 +14,7 @@ import pandas as pd
 
 from src.preprocess import (
     clean_text,
-    extract_education_level,
+    extract_education_details,
     extract_skills,
     extract_years_of_experience,
     match_open_terms,
@@ -327,10 +327,14 @@ def _assess_qualification(
     resume: str,
     required_degree: str | None,
     requirement_not_stated: bool,
+    job_description: str,
 ) -> tuple[dict[str, Any], bool]:
     """Compare normalized education levels without treating silence as a mismatch."""
     sections = split_resume_sections(resume)
-    candidate, candidate_missing = extract_education_level(sections["education"] or resume)
+    candidate, candidate_missing, in_progress = extract_education_details(
+        sections["education"] or resume
+    )
+    note = None
     if requirement_not_stated:
         status = "unknown"
         required = None
@@ -340,6 +344,19 @@ def _assess_qualification(
     elif candidate_missing or candidate is None:
         status = "unknown"
         required = required_degree
+        note = "Candidate education was not stated in the resume."
+    elif in_progress and not re.search(
+        r"\b(?:pursuing|currently enrolled|currently studying|final[- ]year|"
+        r"degree in progress|ongoing study)\b",
+        job_description,
+        re.IGNORECASE,
+    ):
+        status = "unknown"
+        required = required_degree
+        note = (
+            "The candidate's degree is in progress, but the job description does not "
+            "state that ongoing study is accepted."
+        )
     else:
         status = (
             "meets"
@@ -347,8 +364,16 @@ def _assess_qualification(
             else "below"
         )
         required = required_degree
+        if in_progress and status == "meets":
+            note = "The job description accepts candidates currently pursuing the degree."
     return (
-        {"required": required, "candidate": candidate, "status": status},
+        {
+            "required": required,
+            "candidate": candidate,
+            "in_progress": in_progress,
+            "status": status,
+            "note": note,
+        },
         candidate_missing,
     )
 
@@ -371,11 +396,12 @@ def _requirement_details(
         (resume_skills & required_skills) | matched_open_terms,
         key=str.casefold,
     )
+    missing_mandatory_set = set(requirements.mandatory_skills) - resume_skills
+    for alternatives in requirements.mandatory_skill_alternatives:
+        if alternatives & resume_skills:
+            missing_mandatory_set.difference_update(alternatives)
     missing_mandatory = (
-        sorted(
-            set(requirements.mandatory_skills) - resume_skills,
-            key=str.casefold,
-        )
+        sorted(missing_mandatory_set, key=str.casefold)
         if not skills_missing and not requirements.mandatory_skills_not_stated
         else []
     )
@@ -403,15 +429,16 @@ def _requirement_details(
         resume,
         requirements.required_degree,
         requirements.required_degree_not_stated,
+        jd,
     )
     if (
         not requirements.required_degree_not_stated
         and requirements.required_degree not in {None, "none"}
-        and qualification_missing
+        and (qualification_missing or qualification["status"] == "unknown")
     ):
         unverified.append(
             f"Education: {requirements.required_degree} required "
-            "(candidate education not stated)"
+            f"({qualification['note'] or 'candidate education could not be verified'})"
         )
     if skills_missing and required_skills:
         warnings.append(
@@ -604,7 +631,9 @@ def _failed_prediction(error: Exception) -> dict[str, Any]:
         "qualification_assessment": {
             "required": None,
             "candidate": None,
+            "in_progress": False,
             "status": "unknown",
+            "note": "Qualification assessment could not be completed.",
         },
         "explanation": "No prediction was available because inference failed.",
         "warnings": [

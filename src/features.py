@@ -172,18 +172,45 @@ def _skill_features(
     """Keep hard requirements, preferences, and missing evidence separately measurable."""
     mandatory = set(requirements.mandatory_skills)
     preferred = set(requirements.preferred_skills)
+    alternative_groups = [
+        set(group) & mandatory
+        for group in requirements.mandatory_skill_alternatives
+        if set(group) & mandatory
+    ]
+    alternative_members = set().union(*alternative_groups) if alternative_groups else set()
+    mandatory_core = mandatory - alternative_members
+    effective_mandatory = mandatory_core | {
+        next(iter(sorted(group & resume_skills, key=str.casefold)))
+        if group & resume_skills
+        else next(iter(sorted(group, key=str.casefold)))
+        for group in alternative_groups
+    }
+    matched_mandatory_units = len(mandatory_core & resume_skills) + sum(
+        bool(group & resume_skills) for group in alternative_groups
+    )
+    mandatory_unit_count = len(mandatory_core) + len(alternative_groups)
     open_mandatory = set(requirements.open_terms_mandatory)
     open_preferred = set(requirements.open_terms_preferred)
     open_terms = open_mandatory | open_preferred
     open_matches = match_open_terms(resume_text, open_terms)
-    all_requirements = mandatory | preferred
+    all_requirements = effective_mandatory | preferred
     mandatory_unavailable = resume_skills_missing or requirements.mandatory_skills_not_stated
     preferred_unavailable = resume_skills_missing or requirements.preferred_skills_not_stated
     return {
-        "mandatory_skill_coverage": _coverage(mandatory, resume_skills, mandatory_unavailable),
+        "mandatory_skill_coverage": (
+            matched_mandatory_units / mandatory_unit_count
+            if not mandatory_unavailable and mandatory_unit_count
+            else _MISSING
+        ),
         "preferred_skill_coverage": _coverage(preferred, resume_skills, preferred_unavailable),
-        "matched_mandatory_skill_count": _matched_count(mandatory, resume_skills, mandatory_unavailable),
-        "missing_mandatory_skill_count": _missing_count(mandatory, resume_skills, mandatory_unavailable),
+        "matched_mandatory_skill_count": (
+            float(matched_mandatory_units) if not mandatory_unavailable else _MISSING
+        ),
+        "missing_mandatory_skill_count": (
+            float(mandatory_unit_count - matched_mandatory_units)
+            if not mandatory_unavailable
+            else _MISSING
+        ),
         "matched_preferred_skill_count": _matched_count(preferred, resume_skills, preferred_unavailable),
         "missing_preferred_skill_count": _missing_count(preferred, resume_skills, preferred_unavailable),
         "resume_skills_missing": float(resume_skills_missing),
@@ -202,7 +229,7 @@ def _skill_features(
             resume_skills_missing or not all_requirements,
         ),
         "related_skill_coverage": _related_coverage(
-            mandatory,
+            effective_mandatory,
             resume_skills,
             mandatory_unavailable,
         ),

@@ -1006,7 +1006,7 @@ def run_evaluation(
     if fix_impact is not None:
         lines.extend(
             [
-                "Held-out model metrics before the fixes use the preserved pre-fix training log; "
+                "Held-out model metrics before the fixes use the preserved v1 training log; "
                 "after metrics use the retrained model on the same pair IDs.",
                 "",
                 _markdown_table(
