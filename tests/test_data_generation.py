@@ -67,6 +67,23 @@ class DatasetGenerationTests(unittest.TestCase):
                 job_splits.setdefault(row["jd_id"], set()).add(row["split"])
             self.assertTrue(all(len(splits) == 1 for splits in job_splits.values()))
 
+    def test_test_jds_balance_seniority_and_keep_entry_in_training(self):
+        with tempfile.TemporaryDirectory() as temporary_directory:
+            output_dir = Path(temporary_directory)
+            summary = generate_dataset(
+                output_dir,
+                n_jobs=50,
+                n_resumes=100,
+                pairs_per_job=10,
+                seed=23,
+            )
+
+        distribution = summary["seniority_distribution_by_split"]
+        test_counts = distribution["test"]
+        self.assertIn("Entry", test_counts)
+        self.assertIn("Entry", distribution["train"])
+        self.assertLessEqual(max(test_counts.values()) - min(test_counts.values()), 1)
+
     def test_fixed_seed_is_stable_across_python_hash_seeds(self) -> None:
         with tempfile.TemporaryDirectory() as temporary_directory:
             first = Path(temporary_directory) / "first"

@@ -381,6 +381,38 @@ def _choose_profiles(
     return selected[:per_job]
 
 
+def _choose_test_jobs(jobs: list[dict[str, Any]], seed: int) -> set[str]:
+    """Balance regular test seniority without consuming the generation RNG stream."""
+    split_rng = random.Random(seed)
+    selected: set[str] = set()
+    seniority_counts: Counter[str] = Counter()
+    families = dict.fromkeys(
+        job["family"] for job in jobs if job["family"] not in UNSEEN_TEST_FAMILIES
+    )
+    for family in families:
+        family_jobs = [job for job in jobs if job["family"] == family]
+        test_count = len(family_jobs) // 5
+        by_seniority: dict[str, list[dict[str, Any]]] = {}
+        for job in family_jobs:
+            by_seniority.setdefault(job["seniority"], []).append(job)
+        for candidates in by_seniority.values():
+            candidates.sort(key=lambda job: job["jd_id"])
+        for _ in range(test_count):
+            available = [
+                level for level, candidates in by_seniority.items() if candidates
+            ]
+            lowest_count = min(seniority_counts[level] for level in available)
+            balanced_levels = sorted(
+                level for level in available if seniority_counts[level] == lowest_count
+            )
+            level = split_rng.choice(balanced_levels)
+            job = split_rng.choice(by_seniority[level])
+            selected.add(job["jd_id"])
+            by_seniority[level].remove(job)
+            seniority_counts[level] += 1
+    return selected
+
+
 def generate_dataset(
     output_dir: Path,
     *,
@@ -426,6 +458,15 @@ def generate_dataset(
             job = _make_job_description(jd_id, family, local_index, rng)
             jobs.append(job)
             (jd_dir / f"{jd_id}.txt").write_text(job["text"] + "\n", encoding="utf-8")
+    test_jd_ids = _choose_test_jobs(jobs, seed + 1)
+    split_by_jd = {
+        job["jd_id"]: (
+            "test_unseen_family"
+            if job["family"] in UNSEEN_TEST_FAMILIES
+            else "test" if job["jd_id"] in test_jd_ids else "train"
+        )
+        for job in jobs
+    }
 
     minimum_pool = min(len(profiles) for profiles in profiles_by_family.values())
     largest_quota = max(round(pairs_per_job * 0.40), pairs_per_job - round(pairs_per_job * 0.40) - round(pairs_per_job * 0.20))
@@ -443,10 +484,7 @@ def generate_dataset(
     class_counts: Counter[str] = Counter()
     noise_count = 0
     pair_rows: list[dict[str, Any]] = []
-    job_count_by_family = Counter()
     for job in jobs:
-        local_index = job_count_by_family[job["family"]]
-        job_count_by_family[job["family"]] += 1
         selected = _choose_profiles(job, profiles_by_family, pairs_per_job, usage, rng)
         for profile in selected:
             usage[profile["resume_id"]] += 1
@@ -454,12 +492,7 @@ def generate_dataset(
             noisy_label, changed = _label_for(latent_score, rng)
             noise_count += int(changed)
             observed_score = max(0, min(100, round(latent_score * 100 + rng.uniform(-5, 5))))
-            if job["family"] in UNSEEN_TEST_FAMILIES:
-                split = "test_unseen_family"
-            elif local_index % 5 == 0:
-                split = "test"
-            else:
-                split = "train"
+            split = split_by_jd[job["jd_id"]]
             pair_id = f"pair_{len(pair_rows) + 1:06d}"
             pair_rows.append(
                 {
@@ -490,6 +523,16 @@ def generate_dataset(
         "label_noise_rate": noise_count / len(pair_rows),
         "duplicate_job_resume_pairs": duplicate_pairs,
         "unseen_family_pairs": sum(row["split"] == "test_unseen_family" for row in pair_rows),
+        "seniority_distribution_by_split": {
+            split: dict(
+                Counter(
+                    job["seniority"]
+                    for job in jobs
+                    if split_by_jd[job["jd_id"]] == split
+                )
+            )
+            for split in ("train", "test", "test_unseen_family")
+        },
         "output_dir": str(output_dir),
     }
     if duplicate_pairs:

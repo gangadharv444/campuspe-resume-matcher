@@ -46,10 +46,12 @@ profiles, and profiles with missing information.
 `pairs.csv` contains `job_family`, `pair_id`, `jd_id`, `resume_id`, `label`,
 `score`, and `split`. Design and operations are reserved entirely as
 `test_unseen_family` for family-generalization experiments. For other families,
-whole job descriptions are assigned to `test` or `train`; a `jd_id` never
-appears in more than one split. The hidden scoring attributes are not exported
-as pair columns. Feature preprocessing and vectorizer fitting must still happen
-inside each training fold, and experiments should group by `jd_id`.
+whole job descriptions are assigned to `test` or `train` using a separate
+`Random(seed + 1)` stream. Per-family test selection balances seniority without
+changing the main generation RNG or the generated text, labels, or scores. A
+`jd_id` never appears in more than one split. The hidden scoring attributes are
+not exported as pair columns. Feature preprocessing and vectorizer fitting must
+still happen inside each training fold, and experiments should group by `jd_id`.
 
 ## Assumptions and limitations
 
@@ -82,6 +84,17 @@ test, and 1,200 unseen-family test pairs. These counts come from a completed
 default generator run; reruns with another seed can differ. The generator
 reports pair counts, class counts, duplicate-pair count, and label-noise rate
 on every run.
+
+The regenerated seed-42 seniority counts are by job description (not pair):
+
+| Split | Entry | Associate | Mid-level | Senior | Lead |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| train | 19 | 19 | 20 | 19 | 19 |
+| test | 5 | 5 | 4 | 5 | 5 |
+| test_unseen_family | 6 | 6 | 6 | 6 | 6 |
+
+This removes the prior confound where every regular test posting was Entry and
+none of the Entry postings appeared in training.
 
 Visible resume text can contain irrelevant or inflated skill mentions by design;
 these are hard negatives and a source of realistic label ambiguity. The latent
