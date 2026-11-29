@@ -137,6 +137,33 @@ class PreprocessingTests(unittest.TestCase):
             ("software development", False),
         )
 
+    def test_role_family_uses_titles_before_skill_votes(self) -> None:
+        self.assertEqual(extract_role_family("Data Analyst Intern"), ("data and machine learning", False))
+        self.assertEqual(
+            extract_role_family("data analysis and machine learning projects"),
+            ("data and machine learning", False),
+        )
+        self.assertEqual(
+            parse_job_description(
+                "Data Analyst Intern\nRequirements:\n- SQL\n- Tableau"
+            ).role_family,
+            "data and machine learning",
+        )
+        self.assertEqual(
+            extract_role_family("PROFILE\nMarketing Analyst\nSKILLS\nSQL; Tableau"),
+            ("marketing", False),
+        )
+
+    def test_role_family_can_be_inferred_from_requirement_and_resume_skills(self) -> None:
+        self.assertEqual(
+            parse_job_description("Requirements:\n- SQL\n- Tableau").role_family,
+            "data and machine learning",
+        )
+        self.assertEqual(
+            extract_role_family("SKILLS\nSQL; Tableau; Power BI"),
+            ("data and machine learning", False),
+        )
+
     def test_jd_parser_extracts_requirement_types_and_missing_flags(self) -> None:
         parsed = parse_job_description(
             "Senior Data and Machine Learning Specialist\n"
@@ -277,6 +304,28 @@ class PairFeatureTests(unittest.TestCase):
         self.assertTrue(math.isnan(known_terms_only.loc[0, "open_term_count"]))
         self.assertTrue(math.isnan(known_terms_only.loc[0, "open_terms_missing"]))
         self.assertEqual(known_terms_only.loc[0, "open_terms_not_stated"], 1.0)
+
+    def test_pair_table_job_family_hint_does_not_change_features(self) -> None:
+        pairs = pd.DataFrame(
+            [
+                {
+                    "split": "train",
+                    "job_family": "software development",
+                    "resume_text": "Data Analyst Intern\nSKILLS\nSQL; Tableau",
+                    "jd_text": "Data Analyst Intern\nRequired skills: SQL and Tableau.",
+                },
+                {
+                    "split": "train",
+                    "job_family": "marketing",
+                    "resume_text": "Data Analyst Intern\nSKILLS\nSQL; Tableau",
+                    "jd_text": "Data Analyst Intern\nRequired skills: SQL and Tableau.",
+                },
+            ]
+        )
+        features = PairFeatureBuilder(include_embeddings=False).fit(pairs).transform(pairs)
+
+        pd.testing.assert_frame_equal(features.iloc[[0]].reset_index(drop=True), features.iloc[[1]].reset_index(drop=True))
+        self.assertEqual(features.loc[0, "role_family_similarity"], 1.0)
 
     def test_keyword_stuffing_counts_project_context(self) -> None:
         pairs = pd.DataFrame(

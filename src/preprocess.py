@@ -401,8 +401,114 @@ def extract_education_details(text: str | None) -> tuple[str | None, bool, bool]
     return level, False, in_progress
 
 
-def extract_role_family(text: str | None) -> tuple[str | None, bool]:
-    """Prefer explicit family names and use recognized skills only as a fallback."""
+_ROLE_FAMILY_TITLE_PATTERNS: tuple[tuple[str, re.Pattern[str]], ...] = (
+    ("finance and accounting", re.compile(
+        r"\b(?:finance|financial|account(?:ant|ing)|auditor|bookkeeper|taxation)\b",
+        re.IGNORECASE,
+    )),
+    ("human resources", re.compile(
+        r"\b(?:human resources|hr|recruit(?:er|ing|ment)|talent acquisition|"
+        r"people operations)\b",
+        re.IGNORECASE,
+    )),
+    ("sales", re.compile(
+        r"\b(?:sales|account executive|business development|sales development|"
+        r"sdr|bdr|customer success)\b",
+        re.IGNORECASE,
+    )),
+    ("marketing", re.compile(
+        r"\b(?:marketing|seo|sem|brand|campaign|growth|content strategist|"
+        r"digital advertising)\b",
+        re.IGNORECASE,
+    )),
+    ("design", re.compile(
+        r"\b(?:designer|design|graphic|visual|ux|ui|user experience|user interface)\b",
+        re.IGNORECASE,
+    )),
+    ("operations", re.compile(
+        r"\b(?:operations|operational|supply chain|logistics|procurement|"
+        r"warehouse|process analyst)\b",
+        re.IGNORECASE,
+    )),
+    ("DevOps and cloud", re.compile(
+        r"\b(?:devops|cloud|site reliability|sre|platform|infrastructure|"
+        r"systems? administrator|network engineer)\b",
+        re.IGNORECASE,
+    )),
+    ("web and frontend", re.compile(
+        r"\b(?:front[ -]?end|web developer|web engineer|ui developer|"
+        r"react developer)\b",
+        re.IGNORECASE,
+    )),
+    ("data and machine learning", re.compile(
+        r"\b(?:data|analyst|analytics|machine learning|ml|ai|"
+        r"business intelligence|statistician)\b",
+        re.IGNORECASE,
+    )),
+    ("software development", re.compile(
+        r"\b(?:software|developer|programmer|backend engineer|"
+        r"full[ -]?stack|application engineer|engineer)\b",
+        re.IGNORECASE,
+    )),
+)
+
+
+def _explicit_role_family(text: str) -> str | None:
+    """Keep authored family labels authoritative before inferring from role language."""
+    matches = [
+        (match.start(), -len(family), family)
+        for family in SKILL_TAXONOMY
+        if (
+            match := re.search(
+                rf"(?<![a-z0-9]){re.escape(family)}(?![a-z0-9])",
+                text,
+                re.IGNORECASE,
+            )
+        )
+    ]
+    return min(matches)[2] if matches else None
+
+
+def _role_family_from_title(title: str | None) -> str | None:
+    """Use title language to distinguish similar skill sets before fallback voting."""
+    if not title:
+        return None
+    for family, pattern in _ROLE_FAMILY_TITLE_PATTERNS:
+        if pattern.search(title):
+            return family
+    return None
+
+
+def _family_for_skills(skills: set[str]) -> str | None:
+    """Infer a unique family only when its taxonomy skills have the strongest vote."""
+    family_skills = {
+        family: {
+            skill
+            for category_skills in category_map.values()
+            for skill in category_skills
+        }
+        for family, category_map in SKILL_TAXONOMY.items()
+    }
+    for family, extended_skills in EXTENDED_SKILLS.items():
+        family_skills.setdefault(family, set()).update(extended_skills)
+    family_counts = {
+        family: len(skills & known_skills)
+        for family, known_skills in family_skills.items()
+    }
+    highest = max(family_counts.values(), default=0)
+    winners = [
+        family for family, count in family_counts.items()
+        if count == highest and count > 0
+    ]
+    return winners[0] if len(winners) == 1 else None
+
+
+def extract_role_family(
+    text: str | None,
+    *,
+    job_description: bool = False,
+) -> tuple[str | None, bool]:
+    """Prefer authored labels, then infer a role from its headline and relevant skills."""
     cleaned = clean_text(text)
     if not cleaned:
         return None, True
@@ -413,41 +519,28 @@ def extract_role_family(text: str | None) -> tuple[str | None, bool]:
     )
     if transition:
         destination = transition.group(1)
-        for family in sorted(SKILL_TAXONOMY, key=len, reverse=True):
-            if re.search(
-                rf"(?<![a-z0-9]){re.escape(family)}(?![a-z0-9])",
-                destination,
-                re.IGNORECASE,
-            ):
-                return family, False
-    matches: list[tuple[int, int, str]] = []
-    for family in SKILL_TAXONOMY:
-        pattern = re.compile(
-            rf"(?<![a-z0-9]){re.escape(family)}(?![a-z0-9])",
-            re.IGNORECASE,
-        )
-        match = pattern.search(cleaned)
-        if match:
-            matches.append((match.start(), -len(family), family))
-    if matches:
-        return min(matches)[2], False
+        family = _explicit_role_family(destination) or _role_family_from_title(destination)
+        if family:
+            return family, False
 
-    skills, skills_missing = extract_skills(cleaned)
-    if skills_missing:
-        return None, True
-    family_counts = {
-        family: sum(
-            skill in skills
-            for category_skills in categories.values()
-            for skill in category_skills
-        )
-        for family, categories in SKILL_TAXONOMY.items()
-    }
-    highest = max(family_counts.values(), default=0)
-    winners = [family for family, count in family_counts.items() if count == highest and count > 0]
-    if len(winners) != 1:
-        return None, True
-    return winners[0], False
+    if not transition:
+        family = _explicit_role_family(cleaned)
+        if family:
+            return family, False
+
+    title, _ = extract_title(cleaned, job_description=job_description)
+    family = _role_family_from_title(title)
+    if family:
+        return family, False
+
+    if job_description:
+        skills, _, _, _ = _jd_skill_sets(cleaned)
+    else:
+        skills, skills_missing = extract_skills(cleaned)
+        if skills_missing:
+            return None, True
+    family = _family_for_skills(skills)
+    return (family, False) if family else (None, True)
 
 
 def extract_title(text: str | None, *, job_description: bool = False) -> tuple[str | None, bool]:
@@ -802,7 +895,7 @@ def parse_job_description(text: str | None) -> JobRequirements:
     open_mandatory, open_preferred = _jd_open_terms(cleaned)
     min_years, min_years_missing = _minimum_experience(cleaned)
     degree, degree_missing = _required_degree(cleaned)
-    family, family_missing = extract_role_family(cleaned)
+    family, family_missing = extract_role_family(cleaned, job_description=True)
     title, title_missing = extract_title(cleaned, job_description=True)
     return JobRequirements(
         mandatory_skills=frozenset(mandatory),

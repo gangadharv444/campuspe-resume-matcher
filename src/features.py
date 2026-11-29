@@ -263,11 +263,10 @@ def _experience_education_features(
 def _role_title_features(
     resume_text: str,
     requirements: JobRequirements,
-    job_family_hint: str | None,
 ) -> dict[str, float]:
     """Compare role context only when the resume and posting provide evidence."""
     resume_family, resume_family_missing = extract_role_family(resume_text)
-    job_family = requirements.role_family or job_family_hint
+    job_family = requirements.role_family
     job_family_missing = not bool(job_family)
     resume_title, resume_title_missing = extract_title(resume_text)
     title_similarity = (
@@ -328,7 +327,7 @@ def _resume_shape_features(
     return features, skills_section_text, requirements_text
 
 
-def _pair_features(resume_text: str, jd_text: str, job_family_hint: str | None) -> tuple[dict[str, float], str, str]:
+def _pair_features(resume_text: str, jd_text: str) -> tuple[dict[str, float], str, str]:
     """Extract interpretable fields and retain text views for vector features."""
     sections = split_resume_sections(resume_text)
     resume_skills, resume_skills_missing = extract_skills(resume_text)
@@ -338,7 +337,7 @@ def _pair_features(resume_text: str, jd_text: str, job_family_hint: str | None) 
         "jd_text_missing": float(not bool(jd_text)),
         **_skill_features(resume_text, resume_skills, resume_skills_missing, requirements),
         **_experience_education_features(resume_text, sections["education"], requirements),
-        **_role_title_features(resume_text, requirements, job_family_hint),
+        **_role_title_features(resume_text, requirements),
     }
     shape_features, skills_section_text, requirements_text = _resume_shape_features(
         resume_text,
@@ -437,7 +436,7 @@ class PairFeatureBuilder:
         if not self._fitted or self._vectorizer is None:
             raise RuntimeError("Call fit(training_pairs) before transform(pairs).")
         if pairs.empty:
-            columns = list(_pair_features("", "", None)[0])
+            columns = list(_pair_features("", "")[0])
             if not self.include_embeddings:
                 columns = [
                     column for column in columns
@@ -448,14 +447,10 @@ class PairFeatureBuilder:
         jd_texts = _text_column(pairs, "jd_text")
         rows: list[dict[str, float]] = []
         skill_views: list[tuple[str, str]] = []
-        for index, (resume_text, jd_text) in enumerate(zip(resume_texts, jd_texts)):
-            family_hint = None
-            if "job_family" in pairs.columns and not pd.isna(pairs.iloc[index]["job_family"]):
-                family_hint = str(pairs.iloc[index]["job_family"])
+        for resume_text, jd_text in zip(resume_texts, jd_texts):
             features, skills_text, requirements_text = _pair_features(
                 resume_text,
                 jd_text,
-                family_hint,
             )
             rows.append(features)
             skill_views.append((skills_text, requirements_text))
