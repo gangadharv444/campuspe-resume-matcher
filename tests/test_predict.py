@@ -1,11 +1,15 @@
 from __future__ import annotations
 
 import json
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
+import numpy as np
+import pandas as pd
+
 from src.features import PairFeatureBuilder
-from src.predict import _load_model, extract_resume_pdf, predict
+from src.predict import _explanation, _load_model, extract_resume_pdf, predict
 
 
 RESUME = (
@@ -113,6 +117,32 @@ class PredictionTests(unittest.TestCase):
         self.assertIn("global importance", result["explanation"])
         self.assertTrue(any("SHAP explanation failed" in item for item in result["warnings"]))
 
+    def test_explanation_formats_skill_counts_as_integer_sentence(self) -> None:
+        features = pd.DataFrame(
+            [
+                {
+                    "matched_mandatory_skill_count": 1.0,
+                    "missing_mandatory_skill_count": 1.0,
+                }
+            ]
+        )
+        classifier = SimpleNamespace(classes_=["Suitable"])
+        shap_result = SimpleNamespace(values=[np.asarray([[0.7]])])
+        with patch("src.predict._load_explainer", return_value=lambda _: shap_result):
+            explanation = _explanation(
+                np.asarray([[1.0]]),
+                np.asarray(["matched_mandatory_skill_count"]),
+                features,
+                classifier,
+                "Suitable",
+            )
+
+        self.assertIn(
+            "Matched 1 of 2 recognised mandatory skills (supports this rating)",
+            explanation,
+        )
+        self.assertNotIn("weighed against", explanation)
+
     def test_model_failure_returns_explicit_non_reliable_result(self) -> None:
         with patch("src.predict._load_model", side_effect=OSError("missing model")):
             result = predict(RESUME, JOB_DESCRIPTION)
@@ -163,6 +193,7 @@ class PredictionTests(unittest.TestCase):
                 for item in absent["unverified_requirements"])
         )
         self.assertTrue(any("More than 30%" in item for item in absent["warnings"]))
+        self.assertIn("2 unrecognised JD terms", absent["explanation"])
 
     def test_non_english_and_overlong_text_are_flagged(self) -> None:
         non_english = predict("\u7ecf\u9a8c\u4e30\u5bcc\u7684\u6570\u636e\u5de5\u7a0b\u5e08", JOB_DESCRIPTION)

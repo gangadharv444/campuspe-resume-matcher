@@ -34,7 +34,13 @@ EDUCATION_RANK = {"none": 0, "diploma": 1, "bachelor": 2, "master": 3, "phd": 4}
 FEATURE_LABELS = {
     "mandatory_skill_coverage": "mandatory-skill coverage",
     "preferred_skill_coverage": "preferred-skill coverage",
+    "matched_mandatory_skill_count": "matched mandatory skills",
+    "missing_mandatory_skill_count": "missing mandatory skills",
+    "matched_preferred_skill_count": "matched preferred skills",
+    "missing_preferred_skill_count": "missing preferred skills",
     "related_skill_coverage": "related-skill coverage",
+    "open_term_count": "unrecognised JD terms",
+    "open_terms_missing": "unrecognised JD terms not found in the resume",
     "role_family_similarity": "role-family similarity",
     "title_similarity": "job-title similarity",
     "experience_gap": "experience relative to the minimum",
@@ -46,6 +52,8 @@ FEATURE_LABELS = {
     "resume_skills_missing": "recognized resume skill evidence",
     "education_missing": "education information",
     "experience_missing": "experience information",
+    "resume_length_chars": "resume character count",
+    "resume_length_words": "resume word count",
 }
 
 
@@ -131,7 +139,11 @@ def _class_shap_values(
     raise ValueError(f"Unexpected SHAP value shape: {array.shape}.")
 
 
-def _feature_value_text(name: str, value: float) -> str:
+def _feature_value_text(
+    name: str,
+    value: float,
+    features: pd.DataFrame | None = None,
+) -> str:
     """Render a model feature as concise evidence instead of an opaque column name."""
     if name.startswith("missingindicator_"):
         source = name.removeprefix("missingindicator_").replace("_", " ")
@@ -139,8 +151,41 @@ def _feature_value_text(name: str, value: float) -> str:
     label = FEATURE_LABELS.get(name, name.replace("_", " "))
     if not np.isfinite(value):
         return f"{label} was unavailable"
+    matched_count_fields = {
+        "matched_mandatory_skill_count": (
+            "missing_mandatory_skill_count",
+            "mandatory",
+        ),
+        "matched_preferred_skill_count": (
+            "missing_preferred_skill_count",
+            "preferred",
+        ),
+    }
+    if name in matched_count_fields:
+        missing_name, skill_type = matched_count_fields[name]
+        if features is not None and missing_name in features.columns:
+            missing_count = features.iloc[0][missing_name]
+            if pd.notna(missing_count):
+                matched_count = int(round(value))
+                total_count = matched_count + int(round(float(missing_count)))
+                return (
+                    f"Matched {matched_count} of {total_count} recognised "
+                    f"{skill_type} skills"
+                )
+    if name in {"missing_mandatory_skill_count", "missing_preferred_skill_count"}:
+        skill_type = "mandatory" if name == "missing_mandatory_skill_count" else "preferred"
+        count = int(round(value))
+        noun = "skill" if count == 1 else "skills"
+        verb = "was" if count == 1 else "were"
+        return f"{count} {skill_type} {noun} {verb} not found"
     if name.endswith("_coverage") or name in {"skill_density", "tfidf_cosine"}:
         return f"{label} was {value:.0%}" if abs(value) <= 1 else f"{label} was {value:.2f}"
+    if name.endswith("_count") or name in {
+        "open_terms_missing",
+        "resume_length_chars",
+        "resume_length_words",
+    }:
+        return f"{label} was {int(round(value))}"
     if name == "experience_gap":
         if value < 0:
             return f"stated experience was {abs(value):g} years below the minimum"
@@ -182,8 +227,8 @@ def _explanation(
             feature_value = float(raw_feature) if pd.notna(raw_feature) else float("nan")
         else:
             feature_value = float(classifier_values[0, index])
-        direction = "supported" if contribution > 0 else "weighed against"
-        signals.append(f"{_feature_value_text(name, feature_value)} {direction} this rating")
+        direction = "supports" if contribution > 0 else "counts against"
+        signals.append(f"{_feature_value_text(name, feature_value, features)} ({direction} this rating)")
         if len(signals) == 3:
             break
     if not signals:
@@ -216,6 +261,7 @@ def _importance_explanation(
             evidence = _feature_value_text(
                 name,
                 float(value) if pd.notna(value) else float("nan"),
+                features,
             )
         else:
             evidence = name.replace("_", " ")
@@ -313,7 +359,7 @@ def _requirement_details(
     warnings: list[str],
     resume_skills: set[str],
     skills_missing: bool,
-) -> tuple[list[str], list[str], list[str], dict[str, Any], dict[str, Any], bool]:
+) -> tuple[list[str], list[str], list[str], dict[str, Any], dict[str, Any], int, bool]:
     """Separate confirmed skill gaps from candidate information the resume omits."""
     requirements = parse_job_description(jd)
     required_skills = set(requirements.mandatory_skills)
@@ -402,6 +448,7 @@ def _requirement_details(
         unverified,
         experience,
         qualification,
+        len(open_terms),
         not bool(required_skills),
     )
 
@@ -483,6 +530,7 @@ def _predict(resume: object, job_description: object) -> dict[str, Any]:
         unverified,
         experience,
         qualification,
+        unrecognised_jd_term_count,
         job_skills_missing,
     ) = _requirement_details(
         resume_text,
@@ -491,6 +539,13 @@ def _predict(resume: object, job_description: object) -> dict[str, Any]:
         resume_skills,
         resume_skills_missing,
     )
+    if unrecognised_jd_term_count:
+        term_word = "term" if unrecognised_jd_term_count == 1 else "terms"
+        explanation += (
+            f" The job description includes {unrecognised_jd_term_count} unrecognised "
+            f"JD {term_word} outside the skill vocabulary; these are unverified, "
+            "not confirmed mismatches."
+        )
     reliability_notes = []
     if not resume_text:
         reliability_notes.append("Resume text is empty.")
