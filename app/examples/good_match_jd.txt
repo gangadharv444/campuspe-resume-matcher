@@ -1,0 +1,7 @@
+Data Engineer
+Role family: data and machine learning
+Seniority: Mid-Level
+Minimum experience: 4 years.
+Required skills: Python, SQL, pandas and Apache Airflow.
+Preferred skills: AWS.
+Education: bachelor's degree required.

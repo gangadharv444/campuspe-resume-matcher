@@ -1,0 +1,15 @@
+PROFILE
+Data engineer with experience building reliable analytics pipelines.
+
+SKILLS
+Python; SQL; pandas; Apache Airflow; AWS
+
+EXPERIENCE
+5 years as a data engineer. Built Python and SQL data workflows, maintained
+Airflow pipelines, and deployed analytics services on AWS.
+
+PROJECTS
+Created a reporting pipeline with Python, pandas, SQL, and Airflow.
+
+EDUCATION
+Bachelor's degree in computer science

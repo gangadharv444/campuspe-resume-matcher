@@ -1,0 +1,7 @@
+Cloud Platform Engineer
+Role family: DevOps and cloud
+Seniority: Senior
+Minimum experience: 8 years.
+Required skills: Kubernetes, Terraform, AWS and Linux administration.
+Preferred skills: Docker and CI/CD.
+Education: master's degree required.
